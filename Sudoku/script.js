@@ -1,5 +1,5 @@
 let container = document.querySelector(".container");
-
+let selectedBox = null;
 for(let i = 0; i < 9; i++)
 {
     for(let j = 0; j < 9; j++)
@@ -31,5 +31,27 @@ for(let i = 0; i < 9; i++)
     span.classList.add("boxtext");
     box.appendChild(span);
     container.appendChild(box);
- } 
+
+
+    box.addEventListener("click", () => {
+      if (selectedBox !== null) {
+        selectedBox.classList.remove("selected");
+      }
+      box.classList.add("selected");
+      selectedBox = box;
+    });
+  }
 }
+    document.addEventListener("keydown", (e) => { 
+      if(selectedBox === null) return;
+
+      const textspan = selectedBox.querySelector(".boxtext");
+      if(!textspan) return;
+
+      if (e.key >= "1" && e.key <= "9") {
+        textspan.textContent = e.key;
+      } else if (e.key === "Backspace" || e.key === "Delete") {
+        textspan.textContent = "";
+      }
+    });
+ 
