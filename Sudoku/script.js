@@ -1,5 +1,18 @@
 let container = document.querySelector(".container");
 let selectedBox = null;
+
+const initialBoard = [
+  [5, 3, 0, 0, 7, 0, 0, 0, 0],
+  [6, 0, 0, 1, 9, 5, 0, 0, 0],
+  [0, 9, 8, 0, 0, 0, 0, 6, 0],
+  [8, 0, 0, 0, 6, 0, 0, 0, 3],
+  [4, 0, 0, 8, 0, 3, 0, 0, 1],
+  [7, 0, 0, 0, 2, 0, 0, 0, 6],
+  [0, 6, 0, 0, 0, 0, 2, 8, 0],
+  [0, 0, 0, 4, 1, 9, 0, 0, 5],
+  [0, 0, 0, 0, 8, 0, 0, 7, 9]
+];
+
 for(let i = 0; i < 9; i++)
 {
     for(let j = 0; j < 9; j++)
@@ -29,11 +42,20 @@ for(let i = 0; i < 9; i++)
 
     let span = document.createElement("span");
     span.classList.add("boxtext");
+
+    let val = initialBoard[i][j];
+
+    if (val !== 0) {
+      span.textContent = val;
+      box.classList.add("fixed");
+    }
+
     box.appendChild(span);
     container.appendChild(box);
 
+    box.addEventListener("click", () => { 
+      if(box.classList.contains("fixed")) return;
 
-    box.addEventListener("click", () => {
       if (selectedBox !== null) {
         selectedBox.classList.remove("selected");
       }
@@ -44,6 +66,8 @@ for(let i = 0; i < 9; i++)
 }
     document.addEventListener("keydown", (e) => { 
       if(selectedBox === null) return;
+
+      if (selectedBox.classList.contains("fixed")) return;
 
       const textspan = selectedBox.querySelector(".boxtext");
       if(!textspan) return;
