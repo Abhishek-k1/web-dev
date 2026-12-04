@@ -31,10 +31,6 @@
     align-items: center;
 }
 
-.selected {
-   background-color:#cce5ff;
-}
-
 .boxtext {
     font-size: 30px;
     font-weight: bold;
@@ -48,6 +44,18 @@
     color: #20020b;
 }
 
+.selected {
+   background-color:#cce5ff;
+}
+
+.box.invalid {
+    background-color: #b08282;
+}
+
 .box:not(.fixed) .boxtext {
     color: #18099a;
 }
+
+.box.invalid .boxtext {
+    color:#5a0404;
+} 

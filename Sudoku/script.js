@@ -74,8 +74,68 @@ for(let i = 0; i < 9; i++)
 
       if (e.key >= "1" && e.key <= "9") {
         textspan.textContent = e.key;
+
+        const row = Number(selectedBox.dataset.row);
+      const col = Number(selectedBox.dataset.col);
+      const val = e.key;
+
+      const conflict = hasRowConflict(row, col, val) || hasColConflict(row, col, val) || hasBoxConflict(row, col, val);
+      selectedBox.classList.toggle("invalid", conflict);
       } else if (e.key === "Backspace" || e.key === "Delete") {
         textspan.textContent = "";
+        selectedBox.classList.remove("invalid");
+      }
+      
+
+      function hasRowConflict(row, col, val) {
+        for(let cIndex = 0; cIndex < 9; cIndex++) {
+          if (cIndex === col) continue;
+
+          const cell = container.querySelector(`.box[data-row="${row}"][data-col="${cIndex}"]`);
+          const existingVal = cell.querySelector(".boxtext").textContent.trim();
+
+          if(existingVal === val) {
+            return true;
+          }
+        }
+        return false;
+      }
+
+      function hasColConflict(row, col, val) {
+        for(let cIndex = 0; cIndex < 9; cIndex++) {
+          if (cIndex === row) continue;
+
+      const cell = container.querySelector(`.box[data-col="${col}"][data-row="${cIndex}"]`);
+      const existingVal = cell.querySelector(".boxtext").textContent.trim();
+
+      if(existingVal === val) {
+        return true;
+      }
+    }
+    return false;
+      }
+   
+      function hasBoxConflict(row, col, val) {
+        const startRow = Math.floor(row / 3)*3;
+        const startCol = Math.floor(col / 3)*3;
+
+        for(let r = startRow; r < startRow + 3; r++) {
+          for(let c = startCol; c < startCol + 3; c++) {
+            if( r === row && c === col) continue;
+
+            const cell = container.querySelector(`.box[data-row="${r}"][data-col="${c}"]`)
+            const existingVal = cell.querySelector(".boxtext").textContent.trim();
+
+            if (existingVal === val) {
+              return true;
+            }
+          }
+        }
+        return false;
       }
     });
+
+
+
+
  
