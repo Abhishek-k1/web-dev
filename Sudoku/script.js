@@ -156,6 +156,26 @@ document.addEventListener("keydown", (e) => {
     });
   }
 
+  function checkWin() {
+    const boxes = container.querySelectorAll(".box");
+
+    for (const box of boxes) {
+      const textSpan = box.querySelector(".boxtext");
+      const val = textSpan ? textSpan.textContent.trim() : "";
+
+      if (val === "" || box.classList.contains("invalid")) {
+        return false;
+      }
+    }
+    return true;
+
+  }
+  if (checkWin()) {
+    alert("Congratulation! You solved the Sudoku!");
+  }
+
+
+
 });
 
 
