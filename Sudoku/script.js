@@ -13,32 +13,28 @@ const initialBoard = [
   [0, 0, 0, 0, 8, 0, 0, 7, 9]
 ];
 
-for(let i = 0; i < 9; i++)
-{
-    for(let j = 0; j < 9; j++)
-    {
-        let box = document.createElement("div");
-            box.classList.add("box");
-            box.dataset.row = i;
-            box.dataset.col = j;
+for (let i = 0; i < 9; i++) {
+  for (let j = 0; j < 9; j++) {
+    let box = document.createElement("div");
+    box.classList.add("box");
+    box.dataset.row = i;
+    box.dataset.col = j;
 
-      if(i === 0) {
-        box.style.borderTop = "none";
-      }
+    if (i === 0) {
+      box.style.borderTop = "none";
+    }
 
-      if(j === 0) {
-        box.style.borderLeft = "none";
-      }
-      
-      if(i === 2 || i === 5)
-        {
-              box.classList.add("border-bottom");
-        }
+    if (j === 0) {
+      box.style.borderLeft = "none";
+    }
 
-      if(j === 2 || j == 5)
-      {
-        box.classList.add("border-right"); 
-      }
+    if (i === 2 || i === 5) {
+      box.classList.add("border-bottom");
+    }
+
+    if (j === 2 || j == 5) {
+      box.classList.add("border-right");
+    }
 
     let span = document.createElement("span");
     span.classList.add("boxtext");
@@ -53,8 +49,8 @@ for(let i = 0; i < 9; i++)
     box.appendChild(span);
     container.appendChild(box);
 
-    box.addEventListener("click", () => { 
-      if(box.classList.contains("fixed")) return;
+    box.addEventListener("click", () => {
+      if (box.classList.contains("fixed")) return;
 
       if (selectedBox !== null) {
         selectedBox.classList.remove("selected");
@@ -64,78 +60,104 @@ for(let i = 0; i < 9; i++)
     });
   }
 }
-    document.addEventListener("keydown", (e) => { 
-      if(selectedBox === null) return;
+document.addEventListener("keydown", (e) => {
+  if (selectedBox === null) return;
 
-      if (selectedBox.classList.contains("fixed")) return;
+  if (selectedBox.classList.contains("fixed")) return;
 
-      const textspan = selectedBox.querySelector(".boxtext");
-      if(!textspan) return;
+  const textspan = selectedBox.querySelector(".boxtext");
+  if (!textspan) return;
 
-      if (e.key >= "1" && e.key <= "9") {
-        textspan.textContent = e.key;
+  if (e.key >= "1" && e.key <= "9") {
+    textspan.textContent = e.key;
 
-        const row = Number(selectedBox.dataset.row);
-      const col = Number(selectedBox.dataset.col);
-      const val = e.key;
+    const row = Number(selectedBox.dataset.row);
+    const col = Number(selectedBox.dataset.col);
+    const val = e.key;
 
-      const conflict = hasRowConflict(row, col, val) || hasColConflict(row, col, val) || hasBoxConflict(row, col, val);
-      selectedBox.classList.toggle("invalid", conflict);
-      } else if (e.key === "Backspace" || e.key === "Delete") {
-        textspan.textContent = "";
-        selectedBox.classList.remove("invalid");
-      }
-      
+    const conflict = hasRowConflict(row, col, val) || hasColConflict(row, col, val) || hasBoxConflict(row, col, val);
+    selectedBox.classList.toggle("invalid", conflict);
+  } else if (e.key === "Backspace" || e.key === "Delete") {
+    textspan.textContent = "";
+    selectedBox.classList.remove("invalid");
+  }
 
-      function hasRowConflict(row, col, val) {
-        for(let cIndex = 0; cIndex < 9; cIndex++) {
-          if (cIndex === col) continue;
 
-          const cell = container.querySelector(`.box[data-row="${row}"][data-col="${cIndex}"]`);
-          const existingVal = cell.querySelector(".boxtext").textContent.trim();
+  function hasRowConflict(row, col, val) {
+    for (let cIndex = 0; cIndex < 9; cIndex++) {
+      if (cIndex === col) continue;
 
-          if(existingVal === val) {
-            return true;
-          }
-        }
-        return false;
-      }
-
-      function hasColConflict(row, col, val) {
-        for(let cIndex = 0; cIndex < 9; cIndex++) {
-          if (cIndex === row) continue;
-
-      const cell = container.querySelector(`.box[data-col="${col}"][data-row="${cIndex}"]`);
+      const cell = container.querySelector(`.box[data-row="${row}"][data-col="${cIndex}"]`);
       const existingVal = cell.querySelector(".boxtext").textContent.trim();
 
-      if(existingVal === val) {
+      if (existingVal === val) {
         return true;
       }
     }
     return false;
+  }
+
+  function hasColConflict(row, col, val) {
+    for (let cIndex = 0; cIndex < 9; cIndex++) {
+      if (cIndex === row) continue;
+
+      const cell = container.querySelector(`.box[data-col="${col}"][data-row="${cIndex}"]`);
+      const existingVal = cell.querySelector(".boxtext").textContent.trim();
+
+      if (existingVal === val) {
+        return true;
       }
-   
-      function hasBoxConflict(row, col, val) {
-        const startRow = Math.floor(row / 3)*3;
-        const startCol = Math.floor(col / 3)*3;
+    }
+    return false;
+  }
 
-        for(let r = startRow; r < startRow + 3; r++) {
-          for(let c = startCol; c < startCol + 3; c++) {
-            if( r === row && c === col) continue;
 
-            const cell = container.querySelector(`.box[data-row="${r}"][data-col="${c}"]`)
-            const existingVal = cell.querySelector(".boxtext").textContent.trim();
 
-            if (existingVal === val) {
-              return true;
-            }
-          }
+  function hasBoxConflict(row, col, val) {
+    const startRow = Math.floor(row / 3) * 3;
+    const startCol = Math.floor(col / 3) * 3;
+
+    for (let r = startRow; r < startRow + 3; r++) {
+      for (let c = startCol; c < startCol + 3; c++) {
+        if (r === row && c === col) continue;
+
+        const cell = container.querySelector(`.box[data-row="${r}"][data-col="${c}"]`)
+        const existingVal = cell.querySelector(".boxtext").textContent.trim();
+
+        if (existingVal === val) {
+          return true;
         }
-        return false;
       }
+    }
+    return false;
+  }
+
+  validateBoard();
+  function validateBoard() {
+    const boxes = container.querySelectorAll(".box");
+
+    boxes.forEach((box) => {
+      const textSpan = box.querySelector(".boxtext");
+      const val = textSpan ? textSpan.textContent.trim() : "";
+
+      if (val === "") {
+        box.classList.remove("invalid");
+        return;
+      }
+
+      const row = Number(box.dataset.row);
+      const col = Number(box.dataset.col);
+      const conflict =
+        hasRowConflict(row, col, val) ||
+        hasColConflict(row, col, val) ||
+        hasBoxConflict(row, col, val);
+
+      box.classList.toggle("invalid", conflict);
     });
+  }
+
+});
 
 
 
 
- 
