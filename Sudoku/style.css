@@ -1,12 +1,16 @@
-.container{
-    display: grid;
-    grid-template-columns: repeat(9, 50px);
-    width:fit-content;
-     border: 5px solid black;
-     box-sizing: border-box;
+body {
+    background-color: #acd3c5;
 }
 
-.box{
+.container {
+    display: grid;
+    grid-template-columns: repeat(9, 50px);
+    width: fit-content;
+    border: 5px solid black;
+    box-sizing: border-box;
+}
+
+.box {
     border-top: 1px solid black;
     border-left: 1px solid black;
     width: 50px;
@@ -17,12 +21,12 @@
     box-sizing: border-box;
 }
 
-.border-bottom{
-   border-bottom: 3px solid black;
+.border-bottom {
+    border-bottom: 3px solid black;
 }
 
-.border-right{
-   border-right: 3px solid black;
+.border-right {
+    border-right: 3px solid black;
 }
 
 .main-container {
@@ -45,7 +49,7 @@
 }
 
 .selected {
-   background-color:#cce5ff;
+    background-color: #cce5ff;
 }
 
 .box.invalid {
@@ -57,5 +61,31 @@
 }
 
 .box.invalid .boxtext {
-    color:#5a0404;
-} 
+    color: #5a0404;
+}
+
+#reset-btn {
+    margin-top: 6px;
+    padding: 10px 22px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#reset-btn:hover {
+    background-color: #1d4ed8;
+}
+
+#reset-btn:active {
+    transform: scale(0.97);
+}
+
+#reset-btn:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}

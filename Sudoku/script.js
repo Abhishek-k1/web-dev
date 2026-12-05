@@ -175,9 +175,27 @@ document.addEventListener("keydown", (e) => {
   }
 
 
-
 });
 
+const resetBtn = document.querySelector("#reset-btn");
+if (resetBtn) {
+  resetBtn.addEventListener("click", resetBoard);
+}
 
+function resetBoard() {
+  const boxes = container.querySelectorAll(".box");
 
+  boxes.forEach((box) => {
+    box.classList.remove("invalid", "selected");
 
+    if (!box.classList.contains("fixed")) {
+      const textSpan = box.querySelector(".boxtext");
+      if (textSpan) {
+        textSpan.textContent = "";
+      }
+    }
+    selectedBox = null;
+  });
+
+  selectedBox = null;
+}
