@@ -65,6 +65,19 @@ document.addEventListener("keydown", (e) => {
 
   if (selectedBox.classList.contains("fixed")) return;
 
+  if (
+  e.key === "ArrowUp" ||
+  e.key === "ArrowDown" ||
+  e.key === "ArrowLeft" ||
+  e.key === "ArrowRight"
+) {
+  e.preventDefault();
+  if (e.key === "ArrowUp") moveSelection(-1, 0);
+  if (e.key === "ArrowDown") moveSelection(1, 0);
+  if (e.key === "ArrowLeft") moveSelection(0, -1);
+  if (e.key === "ArrowRight") moveSelection(0, 1);
+  return;
+}
   const textspan = selectedBox.querySelector(".boxtext");
   if (!textspan) return;
 
@@ -198,4 +211,24 @@ function resetBoard() {
   });
 
   selectedBox = null;
+}
+
+function moveSelection(dRow, dCol) {
+  if (!selectedBox) return;
+
+  let row = Number(selectedBox.dataset.row) + dRow;
+  let col = Number(selectedBox.dataset.col) + dCol;
+
+  while(row >= 0 && row < 9 && col >= 0 && col < 9) {
+    const nextBox = container.querySelector(`.box[data-row="${row}"][data-col="${col}"]`);
+
+    if (nextBox && !nextBox.classList.contains("fixed")) {
+      selectedBox.classList.remove("selected");
+      nextBox.classList.add("selected");
+      selectedBox = nextBox;
+      return;
+    }
+    row += dRow;
+    col += dCol;
+  }
 }
