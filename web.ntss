@@ -1,0 +1,9528 @@
+---------------------------------------------------- WEB DEVELOPMENT ---------------------------------------------------------
+
+Introduction to Web Development
+ Web Development is the process of creating and maintaining websits and web pages
+
+Types of Web development:
+
+1.Frontend development
+  Creates the user interface (UI)
+  Everything the user can see and interact with
+
+ Technologies:
+ HTML
+ CSS
+ JavaScript
+
+2.Backend Development
+ Handles server-side logic
+ Manages databases, authentication, and APIs
+
+ Technologies:
+ Node.js
+ Python
+ Java
+ PHP
+ MySQL
+ MongoDB
+
+3.Full Stack Development
+ Works on both Frontend and Backend
+
+What is a Web Browser?
+ A web browser is software used to access and display websites.
+Examples:
+ Google Chrome
+ Microsoft Edge
+ Mozilla Firefox
+ Safari
+
+What is a Web Server?
+A web server stores website files and sends them to users when requested.
+Examples:
+ Apache
+ Nginx
+
+Website:
+ A collection of interconnected web pages
+
+Webpage:
+ A single page of a website
+
+URL (Uniform Resource Locator):
+ The address of a webpage
+
+HTTP (HyperText Transfer Protocol):
+ The protocol used for communication between the browser and the web server
+
+HTTPS:
+ A secure version of HTTP
+
+HTML (HyperText Markup Language)
+ HTML is the standard markup language used to create the structure of web pages
+ HTML is not a programming languages
+ It tells the browser how to display content on a webpages
+
+What can HTML create?
+ Headings
+ Paragraphs
+ Images
+ Links
+ Tables
+ Lists
+ Forms
+ Buttons
+ Videos
+ Audio
+
+HTML File Extension:
+ HTML files are saved with the .html extension
+
+Examples:
+ index.html
+ about.html
+ contact.html
+ 
+Basic HTML structur:
+ Every HTML document follows a basic structure
+Syntax:
+
+ <!DOCTYPE html>
+ <html>
+ <head>
+     <title> My website </title>
+ </head>
+
+ <body>
+     
+      hii
+
+ </body>
+ </html>
+
+<!DOCTYPE html>
+ Declares that the document is an HTML document
+ It helps the browser render the webpage correctly
+
+<html>
+ The root element of an HTML document
+ All HTML code is written inside this tag
+
+<head>
+ Contains information about the webpage
+ This information is not displayed on the webpages
+
+Examples:
+ Title
+ Meta tags
+ CSS files
+ JavaScript files
+
+<title>
+ Define the title of the webpage
+ The title appears on the browser Tab
+
+Example:
+ <title> My website </title>
+
+<body>
+ Contains all the visible content of the webpage
+
+Examples:
+ Headings
+ Paragraphs
+ Images
+ Links
+ Tables
+ Forms
+ Lists
+
+HTML tags
+ HTML uses tags to define elements
+
+ Most tags have:
+ Opening tag
+ <tag>
+ closing tag
+ </tag>
+
+Example:
+ <p>Hello World</p>
+
+Nested tags:
+ HTML tags can be placed inside other tags
+Example:
+    <html>
+        <body>
+            <h1>welcome</h1>
+        </body>
+    </html>
+
+HTML tags:
+ HTML provides 6 levels of heading to define titles and subtitles on a webpage
+
+Syntax
+ <h1>Heading 1</h1>   -> Largest and most important heading
+ <h2>Heading 2</h2>   -> Second largest heading  
+ <h3>Heading 3</h3>   -> Third largest heading
+ <h4>Heading 4</h4>   -> Fourth largest heading
+ <h5>Heading 5</h5>   -> Fifth largest  heading
+ <h6>Heading 6</H6>   -> Smallest heading
+
+Paragraph:
+ The <p> tag is used to create a paragraph
+
+Syntax:
+ <p> paragraph </p>
+
+Anchor Tag(Links):
+ The <a> tag is used to create hyperlinks
+
+Syntax:
+ <a href="URL">Link Name</a>
+ 
+href Attribute:
+ The href attribute specifies the destination (URL) of the Link
+
+Opening a Link in a New Tab:
+ Use the target="_blank" attribute
+
+Examples:
+ <a href="https://www.google.com" target="_blank">Google</a>
+
+HTML Attributes
+ Attributes provide additional information about HTML elements
+
+Syntax:
+ <tag attribute="value">Content</tag>
+
+Example:
+ <a href="https://www.google.com">Google</a>
+
+ href -> Attribute
+ "https://www.google.com" -> Value
+
+Line Break:
+ The <br> tag moves the content to the next Line
+
+Horizontal Line:
+ The <hr> tag inserts a horizontal Line
+
+HTML Comments
+ Comments are not displayed on the webpages
+
+Syntax:
+ <!-- This is a comment -->
+
+Image in HTML:
+ The <img> tag is used to display an image on a webpage
+
+Syntax:
+ <img src ="image.jpg" alt="Image Description">
+
+Attributes:
+->arc(Source)
+ Specifies the path of the image
+  
+->alt (Alternative Text)
+ Displays text if the image cannot be loaded
+ Improves accessibility
+
+Examples:
+ <img src="hello.jpg" alt="hello">
+
+Image Width and Height:
+ The width and height attributes are used to set the image size
+
+Example:
+ <img src="cat.jpg" a;t="cat" width="300" height="200">
+
+Lists in HTML:
+ HTML provides three types of Lists
+
+1.Ordered List (<ol>)
+  Display items in numbered Order
+
+Example:
+   <ol>
+       <li>web</li>
+       <li>banana</li> 
+       <li>development</li>
+    </ol>
+
+2.Unordered List(<ul>)
+  Display items using bullets
+
+Example:
+    <ul>
+       <li>web</li>
+       <li>mango</li>
+       <li>development</li>
+     </ul>
+
+3.Description List(<dl>)
+ Used to display terms and their descriptions
+
+Tags Used:
+ <dl> -> Description List
+ <dt> -> Description term
+ <dd> -> Description Definition
+
+Example:
+ <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+  </dl>
+
+Tables in HTML:
+ The <Table> tag is used to create Tables
+
+Structure:
+  <table>
+       <tr>
+           <th>Name</th>
+           <th>Age</th>
+        </tr>
+
+        <tr>
+            <td>Abhishek</td>
+            <td>20</td>
+        </tr>
+    </table>
+
+Table Tags:
+
+<Table> -> Define a table
+
+<tr> -> Defines a table row
+
+<th> -> Defines a table heading
+
+<td> -> Defines table data (cell)
+
+Colspan Attribute
+ The colspan attribute allows a cell to span multiple columns
+
+Example:
+   <td colspan="2">Student Details</td>
+
+rowspan Attribute
+ The rowspan attribute allows a cell to span multiple rowspan
+
+Example:
+    <td rowspan="2">Abhishek</td>
+
+SEO:
+ SEO stands for Search Engine Optimization
+
+ SEO is the process of improving a website so that it can rank better in search engine results
+
+Why is SEO important?
+ Improve website visibility
+ Helps search engines understand the website
+ Increases organic traffic
+ Helps users find relevant content
+
+Important SEO Practices
+1.Title:
+ The <title> tag defines the title of a webpage
+
+2.Meta Description 
+ Meta description provides a short description of the webpage
+
+Example:
+ <meta name="description" content="This is my personal website">
+
+3.Headings
+ HTML provides heading from <h1> to <h6>
+
+ <h1>Main Heading</h1>
+ <h2>Sub Heading</h2>
+ <h3>Another Heading</h3>
+
+ Headings should be used in a proper hierarchy
+
+4.Semantic HTML
+ Semantic HTML uses meaningful tags that describe the purpose of the content
+
+Examples:
+ <header>
+ <nav>
+ <main>
+ <section>
+ <article>
+ <footer>
+
+Coree Web Vitals:
+ Core web vitals are metrics used to measure  important asppects of a webpage's user experience
+
+There are three main Core Web Vitals:
+1.LCP -> Largest Contentful Paint
+ Measure how quickly the largest visible content loads
+ Focus -> Loading Performance
+
+2.INP ->Interaction to Next Paint
+ Measures how quickly a webpage responds to user Interaction
+ Focus -> Responsiveness
+
+3.CLS -> Cumulative Layout Shift
+ Meaasures unexpected movement of elements on a webpage while Loading 
+ Focus -> Visual Stability
+
+HTML Forms
+ AA form  is used to collect input and information from users
+
+Examples:
+ Login Form
+ Refistration Form
+ Search Form
+ Feedback Form
+
+ The <form> tag is used to create a form
+
+Basic Syntax:
+ <form action="backend.php">
+
+ </form> -> Action specifies where the form data should be sent for processing
+
+Input Tag:
+ The <input>  tag is used to create interactive input fields in a form
+
+Syntax:
+ <input type="text">
+
+The type attribute specifies the type of input
+
+Common Input Type:
+ text
+ email
+ password
+ number
+ date 
+ radio
+ checkbox
+ submit
+
+Examples:
+ <input type="text">
+ <input type="email">
+ <input type="password">
+ <input type="number">
+ <input type="date">
+
+Name Attribute:
+ The name attribute is used to identify the input field when the form data is submitted
+
+Example:
+ <input type="text" name="username">
+
+GET:
+ Sends data through the URL
+ Data can be visible in the URL
+ Suitable for non-sensitive data
+
+Example:
+ <form action="backend.php" method="get">
+
+POST:
+ Sends data in the request body
+ Data is not displayed in the URL
+ Commonly used for submitting sensitive or large amounts of data
+
+Example:
+ <form action="backend.php" method="post">
+
+Label Tag:
+ The <label> tag defines a label for an input field
+
+Example:
+ <label for="name">Name:</label>
+ <input type="text" id="name" name="name">
+
+ The for attribute of <label> should match the id of the input
+
+Textarea:
+ The <textarea> tag is used to create a multi-line text input field
+
+Example:
+ <textarea name="message" rows="5" cols="30">
+ </textarea>
+
+it is usedful for:
+ Comments
+ Feedback
+ Messages
+ Addresses
+
+Submit Buttom
+ The submit input is used to submit the form
+
+Example:
+ <input type="submit" value="Submit">
+
+Example:
+ <form action="backend.php" method="post">
+    
+     <label for="name">Name:</label>
+     <input type="text" id="name" name="name">
+
+     <br><br>
+
+     <label for="email">Email:</label>
+     <input type="email" id="email" name="email">
+
+     <br><br>
+
+     label for="message">Message:</label>
+     <textarea id="message" name="message"></textarea>
+
+     <br><br>
+
+     <input type="submit" value="Submit">
+
+ </form>
+
+INLINE AND BLOCK ELEMENTS IN HTML:
+Block-Level Elements
+ A block-level elements always starts on a new line and takes up the full available width
+ Take full availabble width
+
+Inline Elements:
+ An inline element does not start on a new line
+ It takes only as much width as necessary
+
+Block Elements (Most Commonly Used First)
+ <div>: A generic container for flow content.
+ <p>: Paragraph.
+ <h1>, <h2>, <h3>, <h4>, <h5>, <h6>: Headings.
+ <ul>: Unordered list.
+ <ol>: Ordered list.
+ <li>: List item.
+ <form>: A section containing form controls.
+ <table>: Table.
+ <section>: A standalone section of a document.
+ <header>: A container for introductory content or a set of navigational links.
+ <footer>: Footer of a section or page.
+ <nav>: A section of a page that contains navigation links.
+ <article>: A self-contained composition in a document.
+ <aside>: A section of a page that contains information indirectly related to the main content.
+ <main>: The main content of a document.
+ <fieldset>: A set of form controls grouped under a common name.
+ <blockquote>: A block of text that is a quotation from another source.
+ <pre>: Preformatted text.
+ <canvas>: A container used to draw graphics via JavaScript.
+ <dl>: Description list.
+ <dt>: Term in a description list.
+ <dd>: Description in a description list.
+ <figure>: Any content that is referenced from the main content.
+ <figcaption>: A caption for a <figure> element.
+ <address>: Contact information for the author or owner of the document.
+ <hr>: A thematic break or a horizontal rule.
+ <tfoot>: Footer of a table.
+
+Inline Elements (Most Commonly Used First)
+ <a>: Anchor or hyperlink.
+ <img>: Image.
+ <span>: Generic inline container.
+ <input>: Input field.
+ <label>: Label for a form element.
+ <strong>: Strong emphasis.
+ <em>: Emphasized text.
+ <br>: Line break.
+ <code>: Code snippet.
+ <b>: Bold text.
+ <i>: Italic text.
+ <u>: Underlined text.
+ <small>: Smaller text.
+ <sub>: Subscript.
+ <sup>: Superscript.
+ <mark>: Marked or highlighted text.
+ <q>: Short inline quotation.
+ <cite>: Citation.
+ <kbd>: Keyboard input.
+ <samp>: Sample output.
+ <var>: Variable in a mathematical expression or programming context.
+ <time>: Time.
+ <abbr>: Abbreviation.
+ <data>: Machine-readable translation of content.
+ <acronym>: Acronym (Not supported in HTML5). 
+
+IDS and Classes in HTML:
+
+ID: An ID is a unique identifier used to identify one specific HTML element
+
+Syntax:
+ <p id="intro">Hello World</p>
+ Here,intro is the ID of the paragraph
+
+-> An id should be unique within a webpage
+-> The same id should not be used for multiple Elements
+-> An ID is useful when we want to identify a specific elements
+
+Class: A class is used to group multiple HTML elements that share the same characteristics or purpose
+
+Syntax:
+ <p class="red">Hello</p>
+ <p class="red">Welcome</p>
+ Both paragraphs belong to the same class
+
+-> The same class can be used on multiple elements
+-> An element can have multiple Classes
+
+Example:
+ <p class="red bold">Hello</p>
+ Here the paragraph has two classes:
+ red
+ bold
+
+Using ID and Class Together:
+ An HTML element can have both an ID and a class
+
+ <p id="first" class="text">
+     Hello World
+ </p>
+
+Here:
+ id -> first
+ classs -> text
+
+Multiple Classes:
+ An element can have more than one class
+ <p class="text red bold">
+    Hello World
+ </p>
+ The classes are seeperated by spaces
+ text
+ red
+ bold
+
+Why are IDs and Classes Used:
+ IDs and classes are mainly used to:
+ Identify HTML elements
+ Group HTML elements
+ Apply CSS styles
+ Select elements using JavaScript
+
+Example:
+ <h1 id="title" class="heading">
+     My website
+ </h1>
+
+ id -> uniquely identifies the heading
+ class -> identifies the group/category of the element
+
+Video Audio and Media in HTML:
+HTML  allows us to add different types of media to a webpage, such as:
+ Images
+ Audio
+ Video
+ Embedded Content
+
+1.Video in HTML
+ The <video> tag is used to add a video to a webpage
+
+Syntax:
+ <video src="video.mp4" controls></video>
+
+controls
+ The controls attribute displays video controls such as:
+ Play/Pause
+ Volume
+ FullSCREEN
+ progress bar 
+
+2.Video Attributes 
+ Some commonly used attributes of the <video> tag are:
+
+controls
+ Display video controls
+ <video src="video.mp4" controls></video>
+
+autoplay
+ automatically starts the video
+ <video src="video.mp4" autoplay></video>
+
+loop
+ Plays the video repeatedly
+ <video src="video.mp4" loop></video>
+
+muted
+ Starts the video without sound
+ <video src="video.mp4" muted></video>
+
+poster
+ Displays an image before the video starts
+ <video src="video.mp4" poster="thumbnail.jpg controls></video>
+
+3.Width and Height
+ We can specify the size of a video using width and height
+
+Syntax:
+ <video src="video.mp4"
+        width="500"
+        height="300"
+        controls></video>
+        
+4.Audio in HTML
+ The <audio> tag is used to add audio to a webpage
+
+syntax:
+ <audio src="song.mp3" controls></audio>
+ The controls attribute provides audio controls such as:
+ play/Pause
+ Volume
+ progress bar
+
+5.Audio Attributes
+controls
+ Display src="song.mp3" controls></audio>
+
+autoplay
+ Automatically starts the audio
+ <audio src="song.mp3" autoplay></audio>
+
+loop 
+ Repeats the audio continuously
+ <audio src="song.mp3" loop></audio>
+
+muted
+ Starts the audio without sound
+ <audio src="song.mp3" muted></audio>
+
+6.Souce Tag
+ The <souce> tag is used to specify media files inside <video> or <audio>
+ 
+Example:
+  <video controls>
+         <source src="video.mp4" type="video/mp4">
+  </video>
+
+Audio:
+ <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+ </audio>
+ using <source> can allow us to provide different media formats
+
+7.Iframe
+ The <iframe> tag is used to embed another webpage or external content inside our webpage
+
+Example:
+ <iframe src="https://example.com"></iframe>
+ youtube Videos
+ Maps
+ Other webpages
+
+Semantic Tags in HTML:
+ Semantic tags are HTML tags that clearly describe the meaning and purpose of their content
+
+They make the structure of a webpage easier to understand for:
+ Developers
+ Browsers
+ Search engines
+ Screen readers
+
+Example:
+ <header>
+      <h1>My Website</h1>
+ </header>
+ Here, <header> clearly tells us that the content is the header section of the Webpage
+
+Why use Semantic Tags?
+ Makes HTML cade easier to read and unserstand
+ Gives meaning to different sections of a webpage
+ Improves accessibility
+ Helps search engines understand the webpage structure
+ Makes website structure more organized
+
+Important Semantic Tags:
+1.<header>
+ Represents the introductory/header section of a webpage or section
+
+Example:
+ <header>
+      <h1>My Website</h1>
+ </header>
+
+2.<nav>
+ Represents navigation links
+
+Example:
+ <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+ </nav>
+
+
+3.<main>
+ Represents the main content of the webpage
+
+Example:
+ <main>
+    <h1>Welcome to My Website</h1>
+    <p>This is the main content.</p>
+ </main>
+ A page should generally have one main <main> element
+
+4.<section>
+ Represent a separate section of related content
+
+Example:
+ <section>
+    <h2>About Me</h2>
+    <p>I am a web developer.</p>
+ </section>
+
+5.<article>
+ Represents independent, self-Contained content
+
+Example:
+ Blog post
+ News article
+ Forum post
+ Product/article content
+
+Example:
+ <article>
+    <h2>My First Blog</h2>
+    <p>This is my first blog post</p>
+ </article>
+
+6.<aside>
+ Represents content related to the main content to the main content but not part of the main flow
+
+Examples:
+ Sidebar
+ Related links
+ Additional information
+
+Example:
+ <aside>
+    <h3>Related Links</h3>
+    <a href='#'>HTML Tutorial</a>
+ </aside>
+
+7.<footer>
+ Represents  the footer section of a webpage or section
+ Usually contains:
+ Copyright information
+ Contact information
+ Links
+ Other additional information
+
+Example:
+ <footer>
+   <p>Copyright 2026 My website</p>
+ </footer>
+
+Semantic Structure:
+ A webpage can be organized like this
+
+ +-------------------------+
+ |         HEADER          |
+ +-------------------------+
+ |          NAV            |
+ +-------------------------+
+ |                         |
+ |          MAIN           |
+ |   +-----------------+   |
+ |   |    SECTION      |   |
+ |   +-----------------+   |
+ |                         |
+ |   +-----------------+   |
+ |   |    ARTICLE      |   |
+ |   +-----------------+   |
+ |                         |
+ +-------------------------+
+ |         ASIDE           |
+ +-------------------------+
+ |         FOOTER          |
+ +-------------------------+
+
+Non-Semantic Tags
+ Do not clearly describe the meaning of their content
+
+Example:
+ <div>
+ <span>
+
+Entities and Code Tag in HTML
+1.HTML Entities
+ HTML entities are special codes used to display reserved characters and special symbols in HTML
+  Some characters have a special meaning in HTML.
+
+Example:
+ <p>5 < 10</p>
+ The < character can be interpreted as the beginning of an HTML tag.
+ So we use an entity:
+ <p>5 &lt; 10</p>
+ Output:
+ 5 < 10
+
+Common HTML Entities
+ Entity Character	  Meaning
+ &lt;	   <	      Less than
+ &gt;	   >	      Greater than
+ &amp;	   &	      Ampersand
+ &quot;	   "	      Double quotation mark
+ &apos;	   '	      Apostrophe
+ &copy;	   ©	      Copyright
+ &nbsp;	 Space	      Non-breaking space
+
+2.Non-Breaking Space
+ &nbsp; represents a non-breaking space
+ Normally, multiple spaces written in HTML are collapsed into a single visible space
+
+Example:
+ <p>Hello   world</p>
+ The browser does not preserve all those spaces
+Using:
+ <p>Hello%nbsp;&nbsp;&nbsp;world</p>
+ creates visible spacing between the words
+
+3.HTML Quotation Tags
+ HTML provides tags for displaying quotations
+
+<blockquote>
+ Used for a longer quotation from another source
+Example:
+ <blockquote>
+     Learning never stops
+ </blockquote>
+
+<q>
+ Used for a short inline quotation
+Example:
+ <p> He said <q> Hello World</q>.</p>
+
+4.<code> Tag
+ The <code> tag is used to represent a piece of computer code
+Example:
+ <p> Use <code>cout</code> to print output in c++.</p>
+ it is useful when displaying programming code on a webpage
+
+5.<pre> Tag
+ The <pre> tag displays preformatted text
+ It preserves:
+ Spaces
+ Line breaks
+ Formatting
+Example:
+ <pre>
+ Hello
+   World
+     HTML
+ </pre>
+ The spacing and line breaks are preserved
+ 
+6.<code> with <pre>
+ For displaying multiple lines of code, <code> can be used inside <pre>
+Example:
+ <Pre>
+ <code>
+ #include &It;iostream&gt;
+ using namespace std;
+
+ int main()
+ {
+    cout &It;&It; "Hello";
+ }
+ </code>
+ </pre>
+ This is useful for displaying code on a webpage
+
+7.Prism.js
+ Prism.js is a javaScript library used for syntax highlighting of code
+ Syntax highlighting makes different parts of code appear in different styles/colors, making code easier to read
+ It is commonly used when displaying programming code on websites
+
+8.Obsolete HTML Tags
+ Some older HTML tags are obsolete/deprecated and should generally not be used in modern HTML
+Example include:
+ <center>
+ <font>
+ <big>
+ Modern websites generally use CSS for styling instead
+ For example, instead of using:
+ <center>Hello</center>
+ CSS should be used to control alignment
+
+Introduction to CSS:
+ CSS stands for Cascading Style Sheets
+ Css  is used to style and design HTML webpages
+ Styling of webpage
+
+CSS is used to:
+ Change text color
+ Change background color
+ Change font size
+ Change fonts
+ Add borders
+ Add spacing
+ Change element size
+ Position elements
+ Create attractive webpages
+
+CSS Syntax:
+ Basic CSS syntax:
+ selector {
+       property: value;   
+ }
+
+Example:
+ h1 {
+   color: blue;
+ }
+
+ Here:
+ h1 -> Selector
+ color -> Property
+ blue -> value
+
+Three Ways to Add CSS:
+1.Inline CSS
+2.Internal CSS
+3.External CSS
+
+1.Inline CSS
+ CSS is written inside the HTML element using the style attribute
+
+Example:
+ <h1 style="color: red;">Hello worls</h1>
+
+Adavantage:
+ Easy to apply styling to a single element
+
+Disadvantage:
+ Not suitable for styling many elements because it makes HTML code lengthy
+
+2.Internal CSS
+ CSS is written inside the <style> tag, usually inside the <head> section
+
+Example:
+ <!DOCTYPE html>
+ <html>
+
+ <head>
+
+   <style>
+       h1 {
+            color: blue;
+       }
+
+       p {
+         color: green;
+       }
+
+   </style>
+ </head>
+ <body>
+     <h1>Hello world</h1>
+     <p>This is a paragraph.</p>
+ </body>
+ </html>
+ Internal CSS can style multiple elements on the same webpage
+
+3.External CSS
+ CSS is written in a seprate .css file
+
+Example:
+HTML file
+ <!DOCTYPE html>
+ <html>
+
+ <head>
+  
+    <link rel="stylesheet" href="style.css">
+
+ </head>
+
+ <body>
+   <h1>Hello world</h1>
+ </body>
+ </html>
+
+CSS file
+ h1{
+     color: blue;S
+ }
+
+Terms:
+Selector -> Selects the HTML element that we want to style
+Property -> Specifies what we want to change
+Value -> Specifies the value of the property
+
+CSS Selectors
+ CSS Selectors are used to select HTML elements so that CSS styles can be applied to them
+
+Example:
+ p {
+     color: red;
+ }
+
+Here:
+ p -> Selector
+ color -> Property
+ red -> Value
+
+Element Selector
+ The Element Selector selects all HTML elements of a particular type
+
+Example:
+ div {
+     background-color: red;
+ }
+ This selects all <div> elements
+
+Example:
+ <div>Hello</div>
+ <div>Hello Again</div>
+
+ Both <div> elements will get the same styling 
+
+-> The drawback is that if there are multiple elements of the same type, the style is applied to all of them
+
+Class Selector
+ A Class Selector is Used to select elements having a particular class
+ It is represented usinng: .
+
+Example:
+ HTML:
+ <div class="red">
+    Hello
+    </div>
+
+ .red {
+    background-color: red;
+ }
+
+ Only elements with:
+ class="red"
+ will receive this style
+
+Multiple elements can use the same class:
+ <div class="red">One</div>
+ <p class="red">Two</p>
+
+Both can be styled using:
+ .red{
+   color: red;
+ }
+
+ID Selector
+ An ID Selector selects an element using its id
+ It is represented using:
+ #
+Example:
+HTML:
+ <div id="green">
+      Hello
+      </div>
+
+CSS:
+ #green {
+     background-color: green;
+ }
+
+ The element with:
+ id="green"
+ will receive the style
+
+ Class -> .
+ ID    -> #
+
+Example:
+ .red { }
+ #green { }
+
+Child Selector 
+ The Child Selector selects an element that is direct child of another element
+ It uses:
+ >
+
+Example:
+ div > p {
+    color: blue;
+ }
+
+ This means:
+   Select <p> elements that are direct children of <div>
+
+Example:
+ <div>
+    <p>Hello</p>
+  </div>
+
+ Here <p> is a direct child of <div>, so the style applies
+
+Important Difference
+Consider:
+ <div>
+    <article>
+       <p>Hello</p>
+     </article>
+
+  </div>
+
+Here <p> is not a direct child of <div>
+
+Therefore:
+ div > p {
+   color: blue;
+ }
+ will not select this <p>
+
+Descendant Selector
+ The Descendant Selector selects an element that exists anywhere inside another element
+ It uses a space
+
+Syntax:
+ parent child {
+    property: value;
+ }
+
+Example:
+ div p {
+    color: blue;
+ }
+
+ This selects <p> elements inside <div>, even if they are nested deeper 
+
+Example:
+ <div>
+     <article>
+         <p>Hello</p>
+     </article>
+ </div>
+
+Here <p> is a descendant of <div>
+
+Therefore:
+ div p {
+   color: blue;
+ }
+ will apply the style
+
+Child vs Descendant Selector
+ Child Selector
+ div > p
+
+Means:
+ div
+  ↓
+  p
+Only direct child
+
+Descendant Selector
+ div p
+Means:
+ div
+  ↓ 
+ article 
+  ↓ 
+  p
+
+  Can select a child, grandchild, or deeper descendant
+
+  >     -> Direct child
+  space -> Any descendant
+
+Universal Selector 
+ The Universal Selector selects all HTML elements
+ It is represented by:
+ *
+Example:
+ * {
+    margin: 0;
+    padding: 0;
+ }
+ This applies the style to all elements
+ It is commonly used for basic CSS resets 
+
+Pseudo-Class Selector
+ A Pseudo-Class Selector selects an elementy based on a particular state or condition
+ It uses:
+ :
+Example:
+ a:hover {
+    color: red;
+ }
+ When the mouse pointer moves over the link, the color changes to red
+
+Common Pseudo-Classes
+:hover
+ Applies when the mouse is placed over an element
+ a:hover {
+    color: red;
+ }
+
+:visited
+ Applies to a link that has already been visited
+ a:visited {
+   color: purple;
+ }
+
+:link 
+ Selects an unvisited link
+ a:link {
+   color: blue;
+ }
+
+:active 
+ Applies while the link is being activated/clicked
+ a:active {
+     color: green;
+ }
+
+:first-child 
+ Selects an element if it is first child of its parent
+Example:
+ p:first-child {
+     color: red;
+ }
+
+::first-line 
+ ::first-line is a pseudo-element used to style the first line of text inside an element.
+
+Example:
+ p::first-line {
+     color: yellow;
+ }
+
+ Only the first visible line of the paragraph gets the style.
+
+ First line → Yellow
+ Second line → Normal
+ Third line → Normal
+
+Attribute Selector 
+ An attribute selector selects elements based on their attributes
+ Select elements having an attribute
+ [data-color] {
+     border: 2px solid red;
+ }
+ This selects elements that contain the data-color attribute
+Example:
+ <div data-color="primary">Box</div>
+
+Select a Specific Attribute Value 
+ [data-color="primary] {
+ margin-top: 45px;
+}
+This selects elements where:
+ data-color = "primary"
+
+Example:
+ <div data-color="primary">Box 1</div>
+ <div data-color="secondary">Box 2</div>
+Only the first element is selected
+Important:
+Attribute selectors can be used with different attributes, not only data-* attributes
+
+Grouping Selectors 
+ Multiple selectors can be grouped together using a comma ,
+
+Example:
+ p, a, .box, [data-color="primary"] {
+     margin-top: 20px;
+ }
+
+The same CSS rule is applied to all matching elements
+
+Without grouping:
+ p {
+     margin-top: 20px;
+ }
+
+ a {
+     margin-top: 20px;
+ }
+
+ .box {
+     margin-top: 20px;
+ }
+ Grouping makes the CSS shorter 
+
+ selector1, selector2, selector3 
+              ↓ 
+      Same CSS rule
+
+:nth-child()
+ :nth-child() selects an element based on its position among its siblings.
+
+Example:
+ .box:nth-child(2) {
+     background-color: red;
+ }
+This selects the second child
+
+Even Children 
+ .box:nth-child(even) {
+    background-color: blue;
+ }
+
+This selects:
+ 2nd
+ 4th
+ 6th
+ 8th
+ ...
+
+Odd Children 
+ .box:nth-child(odd) {
+    background-color: green;
+}
+This selects:
+ 1st
+ 3rd
+ 5th
+ 7th
+ ...
+
+:nth-last-child()
+ :nth-last-child() works like :nth-child(), but counts from the end.
+
+Example:
+ .box:nth-last-child(1) {
+     background-color: red;
+ }
+
+This selects the last child
+
+Example:
+ .box:nth-last-child(2) {
+     background-color: blue;
+ }
+This selects the second-last child
+
+Difference:
+ :nth-child()
+       ↓
+ Counts from beginning
+
+ :nth-last-child()
+       ↓
+ Counts from end
+
+::before 
+ ::before is a pseudo-element that allows us to insert generated content before an element's content.
+
+Example:
+ .box::before {
+     content: "Hello ";
+ }
+
+The generated content appears before the existing content.
+
+Important:
+ When using ::before, the content property is normally required.
+
+Example:
+ .box::before {
+     content: "→ ";
+     color: red;
+ }
+
+::after 
+ ::after inserts generated content after an element's content.
+
+Example:
+ .box::after {
+     content: " ✓";
+     color: green;
+ }
+
+If:
+ <div class="box">Completed</div>
+
+ It can visually appear like:
+ Completed ✓
+
+::first-letter 
+ ::first-letter selects the first letter of an element's text.
+
+Example:
+ p::first-letter {
+     font-size: 45px;
+    color: purple;
+ }
+
+Only the first letter is styled
+Example:
+ H ello world
+ ↑
+ Styled
+
+::placeholder 
+ ::placeholder is used to style the placeholder text of an input.
+
+Example:
+ input::placeholder {
+     color: blue;
+ }
+
+HTML:
+ <input type="text" placeholder="Enter your name">
+ The placeholder text becomes blue
+
+Pseudo-Class vs Pseudo-Element 
+Pseudo-Class
+ Used to select an element based on its state or position
+
+Examples:
+ :first-child
+ :nth-child()
+ :nth-last-child()
+
+Pseudo-Element
+ Used to style a specific part of an element or generate content
+Examples:
+ ::first-line
+ ::first-letter
+ ::before
+ ::after
+ ::placeholder
+
+Easy Difference:
+ Pseudo-Class
+       ↓
+ Selects based on state/position
+
+ Pseudo-Element
+       ↓
+ Styles a part / generated content
+ 
+CSS Box Model
+ The CSS Box Model describes how every HTML element is represented as a rectangular Box
+ It consists of four main parts:
+
+        ┌─────────────────────────────┐
+        │           Margin            │
+        │  ┌───────────────────────┐  │
+        │  │        Border         │  │
+        │  │  ┌─────────────────┐  │  │
+        │  │  │     Padding     │  │  │
+        │  │  │  ┌───────────┐  │  │  │
+        │  │  │  │  Content  │  │  │  │
+        │  │  │  └───────────┘  │  │  │
+        │  │  └─────────────────┘  │  │
+        │  └───────────────────────┘  │
+        └─────────────────────────────┘
+
+The four parts are:
+ Content
+ Padding
+ Border
+ Margin
+
+Content
+ Content is the actual data inside an element
+ It can be:
+ Text
+ Image
+ Video
+ Other HTML content
+ The width and height  properties normally control the content area's dimensions
+Example:
+ .box {
+    width: 300px;
+    height: 100px;
+ }
+
+Padding
+ Padding is the space between the content and the border
+Example:
+ .box {
+   padding: 20 px;
+ }
+
+Meaning:
+  Border
+        ↓ 
+ ┌─────────────────┐ 
+ │ Padding         │ 
+ │ ┌───────────┐   │ 
+ │ │ Content   │   │ 
+ │ └───────────┘   │ 
+ └─────────────────┘
+
+ Padding creates internal space inside the element 
+
+Margin  
+ Margin is the space outside the border
+ It creates space between an element and other elements
+Example:
+  .box {
+    margin: 20px;
+  }
+
+         Margin
+            ↓ 
+      ┌─────────────┐ 
+      │    Border   │ 
+      │   Content   │ 
+      └─────────────┘ 
+            ↑ 
+        Outside 
+
+ padding -> Space inside the border
+ Margin -> Space outside the border
+
+Border
+ A border surrounds the content and padding
+
+Example:
+  .box {
+     border: 2px solid red;
+  }
+
+ A border can have:
+ Border width
+ Border Style
+ Border color
+
+Separate properties
+ .box {
+     border-width: 2px;
+     border-style: solid;
+     border-color: red;
+ }
+
+Shorthand
+ Instead of writing all three:
+ border: 2px Solid red;
+
+Border Radius
+ border-radius is used to make the corners of a box rounded
+
+Example:
+ .box {
+    border: 2px solid black;
+    border-radius: 10px;
+ }
+ Large valuess create more rounded corners
+
+Margin values
+ Margin can be applied to all four sides
+ .box {
+   margin: 20px;
+ }
+
+ This applies:
+ Top    -> 20px
+ Right  -> 20px 
+ Bottom -> 20px
+ Left   -> 20px
+
+Margin With Four values
+ .box {
+    margin: 10px 20px 30px 40px;
+ }
+ The order is:
+ Top -> Right -> Bottom -> Left
+
+Margin With Two values
+ .box {
+    margin: 10px 20px;
+ }
+ 
+Meaning:
+ Top + Bottom -> 10px
+ Left + Right -> 20px
+
+Individual Margin properties
+ You can set each side separately:
+ .box {
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+ }
+
+Padding Shorthand
+ Padding works similarly to margin 
+
+One value 
+ padding: 20px;
+
+All four sides:
+ Top    -> 20px
+ Right  -> 20px
+ Bottom -> 20px
+ Left   -> 20px
+
+Two values
+ Padding: 10px 20px;
+
+ Top + Bottom -> 10px
+ Left + right -> 20px
+
+Four values
+ Padding: 10px 20px 30px 40px;
+
+Order:
+ Top -> Right -> Bottom -> Left
+
+Total width and Height
+ The actual space occupied by an element can be larger than  its declared width and height
+
+Total Width
+ Total width =
+ Content Width 
+ + Left Padding 
+ + Right Padding 
+ + Left Border 
+ + Right Border 
+ + Left Margin 
+ + Right Margin
+
+Total Height
+ Total Height =
+ Content Height
+ + Top Padding 
+ + Bottom Padding 
+ + Top Border 
+ + Bottom Border 
+ + Top Margin 
+ + Bottom Margin
+
+Example of Box Model Calculation
+ Suppose:
+    .box {
+      width: 200px;
+      padding: 15px;
+      border: 10px solid red;
+      margin: 5px;
+    }
+
+Total Width:
+ 200
+ + 15 + 15
+ + 10 + 10
+ + 5 + 5
+ = 260px
+
+ So the total horizontal space is:
+ 260px
+
+Margin collapse
+ Margin Collapse occurs when vertical margins of certain-level elements overlap
+ When two vertical margins collapse, the resulting margin is generally the larger of the two margins, rather than their sum 
+
+Example:
+ .box1 {
+     margin-bottom: 30px;
+ }
+
+ .box2 {
+     margin-top: 20px;
+ }
+
+You might expect:
+ 30px + 20px = 50px
+
+ But when these vertical margins collapse:
+ Maximum(30px, 20px)
+ = 30px
+
+ So the effective gap is generally:
+ 30px
+
+Important Point About Margin Collapse
+ Margin collapse mainly applies to vertical margins of block-level elements
+ It does not mean that every pair of margins always collapses
+ For example, horizontal margins do not collapse in the same Way
+
+Important Difference
+ Property	          Meaning
+ content	          Actual content
+ padding	          Space between content and border
+ border	            Surrounds content and padding
+ margin	            Space outside the border
+
+Complete Example:
+ <!DOCTYPE html>
+ <html>
+ <head>
+
+ <style>
+
+ .box
+ {
+   width: 20px;
+   height: 100px;
+
+   padding: 20px;
+
+   border: 5px solid black;
+
+   margin: 30px;
+
+   border-radius: 10px;
+ }
+ </style>
+ </head>
+ <body>
+ <div class="box">
+     Hello World
+ </div>
+
+ </body>
+ </html>
+
+ Here:
+
+ width         -> Content width
+ Height        -> content height
+ padding       -> space inside
+ border        -> Boundary
+ margin        -> Space outside
+ border-radius -> Rounded corners
+
+Font Family
+ The font-family property is used to change the typeface of text
+
+Example:
+ h1 {
+   font-family: Arial;
+ }
+
+You can provide multiple fonta as fallbacks:
+ h1 {
+   font-family: Arial, sans-serif;
+ }
+ If Arial is unavailable, the browser uses sans-serif
+
+Common geneeric families:
+ serif
+ sans-serif
+ monospace
+ cursive
+ fantasy
+
+Font size
+ The font-size property changes the size of text
+Example:
+ p {
+  font-size: 20px;
+ }
+
+Commonly used units include:
+ px
+ em
+ rem
+ %
+ For now, px is the simplest unit to understand 
+
+Font Style
+ The font-style property controls whether text is normal, italic, etc 
+
+Example:
+ p {
+  font-style: italic;
+ }
+
+Common values:
+ normal
+ italic
+ oblique
+
+Font Weight
+ The font-weight property controls the thickness of text
+Example:
+ p {
+  font-weight: bold;
+ }
+
+Common values:
+ normal
+ bold
+ lighter
+ bolder
+
+ Numeric values can also be used:
+ p {
+  font-weight: 700;
+ }
+
+Generally:
+ 400 -> normal
+ 700 -> bold 
+ 
+Google Fonts
+ Google Fonts can be used to add additional fonts to a website
+ You can select a font from google Fonts and include it in your HTML/CSS
+ One Common method is using a <link> in the <head>:
+
+ <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+ Then use it in CSS:
+ body {
+   font-family: "Poppins", sans-serif;
+ }    
+
+Another method is using @import inside CSS:
+ @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');)
+Then:
+ body {
+   font-family: "Poppins", sans-serif;
+ }
+
+Line Height
+ The Line-height property controls the vertical space between lines of text
+Example:
+ p {
+     line-height: 1.5;
+ }
+
+It can also be given using a unit:
+ p {
+   line-height: 30px;
+ }
+ Increasing line-height can make patragraphs easier to read 
+
+Letter spacing
+ The letter-spacing property controls the space between individual characters
+Example:
+  h1 {
+      letter-spacing: 2px;
+  }
+
+Negative values can also be used:
+ h1 {
+   letter-spacing: -1px;
+ }
+
+Text alignment
+ The text-align property controls the horizontal alignment to text
+Example:
+ h1 {
+   text-align: center;
+ }
+
+Common values:
+ left
+ right
+ center
+ justify
+
+Example:
+ p {
+   tect-align:  justify;
+ }
+
+Text Transformation
+ The text-transform property changes the capitalization of text
+Uppercase
+ p {
+   text-transform: uppercase;
+ }
+
+Example:
+ hello world
+
+Becomes:
+ HELLO World
+
+Lowercase
+ p {
+   text-transform: lowercase;
+ }
+
+Capitalize
+ p {
+   text-transform: capitalize;
+ } 
+ The capitalizes the first letter of each word
+
+Text Decoration
+ The text-decoration property adds decorations to text
+Example:
+ p {
+   text-decoration: underline;
+ }
+
+Common values:
+ underline
+ overline
+ line-through
+ none
+
+Example:
+ p {
+   text-decoration: line-through;
+ }
+
+Text Decoration color
+ The color of a text decoration can be changed separately
+
+Example:
+ p {
+   text-decoration: underline;
+   text-decoration-style: dotted;
+ }
+
+Common styles include:
+ solid
+ double
+ dotted
+ dashed
+ wavy
+
+Text Decoration thickness
+ The thickness of the text decoration can be controlled using:
+ text-decoration-thickness
+Example:
+ p {
+   text-decoration: underline;
+   text-decoration-thickness: 2px;
+ }
+
+Colors in CSS
+ The color property changes the color of text
+
+Example:
+ p {
+   color: red;
+ }
+ Background color can be changed using:
+ background-color: yellow;
+
+Color Keywords
+ CSS provides predefined color name
+Example:
+ p {
+   color: red;
+ }
+
+Other examples:
+ blue
+ green
+ orange 
+ purple 
+ black 
+ white 
+ yellow
+There are many predifined CSS color notation
+
+Hexadecimal Colors
+ Colors can be represented using hexadecimal notation
+Example:
+ p {
+   color: #ff0000;
+ }
+
+Here:
+ #ff0000 -> red
+
+A common six-digit hex color follows:
+ #RRGGBB
+where:
+ RR -> red
+ GG -> green
+ BB -> Blue 
+ Each pair represents the intesity of that color component
+
+Example:
+ #000000 -> black
+ #ffffff -> white
+ #ff0000 -> red
+ #00ff00 -> green
+ #0000ff -> Blue
+
+RGB Colors
+RGB stands for:
+ red
+ green
+ blue
+
+Syntax:
+ color: rgb(255, 0, 0);
+
+ This represents red
+
+Each component generally ranges from:
+ 0 -> 255
+
+Example:
+ color: rgb(0, 255, 0);
+ Green
+
+RGBA Colors
+ RGBA adds an alpha channel to RGB
+ R → Red
+ G → Green
+ B → Blue
+ A → Alpha
+Example:
+ color: rgba(255, 0, 0, 0.5);
+ Here the last value controls transparency
+
+HSL Colors
+ HSL stands for:
+ H -> Hue
+ S -> Saturation
+ L -> Lightness
+
+Syntax:
+ color: hsl(0, 100%, 50%);
+ HSL provides another way to describe colors
+
+HSLA 
+ HSLA adds an alpha value to HSL
+ color: hsla(0, 100%, 50%, 0.5)
+Here:
+ H -> Hue
+ S -> Saturation
+ L -> Lightness
+ A -> Alpha
+
+Color Values Can Be Used in Other properties
+ The same color formats can be used for properties such as:
+ color
+ background-color
+ border-color
+ text-decoration-color
+
+Example:
+ .box {
+   color: white;
+   background-color: #000000;
+   border-color: red;
+ }
+
+CSS Specificity
+ Specificity determines which CSS rule is appliedd when multiple CSS rules target the same element
+ When multiple rules conflict, the rule with higher specificity generally gets higher priority
+
+Example:
+ p {
+   color: red;
+ } 
+
+ p {
+   color: blue;
+ }
+ Both rules have the same specificity
+ Therefore, the rule written later  wins:
+ color -> blue 
+
+Specificity Hierarchy
+ The basic specificity order is:
+ Inline Style 
+     ↓ 
+ ID Selector 
+     ↓ 
+ Class / Attribute / Pseudo-class 
+     ↓ 
+ Element Selector 
+     ↓ 
+ Universal Selector
+
+ Inline > ID > Class > Element > Universal
+
+Specificity Values
+ A simple way to undertand specificity is by assigning weights:
+
+ Universal Selector -> 0
+ Element Selector   -> 1
+ Class Selector     -> 10
+ Attribute Selector -> 10
+ Pseudo-class       -> 10
+ ID Selector        -> 100
+ Inline Style       -> 1000
+
+Example:
+ p { }
+ Specificity: 1
+
+ .box { }
+ specificity: 10
+
+ #heading { }
+ Specificity: 100
+
+ Inline:
+ <p style="color: red;">
+ Specificity: 1000
+
+Specificity Calculation
+ Specificity can be calculated by adding the values of the selectors
+
+Example:
+ <h1 id="title" class="heading">
+     Hello
+ </h1>
+
+CSS:
+ h1.heading#title {
+   color: red;
+ }
+
+Calculate:
+ h1       -> 1
+ .heading -> 10
+ #title   -> 100
+
+Total:
+ 1 + 10 + 100 = 111
+
+Therefore:
+ Specificity = 111
+
+Specificity with Multiple Classes
+Example:
+ .box.red {
+   color: red;
+ }
+
+Specificity:
+ .box -> 10
+ .red -> 10
+
+Total = 20
+ More selectors can increase specificity 
+
+Specificity Tie 
+ If two CSS rules have the same specificity, the rule that appears later in the CSS generally wins
+
+Example:
+ p (
+   color: red;
+ )
+
+ p {
+   color: blue;
+ }
+
+Both have:
+ Specificity = 1
+ The second rule comes later
+
+Therefore:
+ Final color -> blue
+
+CSS Cascade
+ CSS stands for:
+ Cascading Style Sheets
+ The cascade  is the process the browser uses to  decide which CSS declaration should win when multiple declarations apply to the same element
+ The cascade considers several factors, including:
+ Position and order of appearance
+ Specificity
+ Origin
+ Importance
+
+Position / Order of appearance
+ If completing rules have the same specificity, the rule apparing later generally takes precedence
+Example:
+ h1 {
+   color: red;
+ }
+
+ h1 {
+   color: green;
+ }
+
+Final result:
+ green
+
+!important
+ !important gives a Css declaration very high priority
+Example:
+ p {
+   color: red !important;
+ }
+ If another rule tries to change the same property:
+ p {
+   color: blue;
+ }
+ the red rule with !important wins
+
+Why Avoid Excessive !important?
+ Althrough !important can override  competing rules, using it too much makes CSS difficult to maintain
+
+Example:
+ p {
+   color: red !important;
+ }
+
+ p {
+   color: blue !important;
+ }
+ Now debugging becomes more difficult because multiple rules have been given unusually high priority
+
+Inline CSS and Specificity
+ Inline CSS has very high specificity compared with normal selectors
+Example:
+ <p style="color: red;">
+    Hello
+   </p>
+
+Normal CSS:
+ P {
+   color: blue;
+ }
+ The inline style normally wins:
+ Final color ->> red
+
+Example of Specificity conflict
+Consider:
+ 
+  <h1 id="title" class="heading">
+      Hello
+   </h1>
+
+CSS:
+  * {
+   color: gray;
+  }
+
+  h1 {
+   color: pink;
+  }
+
+  .heading {
+   color: blue;
+  }
+
+  #title {
+   color: red;
+  }
+
+Specificity:
+ *        -> 0
+ h1       -> 1
+ .heading -> 10
+ #title   -> 100
+
+Specificity Calculation Example
+Consider:
+ a.harry.rohan[href]:hover {
+   color: red;
+ }
+
+Calculate:
+ a      -> 1
+ .harry -> 10
+ .rohan -> 10
+ [href] -> 10
+ :hover -> 10
+
+Specificity vs Cascade
+Specificity
+ Determines the strebgth/weight of a selector
+
+Cascade
+ Determines which declaration wins when multiple declarations apply, considering factprs such as:
+ Order
+ Specificity
+ Origin
+ Importance
+
+CSS units
+ CSS units are used to define the size, spacing, and dimensions of HTML elements
+Example:
+ .box {
+   width: 200px;
+   height: 100px;
+ }
+
+  CSS Units 
+       ↓ 
+ ┌───────────────┐ 
+ │               │
+ Absolute      Relative 
+ Units         Units
+
+Absolute Units
+ Absolute units represent fixed sizes
+Common absolute units:
+ cm 
+ mm 
+ in 
+ pt 
+ pc 
+ px
+ For web development, px (pixel) is the most commonly used absolute unit 
+
+Pixel-px
+ px stands a fixed CSS length
+
+Example:
+ .box {
+   width: 200px;
+   height: 100px;
+ }
+
+Here:
+ width -> 200 pixels
+ height -> 100 pixels
+
+Use of px
+ Useful when we need relatively precise sizes, such as:
+ border: 2px solid black;
+
+Relative Units
+ Relative units change their size based on another value, such as:
+ Parent element
+ Root element
+ Viewport
+ They are useful for creating responsive layouts
+
+Important relative units:
+ %
+ em
+ rem
+ Vw 
+ vh 
+ vmin 
+ vmax 
+
+Percentage- %
+ % is generally relative to the parent element's corresponding size
+Example:
+ .container {
+   width: 500px;
+ }
+
+ .box {
+   width: 50%;
+ }
+
+ The .box will be 50% of its containing block's width 
+
+So approximately:
+ Parent width = 500px
+ 50% = 250px 
+
+em
+ em is a relative unit based on the font size of the element's parent for font-size calculations
+Example:
+ .parent {
+   font-size: 20px;
+ }
+
+ .child {
+   font-size: 2em;
+ }
+
+Then:
+ 2em = 2 × 20px
+     = 40px 
+
+rem
+ rem stands for Root EM 
+ It is relative to the font size of the root element (html)
+Example:
+ html {
+   font-size: 16px;
+ }   
+
+ .box {
+   font-size: 2rem;
+ }
+
+Then:
+ 2rem = 2 × 16px 
+      = 32px
+
+vw
+ vw stands for viewport width
+ 1vw = 1% of viewport width
+
+Example:
+ .box {
+   width: 50vw;
+ }
+
+ This makes the width equal to 50% of the viewport width 
+ If viewport width is:
+ 1000px
+ then:
+ 50vw = 500px 
+
+vh
+ vh stands for viewport height 
+ 1vh = 1% of viewport height
+Example:
+ .box {
+   height: 50vh;
+ }
+ If viewport height is:
+ 800px
+ then:
+ 50vh = 400px
+
+vmin
+ vmin represents 1% of the smaller dimension of the viewport 
+ It uses whichever is smaller:
+ viewport width
+        OR 
+ viewport height
+Example:
+ .box {
+   width: 50vmin;
+ }
+
+If:
+ viewport width = 1000px
+ viewport height = 800px
+ Then the smaller dimension is:
+ 800px
+Therefore:
+ 1vmin = 8px 
+ 50vim = 400px 
+
+vmax
+ vmax represents 1% of the larger dimension of the viewport
+ It uses whichever is larger:
+ viewport width
+      OR 
+ viewport height
+
+Example:
+ .box {
+   width: 50vmax;
+ }
+
+If:
+ viewport width = 100px
+ viewport height = 800px 
+
+ The larger dimension is:
+ 1000px
+
+Therefore:
+ 1vmax = 10px
+ 50vmax = 500px 
+
+ex and ch 
+ These are less commonly used relative units
+ex
+ ex is related to the x-height of the current font
+ch
+ ch is based on the width of the 0 character in the current font 
+
+Example:
+ .box {
+   width: 40ch;
+ }
+ This can be useful when controlling text-related widths
+
+Other CSS Units
+ Some other CSS units include:
+
+ cm → Centimeters
+ mm → Millimeters
+ in → Inches
+ pt → Points
+ pc → Picas
+ ex → x-height
+ ch → width of "0"
+
+Absolute vs Relative
+ Absolute	Relative
+ px	          %
+ cm	          em
+ mm	          rem
+ in	          vw
+ pt	          vh
+ pc	          vmin
+
+Display Property
+ The CSS display property controls how an HTML element is displayed and how it participates in the layout
+Syntax:
+ selector {
+  display: value;
+ }
+
+Example:
+ .box {
+   display: block;
+ } 
+
+Main Display Values
+ The most important values are:
+ display 
+   ↓ 
+ ├── block 
+ ├── inline 
+ ├── inline-block 
+ └── none
+
+Display: block 
+ A block-level element:
+ Starts on a new line
+ Usually takes the full available width
+ width and height can be applied 
+Example:
+ <div class="box">Hello</div>
+ <div class="box">world</div>
+
+ .box {
+  display: block;
+ }
+
+Output structure:
+ Hello
+ World
+Each element starts on a new line
+Common clock-level elements include:
+ <div>
+ <p>
+ <h1> to <h6>
+ <section>
+ <header>
+ <footer>
+
+Display: inline
+ An inline element:
+ Does not start on a new line
+ Takes only the space required by its content
+ width and height generally do not apply as they do for block-level elements
+
+Example:
+ <span>Hello</span>
+ <span>world</span>
+
+ span {
+     display: inline;
+ }
+
+Output Structure:
+ Hello World
+
+Common inline elements include:
+ <span>
+ <a>
+ <strong>
+ <em>
+
+Display: Inline-block
+ inline-block combines features of both inline and block
+ It:
+ Stays in the same line like an inline element
+ Allows width and height to be set like a block-level element
+ Allows padding and margins to be applied
+
+Example:
+.box {
+  display: inline-block;
+  width: 200px;
+  height: 100px;
+}
+ 
+ Multiple boxes can appears in the same line:
+ ┌──────────┐ ┌──────────┐ 
+ │ Box 1    │ │ Box 2    │ 
+ └──────────┘ └──────────┘
+
+ inline       -> Same line
+ block        -> New line
+ inline-block -> Same line + width/height
+
+display: none
+ display: none removes the element from the layout
+Example:
+ .box {
+  display: none;
+ }
+
+The element:
+ Is not displayed
+ Does not occupy space in the layout
+
+Example:
+ <p>Hello</p>
+ <p class="hide">Hidden text</p>
+ <p>world</p>
+ .hide {
+  display: none;
+ }
+
+ The result behaves like:
+ Hello
+ World
+ The hidden element does not leave an empty space
+
+display: none vs visibility: hidden
+ These two are different
+display: none
+ display: none;
+ Element is hidden and its space is removed
+
+visibility: hidden
+ visibility: hidden;
+ Element is hidden, but its space remains reserved
+
+Example:
+ display: none:
+ Hello
+ World
+
+ visibility: hidden:
+
+ Hello
+ [empty space]
+ world
+
+Changing Display Type
+ CSS can change the default display behavior of an HTML element
+Example:
+ <span class="box">Hello</span>
+ Normally <span> is inline
+
+We can make it vlock:
+ .box {
+   display: block;
+ }
+
+Similarly, a block element can be made inline:
+ .box {
+  display: inline;
+ }
+
+Block vs Inline vs Inline-Block
+ Property	               Block	    Inline	                             Inline-block
+ New line	               Yes	      No	                                 No
+ Takes available width	 Usually	  No	                                 No
+ Width/Height	           Can set	  Generally not applied as for block   Can set
+ Same line	             No	        Yes	                                 Yes
+
+CSS Shadow
+ Css shadows are used to add depth and visual effects to elements and text
+ There are two important shadow properties:
+ box-shadow
+ text-shadow
+
+box-shadow
+ box-shadow adds a shadow around an element's box
+Basic Syntax:
+ box-shadow: offset-x offset-y color;
+Example:
+ .card {
+   box-shadow: 10px 13px green;
+ }
+Here:
+ 10px -> Horizontal offset
+ 13px -> Vertical offset
+ green -> Shadow color
+
+box-shadow with Blur
+ A blur radius can  be addded to make the shadow software
+Syntax:
+ box-shadow: offset-x offset-y blur-redius color;
+Example:
+ .card {
+   box-shadow: 7px 5px 10px green;
+ }
+Here:
+ 7px -> Horixontal offset
+ 5px -> Vertical offset
+ 10px -> Blur radius
+ green -> color
+
+Spread Radius
+ The spread radius controls how much the shadow expands or shrinks
+Syntax:
+ box-shadow: offset-x offset-y blur-radius spread-radius color;
+
+Example:
+ .card {
+  box-shadow: 5px 5px 10px 20px green;
+ }
+Here:
+ 5px -> X offset
+ 5px -> Y offset
+ 10px -> Blur
+ 20px -> Spread
+ green -> Color
+
+inset 
+ The inset keyword makes the shadow appears inside the element instead of outside
+
+Example:
+ .card {
+  box-shadow: inset 3px 5px green;
+ }
+
+Multiple Box shadows
+ Multiple shadows can be applied by separating them with commas
+
+Example:
+ .card {
+  box-shadow:
+   3px 5px green,
+   4px 6px reed;
+ }
+
+ Each shadow is represented by: ,
+
+Negative Shadow Values
+ Negative offset values move the shadow in the opposite direction
+
+Example:
+ .card {
+  box-shadow: -10px -13px green;
+ }
+ The shadow moves towars the left and upward
+
+text-shadow
+ text-shadow is used to add a shadow to text 
+
+Syntax:
+ text-shadow: offset-x offset-y color;
+Example:
+ h2 {
+  text-shadow: 3px 4px red;
+ }
+
+Text Shadow with Blur
+ A blur radius can also be used with text-shadow 
+Example:
+ h2 {
+  text-shadow: 3px 2px 2px white;
+ }
+Syntax:
+ offset-X
+ offset-Y
+ blur-radius
+ color
+
+Multiple Text Shadow
+ Multiple shadows can also be applied to text by separating them with commas 
+Example:
+ h1 {
+  text-shadow:
+   2px 2px 3px red,
+   -2px -2px 3px blue;
+ }
+ This can be used to create different visual effects 
+
+CSS Outline
+ An outline ia a line drawn around an element, outside its border 
+Syntax:
+ outline: width style color;
+
+Example:
+ .box {
+  outline: 2px solid red;
+ }
+
+Outline vs Border
+ Both border and outline draw a line around an element, but they are different
+
+Border 
+ border: 2px solid red;
+ A border  is part of the element's box and can affect its dimensions/layout 
+
+outline
+ Outline: 2px solid red;
+ An outline is drawn outside the element and does not take up space in the normal layout 
+
+Outline styles
+ Outline supports styles such as:
+ solid
+ dashed
+ dotted
+ double
+
+Example:
+ .box {
+  outline: 3px dashed black;
+ }
+
+Outline-offset 
+ outline-offset controls the distance between the element and its outline 
+Example:
+ .box {
+   outline: 3px dashed black;
+   outline-offset: 5px;
+ }
+
+Here:
+ 3px -> Outline width 
+ dashed -> outline style
+ black -> outline color 
+ 5px -> Distance from element 
+
+Outline and Focus
+ Outlines are commonly useful for showing which element currently has keyboard focus 
+Example:
+ buttton:focus {
+   outline: 2px solid blue;
+ }
+ This makes the focused button visually identifiable 
+
+Styling Lists 
+ CSS Provides properties to customize the appearence of HTML lists 
+ The main property is:
+ list-style-type
+ It controls the marker/bullet style of list items
+
+list_style_type
+Unordered List
+ For <ul>, common values are:
+ disc → ● 
+ circle → ○ 
+ square → ■ 
+ none → No marker
+
+Example:
+ ul {
+  list-style-type: square;
+ }
+
+HTML:
+ <ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+  </ul>
+
+Ordered List
+ For <ol>, list-style-type can change the numbering style
+Common values:
+ decimal              → 1, 2, 3
+ decimal-leading-zero → 01, 02, 03
+ lower-roman          → i, ii, iii
+ upper-roman          → I, II, III
+ lower-alpha          → a, b, c
+ upper-alpha          → A, B, C
+
+Example:
+ ol {
+  list-style-type: upper-roman;
+ }
+
+Output:
+ I.   Home 
+ II.  About 
+ III. Contact
+
+list-style-position
+ The list-style-position property controls where the list marker is positioned
+
+Two main values:
+inside
+ The marker is placed inside the content area
+ ul {
+  list-style-position: inside;
+ }
+
+outside
+ The marker is placed outside the content area 
+ ul {
+  list-style-position: outside;
+ }
+ Outside is the default behavior for normal lists 
+
+Removing List Markers
+ To remove bullets or numbers:
+  ul {
+    list-style-type: none;
+  }
+
+Or using the shorthand:
+ ul {
+  list-style: none;
+ }
+ This is commonly used when creating navigation bars 
+
+Example:
+ ul {
+  list-style: none;
+ }
+ 
+Using an Image as a list Markers
+ Css can use an image as the marker of a list item
+Property:
+ list-style-image
+
+Example:
+ ul {
+     list-style-image: url("arrow.png");
+ }
+ Now the image is used instead of the normal bullet.
+ 
+Important
+ The image should be placed inside the url() function:
+ url("image.png")
+
+list-style Shorthand
+ Instead of writing multiple list-style properties separately, CSS provides the shorthand:
+ list-style
+
+Example:
+ ul {
+    list-style: square inside;
+ }
+It can combine list-style properties in one declaration
+
+Custom List Markers
+ A custom value can also be used as a list marker.
+Example:
+ul {
+    list-style-type: "🔥";
+ }
+Output idea:
+ 🔥 Home
+ 🔥 About
+ 🔥 Contact
+ This allows custom symbols/emojis to be used as markers
+
+Creating a Navbar Using a List 
+ Lists are commonly used to create navigation bars
+HTML:
+ <nav>
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+    </ul>
+ </nav>
+
+First remove the default bullets:
+ ul {
+     list-style: none;
+ }
+
+Then make the list items appear horizontally:
+ li {
+     display: inline;
+ }
+
+Now the items can appear like:
+ Home    About    Contact
+
+Basic Navbar Example
+ ul { 
+    list-style: none;
+ }
+ li { 
+    display: inline;
+    margin: 10px;
+ }
+
+Why Lists are useful for navbars 
+ Lists provide a structured way to group navigation links
+
+Example:
+
+ <nav>
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+    </ul>
+ </nav>
+
+ CSS can then remove the default list markers and arrange the items horizontally
+ 
+Overflow 
+ Overflow occurs when the content inside an element is larger than the available size of that element
+Example:
+ .box {
+    width: 200px;
+    height: 100px;
+ }
+ If the content is larger than this area, it can overflow outside the box
+ The CSS overflow property controls what happens to this extra content
+ 
+Syntax:
+ selector {
+    overflow: value;
+ }
+Example:
+ .box {
+    width: 200px;
+    height: 100px;
+    overflow: hidden;
+ }
+ 
+overflow: visible 
+ visible is the default value
+ The overflowing content remains visible outside the element
+Example:
+ .box {
+    width: 200px;
+    height: 100px;
+    overflow: visible;
+ }
+Concept:
+ ┌──────────────┐
+ │ Content      │
+ │ Content      │
+ └──────────────┘
+       ↓
+ Extra content can remain visible
+ outside the box
+
+overflow: scroll 
+ scroll adds scrollbars so that the overflowing content can be accessed
+Example:
+ .box {
+    width: 200px;
+    height: 100px;
+    overflow: scroll;
+ }
+
+Concept:
+ ┌──────────────┐
+ │ Content      │
+ │ Content      │
+ │ Content      │
+ │          ↕   │
+ └──────────────┘
+ The user can scroll to see the hidden content
+
+overflow: auto 
+ auto adds scrollbars when necessary 
+Example:
+ .box {
+    width: 200px;
+    height: 100px;
+    overflow: auto;
+ }
+ If the content fits:
+ No scrolling needed
+ If the content overflows:
+ Scrollbar appears
+
+visible → Show overflow 
+hidden → Hide overflow 
+scroll → Add scrolling 
+auto → Scroll only when needed
+
+overflow-X
+ overflow-x controls overflow in the horizontal direction.
+
+Example:
+ .box {
+     overflow-x: scroll;
+ }
+
+It controls the:
+ ← Horizontal →
+ overflow
+
+overflow-y 
+ overflow-y controls overflow in the vertical direction.
+
+Example:
+ .box {
+     overflow-y: scroll;
+ }
+
+It controls:
+ ↑
+ │
+ │ Vertical
+ │
+ ↓
+ overflow
+
+Overflow-x and overflow-y Together 
+ You can control both directions separately
+Example:
+ .box {
+     overflow-x: hidden;
+     overflow-y: auto;
+ }
+ 
+This means:
+ Horizontal → Hidden
+ Vertical   → Auto
+
+Overflow Shorthand 
+ The overflow property can control both horizontal and vertical overflow.
+Example:
+ .box {
+    overflow: hidden;
+}
+
+This applies to both:
+ overflow-x
+ overflow-y
+
+You can also provide two values:
+ .box {
+    overflow: hidden auto;
+ }
+
+Here:
+ First value  → overflow-x
+ Second value → overflow-y
+
+So:
+ overflow-x → hidden
+ overflow-y → auto
+
+Position Property
+ The position property is used to control how an element is positioned on a webpage.
+Syntax:
+ selector {
+    position: value;
+ }
+
+Main values:
+ static
+ relative
+ absolute
+ fixed
+ sticky
+
+Position can be controlled using:
+ top
+ right
+ bottom
+ left
+
+position: static 
+ static is the default position of an element
+ The element follows the normal flow of the webpage
+Example:
+ .box {
+     position: static;
+ }
+With static positioning, properties like:
+ top
+ right
+ bottom
+ left
+ do not move the element as they do with positioned elements
+
+Position: relative
+ A relatively positioned element is moved relative to its original position.
+Example:
+ .box {
+     position: relative;
+     left: 30px;
+     top: 20px;
+ }
+
+The element moves:
+ 30px → right
+ 20px → down
+
+Important Point
+ The original space occupied by the element is still preserved.
+
+Example:
+ Before:
+ [ Box 1 ]
+ [ Box 2 ]
+ [ Box 3 ]
+
+After moving Box 2:
+ [ Box 1 ]
+       [ Box 2 ]
+ [ Box 3 ]
+ Box 2 moves, but its original space remains reserved
+
+position: absolute 
+ An absolutely positioned element is positioned relative to its nearest positioned ancestor
+Example:
+ .parent {
+     position: relative;
+ }
+.child {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+ }
+
+Here: 
+ .parent
+    ↓
+ position: relative 
+    ↓
+ .child
+    ↓
+ position: absolute
+
+Important Point
+ An absolutely positioned element is removed from the normal document flow
+Therefore, other elements behave as if the absolute element is not occupying its original space.
+
+Common Pattern
+ .parent {
+     position: relative;
+ }
+
+  .child {
+    position: absolute;
+    top: 0;
+    right: 0;
+ }
+
+ This is commonly used to position an element inside a container
+
+position: fixed 
+ A fixed element is positioned relative to the viewport
+ It stays in the same place even when the page is scrolled
+
+Example:
+ .box { 
+    position: fixed;
+    top: 10px;
+    right: 20px;
+ }
+
+When the user scrolls:
+
+ Page scrolls ↓
+
+ Fixed element
+      ↓
+ Stays in the same screen position
+
+Common Uses
+ Fixed navigation bars
+ Floating buttons
+ Fixed headers
+ Chat buttons
+
+position: sticky 
+ sticky is a combination of relative-like behavior and fixed-like behavior
+ The element behaves normally until a specified scrolling position is reached. Then it sticks to that position within its scrolling/container context
+Example:
+ h2 {
+     position: sticky;
+     top: 0;
+ }
+When scrolling:
+ Before reaching top:
+ Heading
+    ↓
+ Normal position
+
+After reaching top:
+ Heading
+ ────────────
+ Sticks while its container allows
+
+Common Uses
+ Sticky headings
+ Sticky navigation
+ Section headers
+
+sticky → normal first → sticks while scrolling
+
+top, right, bottom, left 
+ These properties are used to control the position of positioned elements.
+Example:
+ .box {
+     position: relative;
+     top: 20px;
+     left: 30px;
+ }
+Meaning:
+ top: 20px
+ → move downward
+
+ left: 30px
+ → move toward the right
+
+Other properties:
+ right: 20px;
+ bottom: 20px;
+
+These properties are useful with:
+ relative
+ absolute
+ fixed
+ sticky
+
+z-index 
+ z-index controls the stacking order of overlapping elements.
+ A higher z-index generally places an element in front of another overlapping element.
+Example:
+ .box1 {
+     position: relative;
+     z-index: 1;
+ }
+ .box2 {
+     position: relative;
+     z-index: 2;
+ }
+Here:
+ box2
+   ↓
+ higher z-index
+   ↓
+ appears above box1
+
+z-index becomes useful when elements overlap
+
+Example:
+        Box 2
+      ┌────────┐
+      │        │
+   ┌──┼────────┼──┐
+   │  │  Box 1 │  │
+   └──┴────────┴──┘
+ If box2 has a higher stacking order, it can appear in front
+
+ z-index → controls front/back order
+
+Position Comparison 
+ z-index controls the stacking order of overlapping elements.
+
+A higher z-index generally places an element in front of another overlapping element.
+
+Example:
+
+.box1 {
+    position: relative;
+    z-index: 1;
+}
+
+.box2 {
+    position: relative;
+    z-index: 2;
+}
+
+Here:
+
+box2
+  ↓
+higher z-index
+  ↓
+appears above box1
+Important
+
+z-index becomes useful when elements overlap.
+
+Example:
+
+        Box 2
+      ┌────────┐
+      │        │
+   ┌──┼────────┼──┐
+   │  │  Box 1 │  │
+   └──┴────────┴──┘
+
+If box2 has a higher stacking order, it can appear in front.
+
+Memory Trick:
+z-index → controls front/back order
+
+Position Comparison 
+ Position   	Reference / Behavior	                   Stays during scroll
+ static	      Normal document flow	                       No
+ relative	    Original position                     	   No
+ absolute	    Nearest positioned ancestor                No
+ fixed	      Viewport                                     yes 
+ sticky	      Normal until threshold, then sticks	       Yes, within its context
+
+Relative vs Absolute 
+ Relative
+ .box {
+     position: relative;
+     left: 30px;
+ }
+
+ Original position
+       ↓
+     [BOX]
+       ↓
+ moves from its original position
+       ↓
+ original space remains
+
+Absolute
+ .box { 
+    position: absolute;
+    left: 30px;
+ }
+ Removed from normal flow
+       ↓
+ Positioned relative to nearest positioned ancestor
+
+Relative → moves from its own original position
+Absolute → positioned relative to positioned ancestor
+
+CSS Variable 
+ CSS Variables are custom properties used to store values that can be reused throughout CSS 
+ They are useful when the same value, such as a color, is used many times 
+
+Example:
+ :root {
+  --primary-color: blue;
+ }
+
+Here:
+ --primary-color -> variable name 
+   blue          -> Variable value 
+
+Why Use Css Variable?
+ Suppose a website uses the same color many times:
+ nav {
+  background-color: blue;
+ }
+
+ .button {
+  background-color: blue;
+ }
+
+ .heading {
+    color: blue;
+ }
+
+If we want to change blue to red, we would have to change it in multiple places.
+With a CSS variable:
+
+ :root {
+    --primary-color: blue;
+ }
+
+Use it:
+ nav {
+     background-color: var(--primary-color);
+ }
+
+ .button {
+    background-color: var(--primary-color);
+}
+
+Now changing:
+
+ --primary-color: red;
+
+changes all places using that variable
+
+ Main Benefit
+ One variable
+      ↓
+ Used in many places
+      ↓
+ Change once
+      ↓
+ All related styles update
+
+Declaring a CSS Variable 
+ CSS variables are declared using two hyphens --
+
+Syntax:
+ --variable-name: value;
+Example:
+ :root {
+    --primary-color: blue;
+    --secondary-color: lightblue;
+ }
+
+Using a CSS Variable-- var()
+ The var() function is used to access a CSS variable.
+
+Syntax:
+ var(--variable-name)
+
+Example:
+ :root {
+     --primary-color: blue;
+ }
+ 
+ h1 {
+     color: var(--primary-color);
+ }
+
+Here:
+
+ --primary-color
+        ↓
+      blue
+        ↓
+ var(--primary-color)
+        ↓
+ color: blue
+
+:root 
+ :root represents the root element of the document
+
+CSS variables declared inside :root are commonly used as global variables
+Example:
+ :root {
+     --primary-color: blue;
+     --secondary-color: lightblue;
+ }
+
+These variables can generally be used by elements throughout the document.
+
+Global CSS Variable 
+ A global variable can be used throughout the document.
+
+Example:
+ :root {
+     --main-color: blue;
+ }
+
+ h1 {
+     color: var(--main-color);
+ }
+
+ p {
+     color: var(--main-color);
+ }
+ Both h1 and p can use the same variable
+
+Local CSS Variable 
+ A CSS variable can also be declared inside a specific selector.
+
+Example:
+ .box {
+     --main-color: red;
+ }
+
+The variable is available to the element and its descendants within that scope.
+
+Example:
+ .box { 
+     --main-color: red;
+ }
+
+ .box p {
+     color: var(--main-color);
+ }
+Difference
+ Global Variable
+ → available throughout the document
+
+ Local Variable
+ → available within its scope
+
+Local Variable Can Override Global Variable 
+ A local variable can have the same name as a global variable 
+ 
+Example:
+ :root {
+     --main-color: blue;
+ }
+
+ .box {
+    --main-color: red;
+ }
+
+ .box p {
+     color: var(--main-color);
+ }
+
+Here:
+ Global --main-color → blue
+
+Inside .box:
+ --main-color → red
+
+ So the paragraph inside .box uses:
+ red
+
+CSS Variable Inheritance 
+ CSS custom properties can be inherited by child elements.
+
+Example:
+ .box {
+     --main-color: blue;
+ }
+
+ .box p {
+    color: var(--main-color);
+ }
+
+The child <p> can use the variable defined on its parent .box.
+
+Think:
+ Parent
+   ↓
+ CSS Variable
+   ↓
+ Child
+   ↓
+ Can inherit/use variable
+
+Fallback Value 
+ A fallback value can be provided inside var()
+
+Syntax:
+ var(--variable, fallback-value)
+
+Example:
+ h1 {
+     color: var(--main-color, black);
+ }
+
+Meaning:
+ If --main-color exists
+        ↓
+ Use --main-color
+
+ Otherwise
+         ↓
+ Use black
+
+Example
+ color: var(--primary-color, blue);
+
+Here:
+ --primary-color → preferred value
+ blue            → fallback value
+
+CSS Variables can Store Different Values 
+ CSS variables are not limited to colors
+
+They can store values such as:
+ :root {
+     --main-color: blue;
+     --opacity: 0.5;
+     --font-size: 20px;
+     --spacing: 10px;
+ }
+
+Use them:
+ .box {
+     color: var(--main-color);
+     opacity: var(--opacity);
+     font-size: var(--font-size);
+     padding: var(--spacing);
+ }
+
+Benefits 
+ Reusable values 
+ Easier theme changes 
+ Less repetition 
+ Easier maintenance 
+ Can have global or local scope 
+ Can  be inherited by child elemments
+
+Media Queries 
+ Media Queries are used to apply different CSS styles depending on the characteristics of the device or screen
+ They are mainly used to make websites responsive
+
+Responsive website:
+
+ Desktop
+    ↓
+ Tablet
+    ↓
+ Mobile
+
+ The website automatically adjusts its layout and styling according to the screen size
+
+Why Use Media Queries?
+ Without media queries, a website designed for a large screen may not look good on a mobile screen
+ Media queries allow us to change CSS for different screen sizes
+
+Example:
+ Large screen
+     ↓
+ Normal layout
+
+ Small screen
+     ↓
+ Different layout
+
+Basic Syntax 
+ @media screen and (max-width: 800px)
+ {
+     /* CSS rules */
+ }
+
+Here:
+ @media       → Starts the media query
+ screen       → Media type
+ max-width    → Condition
+ 800px        → Maximum screen width
+
+ The CSS inside the media query is applied when the condition is true
+
+max-width 
+max-width means:
+ Apply these styles when the  screen width is 800px or less 
+
+Example:
+ @media screen and (max-width: 800px)
+ {
+     body {
+         background-color: lightblue;
+     }
+ }
+
+So:
+ Width ≤ 800px
+       ↓
+ Media query applies
+       ↓
+ Background becomes lightblue
+
+min-width 
+min-width means:
+ Apply these styles when the screen width is at least the specified value.
+
+Example:
+ @media screen and (min-width: 800px)
+ {
+     body {
+        background-color: lightgreen;
+     }
+ }
+
+Changing Layout with Media Queries 
+Suppose we have:
+
+ .container {
+     display: flex;
+ }
+
+For a smaller screen, we can change the layout:
+ @media screen and (max-width: 600px)
+ {
+     .container {
+         flex-direction: column;
+     }
+ }
+
+So:
+ Large screen
+ → Horizontal layout
+
+Small screen
+ → Vertical layout
+
+ This is one of the most common uses of media queries
+
+Changing Font Size 
+ Media queries can also change font sizes
+Example:
+ h1 {
+     font-size: 40px;
+ }
+
+ @media screen and (max-width: 600px)
+ {
+     h1 {
+         font-size: 25px;
+     }
+ }
+
+Result:
+ Large screen → 40px
+ Small screen → 25px
+
+Multiple Conditions 
+ Media queries can contain multiple conditions.
+Example:
+ @media screen and (min-width: 600px) and (max-width: 1000px)
+ {
+     body {
+         background-color: lightblue;
+     }
+ }
+
+The CSS applies when:
+ 600px ≤ screen width ≤ 1000px
+
+Screen 
+ screen is a media type used for screens such as computers, tablets and phones.
+
+Example:
+ @media screen and (max-width: 600px)
+ {
+     /* CSS */
+ }
+ For basic responsive web development, screen is the media type you will commonly encounter
+ */
+
+Media Query Example 
+ <!DOCTYPE html> 
+ <html> 
+ <head> 
+ <style>
+ body { 
+    background-color: white; 
+ } 
+
+ h1 { 
+      font-size: 40px; 
+ } 
+ @media screen and (max-width: 600px) 
+ { 
+    body { 
+        background-color: lightblue;
+       } 
+        h1 { 
+          font-size: 25px; 
+    } 
+ }
+  </style>
+  </head> 
+  <body> 
+  <h1>Hello World</h1>
+  </body>
+  </html>
+ 
+Common Media Query Conditions 
+Maximum width
+ @media screen and (max-width: 600px)
+ Used mainly to target smaller screens
+
+Minimum width
+ @media screen and (min-width: 600px)
+ Used to target screens at or above a certain width
+
+Media Queries and Responsive Design 
+            Responsive Website 
+                    ↓ 
+               Media Queries 
+                    ↓ 
+       ┌────────────┼────────────┐ 
+       ↓            ↓            ↓ 
+       Desktop   Tablet        Mobile 
+          ↓        ↓             ↓ 
+        Different CSS styles when needed
+ The goal is to make the same website adapt to different screen sizes rather than 
+ creating completely separate websites
+
+float 
+ The CSS float property is used to move an element to the left or right of its containing element.
+
+Syntax:
+ selector {
+     float: value;
+ }
+
+Main values:
+ left
+ right
+ none
+
+float: left 
+ Moves an element to the left side.
+
+Example:
+ img {
+     float: left;
+ }
+
+The content around the image can flow alongside it
+ ┌─────────┐  Text Text Text
+ │  Image  │  Text Text Text
+ │         │  Text Text Text
+ └─────────┘  Text Text Text
+
+float: right  
+ Moves an element to the right side.
+
+Example:
+ img {
+     float: right;
+ }
+
+Text can flow around the left side of the floated element.
+ Text Text Text  ┌─────────┐
+ Text Text Text  │  Image  │
+ Text Text Text  │         │
+ Text Text Text  └─────────┘
+
+float: none 
+ none means the element does not float
+ img {
+     float: none;
+ }
+ none is the default value
+
+Float with Text 
+ One of the original purposes of float was to allow text to wrap around images, similar to layouts commonly seen in newspapers and blogs.
+
+Example:
+ <img src="image.jpg" alt="Example">
+
+ <p>
+    This is some text that can flow around the image
+ </p>
+ img {
+     float: left;
+     margin-right: 10px;
+ }
+
+The image moves left and the text flows around it
+
+Problem with Float 
+ Floated elements can sometimes cause the parent container to collapse or fail to contain the floated content properly
+
+Example:
+ Parent container
+ ┌────────────────────────┐
+ │                        │
+ └────────────────────────┘
+
+     Float
+       ↓
+    ┌──────┐
+    │Image │
+    └──────┘
+The parent may not automatically account for the floated child's height in the way you expect
+
+display: flow-root 
+ flow-root can be used to create a new block formatting context and help the parent properly contain floated children.
+
+Example:
+ .parent {
+     display: flow-root;
+ }
+
+Think:
+ Parent
+  d  ↓
+ display: flow-root
+   ↓
+ Contains floated children
+
+clear 
+ The clear property controls whether an element can appear beside floated elements.
+
+Syntax:
+ selector {
+     clear: value;
+ }
+
+Main values:
+ left
+ right
+ both
+ none
+
+clear: left 
+ Prevents the element from appearing beside a left-floated element
+
+Example:
+ .box {
+     clear: left;
+ }
+ The element moves below the left-floated content when necessary
+
+clear: right 
+ Prevents the element from appearing beside a right-floated element
+
+ .box {
+     clear: right;
+ }
+
+clear: both 
+ Prevents the element from appearing beside both left- and right-floated elements
+
+Example:
+ .footer {
+    clear: both;
+ }
+This is commonly used when you want the next section to start below all floated elements
+
+clear: none 
+ Allows the element to appear beside floated elements
+
+ .box {
+     clear: none;
+ }
+This is the default behavior
+
+Float vs Clear
+ Property	   Purpose
+ float	      Moves an element left or right
+ clear	      Controls whether an element can appear beside floats
+
+Float vs Modern Layout
+ float is important to understand, especially for older websites and for understanding existing CSS
+ However, Flexbox and CSS Grid are generally better suited for creating modern page layouts
+
+Use:
+ Float
+  ↓
+ Mainly text wrapping / legacy layouts
+
+ Flexbox / Grid
+  ↓
+ Modern page layouts
+ 
+Flexbox
+ Flexbox (Flexible Box Layout) is a CSS layout system used to arrange elements in a row or column.
+
+It makes it easier to:
+ Arrange elements
+ Align elements
+ Create responsive layouts
+ Control spacing between elements
+
+To use Flexbox, make an element a flex container:
+ .container {
+     display: flex;
+ }
+
+The children of .container become flex items
+ .container
+     ↓
+ display: flex
+     ↓
+ ┌──────┬──────┬──────┐
+ │ Item │ Item │ Item │
+ └──────┴──────┴──────┘
+
+Flex Container and Flex Items 
+ The element with:
+ display: flex;
+ is called the flex container.
+
+ Its direct children are called flex items
+
+Example:
+ <div class="container">
+    <div>Item 1</div>
+    <div>Item 2</div>
+    <div>Item 3</div>
+ </div>
+ .container {
+     display: flex;
+ }
+
+Here:
+ .container → Flex Container
+ Item 1
+ Item 2
+ Item 3
+     ↓
+ Flex Items
+
+Main Axis and Cross Axis 
+ Flexbox works using two axes:
+
+Main Axis
+    →
+    ─────────────────
+
+Cross Axis
+    ↑
+    │
+    │
+    ↓
+
+By default:
+ flex-direction: row;
+
+So:
+ Main Axis   → Horizontal
+ Cross Axis  ↓ Vertical
+
+justify-content 
+ justify-content controls the alignment of flex items along the main axis.
+
+Example:
+ .container {
+     display: flex;
+     justify-content: center;
+ }
+
+Common values:
+ flex-start
+ flex-end
+ center
+ space-between
+ space-around
+ space-evenly
+
+flex-start
+ Items move toward the start
+ [1][2][3]────────
+
+flex-end
+ Items move toward the end
+ ────────[1][2][3]
+
+center
+ Items are centered
+ ────[1][2][3]────
+
+space-between
+ Equal space is placed between the items
+ [1]────[2]────[3]
+
+space-around
+ Space is placed around each item
+
+space-evenly
+ Equal space is placed between items and at the edges
+
+align-items 
+ align-items controls alignment along the cross axis
+
+Example:
+ .container {
+     display: flex;
+     align-items: center;
+ }
+
+Common values:
+ stretch
+ flex-start
+ flex-end
+ center
+
+For the default row direction:
+ justify-content → Horizontal
+ align-items     → Vertical
+
+Important
+ Don't memorize this as permanently horizontal/vertical
+
+Remember:
+ justify-content → Main Axis
+ align-items     → Cross Axis
+ The direction can change with flex-direction
+
+flex-direction 
+ flex-direction controls the direction in which flex items are arranged
+
+Row
+ flex-direction: row;
+
+Default:
+ [1] [2] [3] →
+
+Row Reverse
+ flex-direction: row-reverse;
+ ← [3] [2] [1]
+
+Column
+ flex-direction: column;
+ [1]
+  ↓
+ [2]
+  ↓
+ [3]
+
+Column Reverse
+ flex-direction: column-reverse;
+ [3]
+  ↑
+ [2]
+  ↑
+ [1]
+
+Flex Axis Changess with Direction 
+ This is important
+For:
+ flex-direction: row;
+ Main Axis  → Horizontal
+ Cross Axis ↓ Vertical
+
+For:
+ flex-direction: column;
+ Main Axis  ↓ Vertical
+ Cross Axis → Horizontal
+
+Therefore:
+ justify-content works on the main axis, and align-items works on the cross axis
+
+flex-wrap 
+ By default, flex items try to stay on one line.
+
+flex-wrap allows items to move to another line when there isn't enough space.
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+Without wrapping:
+
+[1][2][3][4][5][6]
+
+With wrapping:
+
+[1][2][3][4]
+[5][6]
+
+Common values:
+
+nowrap
+wrap
+wrap-reverse
+
+Default:
+
+flex-wrap: nowrap;
+
+wrap-reverse 
+ flex-wrap: wrap-reverse;
+ Items can wrap onto multiple lines, but the cross-axis direction of the lines is reversed
+
+align-content 
+ align-content controls the alignment of multiple flex lines along the cross axis.
+
+It becomes useful when:
+ flex-wrap: wrap;
+ creates multiple rows/columns
+
+Example:
+ .container {
+     display: flex;
+     flex-wrap: wrap;
+     align-content: center;
+ }
+
+Important Difference
+align-items
+ → Aligns items within a flex line
+
+align-content
+ → Aligns multiple flex lines
+
+flex-flow 
+ flex-flow is a shorthand for:
+ flex-direction
+ +
+ flex-wrap
+
+Example:
+ .container {
+     flex-flow: row wrap;
+ }
+
+This is equivalent to:
+ .container {
+     flex-direction: row;
+     flex-wrap: wrap;
+ }
+
+gap 
+ gap creates space between flex items.
+
+Example:
+ .container {
+     display: flex;
+     gap: 20px;
+ }
+
+Result:
+ [1]  20px  [2]  20px  [3]
+
+You can also use:
+ row-gap: 10px;
+ column-gap: 20px;
+
+Common Flexbox Mistake 
+Remember that:
+ justify-content
+and:
+ align-items
+ depend on the flex direction
+
+Don't simply memorize:
+ justify = horizontal
+ align = vertical
+
+Instead remember:
+ justify-content → Main Axis
+ align-items     → Cross Axis
+
+order 
+ order controls the visual order of individual flex items.
+
+Example:
+ .item1 {
+     order: 2;
+ }
+
+ .item2 {
+     order: 1;
+ }
+
+Then item2 appears before item1
+
+Default:
+ order: 0;
+
+Smaller order values appear earlier
+
+Example:
+ order: 1
+ order: 2
+ order: 3
+
+appears as:
+ 1 → 2 → 3
+
+flex-grow 
+ flex-grow controls how much a flex item can grow when extra space is available.
+
+Example:
+ .item1 {
+     flex-grow: 1;
+ }
+
+If two items have:
+ .item1 {
+     flex-grow: 1;
+ }
+
+ .item2 {
+     flex-grow: 2;
+ }
+
+ then, under the same relevant conditions, item 2 receives twice the growth share of item 1
+
+flex-shrink 
+ flex-shrink controls how much a flex item can shrink when there isn't enough space.
+
+Example:
+ .item1 {
+     flex-shrink: 1;
+ }
+
+Default:
+ flex-shrink: 1;
+
+align-self 
+ align-self allows one individual flex item to have its own cross-axis alignment.
+
+Example:
+ .item1 {
+     align-self: flex-end;
+ }
+
+While the container might have:
+ align-items: center;
+ item1 can override that alignment for itself
+
+align-items 
+ → controls all flex items 
+
+align-self 
+ → controls one flex item
+
+Important Flexbox Properties 
+ Container Properties
+ display
+ flex-direction
+ flex-wrap
+ flex-flow
+ justify-content
+ align-items
+ align-content
+ gap
+
+Item Properties
+ order
+ flex-grow
+ flex-shrink
+ align-self
+
+Grid  
+ CSS Grid is a CSS layout system used to arrange elements in rows and columns
+ It is especially useful for creating two-dimensional layouts
+
+To create a grid:
+ .container {
+     display: grid;
+ }
+
+Example:
+ ┌────────┬────────┬────────┐
+ │ Item 1 │ Item 2 │ Item 3 │
+ ├────────┼────────┼────────┤
+ │ Item 4 │ Item 5 │ Item 6 │
+ └────────┴────────┴────────┘
+
+Flexbox vs Grid
+Flexbox → Mainly one-dimensional
+           Row OR Column
+
+Grid    → Two-dimensional
+           Rows AND Columns
+
+grid-template-columns 
+ grid-template-columns defines the number and size of columns
+
+Example:
+ .container {
+     display: grid;
+     grid-template-columns: 100px 200px 100px;
+ }
+
+This creates:
+ Column 1 → 100px
+ Column 2 → 200px
+ Column 3 → 100px
+
+Example:
+ ┌───────┬────────────┬───────┐
+ │       │            │       │
+ │ 100px │    200px   │ 100px │
+ │       │            │       │
+ └───────┴────────────┴───────┘
+
+Grid Lines 
+ Grid lines are the lines that divide the grid into rows and columns
+
+Example:
+
+ 1       2       3       4
+ │       │       │       │
+ ├───────┼───────┼───────┤
+ │       │       │       │
+ ├───────┼───────┼───────┤
+ │       │       │       │
+
+ For 3 columns, there are 4 vertical grid lines
+ 3 columns → 4 column lines
+
+Grid Cell 
+ A grid cell is a single unit/box in the grid.
+
+Example:
+ ┌────────┬────────┐
+ │ Cell 1 │ Cell 2 │
+ ├────────┼────────┤
+ │ Cell 3 │ Cell 4 │
+ └────────┴────────┘
+
+ Each box is a grid cell
+
+Grid Track 
+ A grid track is the space between two adjacent grid lines.
+
+There are two types:
+ Column Track → vertical space
+ Row Track    → horizontal space
+
+Example:
+ ┌────────┬────────┐
+ │        │        │
+ │        │        │
+ └────────┴────────┘
+    ↑
+ Column Track
+
+Grid Area 
+ A grid area is a rectangular area of one or more grid cells.
+
+Example:
+ ┌────────┬────────┐
+ │        │        │
+ │  Area  │  Area  │
+ ├────────┼────────┤
+ │        │        │
+ └────────┴────────┘
+ A grid area can contain one or multiple cells
+
+grid-row 
+ grid-row controls where a grid item starts and ends across rows
+
+Example:
+ .item {
+     grid-row: 1 / 3;
+ }
+
+ This means the item starts at row line 1 and ends at row line 3
+ Therefore, it occupies:
+ Row 1
+ Row 2
+
+grid-column 
+ grid-column controls where a grid item starts and ends across columns.
+
+Example:
+ .item {
+     grid-column: 1 / 3;
+ }
+
+ The item occupies columns between line 1 and line 3
+ So it spans 2 columns
+
+Example:
+ ┌──────────────────┬────────┐
+ │      Item        │        │
+ │   spans 2 cols   │ Item   │
+ └──────────────────┴────────┘
+
+grid-row + grid-column 
+ We can control both dimensions
+
+ .item {
+     grid-row: 1 / 3;
+     grid-column: 1 / 3;
+ }
+
+ The item spans:
+ 2 rows × 2 columns
+
+Naming Grid Lines 
+ Grid lines can be given names.
+
+Example:
+ .container {
+     display: grid;
+     grid-template-columns:
+         [start] 100px
+         [middle] 100px
+         [end] 100px;
+ }
+
+Now the lines have names:
+ [start]    [middle]    [end]
+    │          │           │
+    ├──────────┼───────────┤
+
+ Named lines can then be used when positioning grid items
+
+grid-template-areas 
+ grid-template-areas allows us to create a layout by giving names to different areas.
+
+Example:
+ .container {
+     display: grid;
+
+     grid-template-areas:
+         "header header"
+         "sidebar main"
+         "footer footer";
+ }
+
+ This creates a layout like:
+ ┌───────────────┐
+ │     header    │
+ ├───────┬───────┤
+ │sidebar│ main  │
+ ├───────┴───────┤
+ │     footer    │
+ └───────────────┘
+
+ Then assign areas to elements:
+
+ .header {
+     grid-area: header;
+ }
+
+ .sidebar {
+     grid-area: sidebar;
+ }
+
+ .main {
+     grid-area: main;
+ }
+
+ .footer {
+     grid-area: footer;
+ }
+
+ This is very useful for webpage layouts
+
+fr Unit 
+ fr means fraction of the available space in the grid container.
+
+Example:
+ .container {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+ }
+
+The available space is divided equally:
+ ┌────────────┬────────────┐
+ │    1fr     │    1fr     │
+ │    50%     │    50%     │
+ └────────────┴────────────┘
+
+Example:
+ grid-template-columns: 1fr 2fr;
+ The available space is divided into 3 parts:
+ 1fr → 1 part
+ 2fr → 2 parts
+
+So approximately:
+ ┌───────┬───────────────┐
+ │  1fr  │      2fr      │
+ └───────┴───────────────┘
+
+gap 
+ gap creates space between grid rows and columns.
+
+Example:
+ .container {
+     display: grid;
+     gap: 20px;
+ }
+
+ There will be 20px space between grid items
+ You can also use:
+ row-gap: 10px;
+ column-gap: 20px;
+
+align-items 
+ align-items controls the alignment of grid items along the block/cross axis within their grid areas.
+
+Example:
+ .container {
+     display: grid;
+     align-items: center;
+ }
+
+Common values:
+ start
+ center
+ end
+ stretch
+
+justify-items 
+ justify-items controls the alignment of grid items along the inline axis within their grid areas
+
+Example:
+ .container {
+     display: grid;
+     justify-items: center;
+ }
+ This can center the items inside their grid cells/areas
+
+repeat() Function 
+ repeat() makes repeated grid tracks easier to write.
+
+Instead of:
+ grid-template-columns: 1fr 1fr 1fr 1fr;
+
+we can write:
+ grid-template-columns: repeat(4, 1fr);
+
+Meaning:
+ 4 columns
+ each = 1fr
+
+Another example:
+ grid-template-columns: repeat(3, 100px);
+
+Meaning:
+ 100px 100px 100px
+
+Syntax
+ repeat(number, value)
+
+Justify-content 
+ justify-content controls the position of the entire grid inside its container when there is extra space available.
+
+Example:
+ .container {
+     display: grid;
+     justify-content: center;
+ }
+
+The whole grid is centered inside the container
+Important
+
+Don't confuse:
+justify-items
+ → positions items inside their grid areas
+
+justify-content
+ → positions the whole grid inside the container
+
+align-content 
+ align-content controls the position of the entire grid along the other axis when there is extra space available.
+
+Example:
+ .container {
+     display: grid;
+     align-content: center;
+ }
+Difference
+align-items
+ → items inside their grid areas
+
+align-content
+ → entire grid inside the container
+
+Grid Properties 
+Container Properties
+ display: grid
+ grid-template-columns
+ grid-template-rows
+ grid-template-areas
+ gap
+ row-gap
+ column-gap
+ align-items
+ justify-items
+ align-content
+ justify-content
+
+Item Properties
+ grid-row
+ grid-column
+ grid-area
+
+Example Grid Layout 
+ .container { 
+  display: grid; 
+  
+  grid-template-columns: 1fr 2fr 1fr; 
+  gap: 10px; 
+  grid-template-areas: 
+  "header header header" 
+  "sidebar main main" 
+  "footer footer footer"; 
+  } 
+  .header { 
+    grid-area: header; 
+  } 
+  .sidebar { 
+      grid-area: sidebar; 
+  } 
+  .main { 
+       grid-area: main; 
+  } 
+  .footer { 
+      grid-area: footer; 
+ }
+
+Layout:
+
+ ┌─────────────────────────────┐
+ │           HEADER            │
+ ├──────────┬──────────────────┤
+ │ SIDEBAR  │       MAIN       │
+ ├──────────┴──────────────────┤
+ │           FOOTER            │
+ └─────────────────────────────┘
+
+CSS Transform 
+ The transform property is used to visually modify an element by:
+ Rotating it
+ Scaling it
+ Moving it
+ Skewing it
+
+Syntax:
+ .element {
+     transform: transform-function();
+ }
+
+Example:
+ .box {
+     transform: rotate(45deg);
+ }
+
+rotate()
+ rotate() rotates an element around its transform origin.
+
+Example:
+ .box {
+     transform: rotate(45deg);
+ }
+
+ The element rotates by 45deg
+
+Example:
+ transform: rotate(90deg);
+
+Negative value
+ transform: rotate(-45deg);
+ Rotates in the opposite direction
+
+scale()
+ scale() changes the size of an element.
+
+Example:
+ .box {
+     transform: scale(2);
+ }
+
+ This makes the element approximately 2 times larger
+
+Example:
+ transform: scale(0.5);
+ This makes the element smaller
+
+You can also specify different horizontal and vertical scaling:
+ transform: scale(2, 1);
+
+skew()
+ skew() tilts or slants an element.
+
+Example:
+ .box {
+     transform: skew(20deg);
+ }
+
+You can also specify both axes:
+ transform: skew(20deg, 10deg);
+
+translate()
+ translate() moves an element from its current position.
+
+Example:
+ .box {
+     transform: translate(50px, 20px);
+ }
+
+Here:
+ 50px → Horizontal movement
+ 20px → Vertical movement
+
+You can also use:
+ transform: translateX(50px);
+or:
+ transform: translateY(20px);
+
+X and Y Transform Functions 
+translateX()
+ Moves an element horizontally
+ transform: translateX(50px);
+
+translateY()
+ Moves an element vertically
+ transform: translateY(50px);
+
+scaleX()
+ Scales horizontally
+ transform: scaleX(2);
+
+scaleY()
+ Scales vertically
+ transform: scaleY(2);
+
+Using Multiple Transform functions 
+ Multiple transformations can be applied to the same element
+
+Example:
+ .box {
+     transform: rotate(45deg) scale(1.5) translateX(20px);
+ }
+
+ Here the element is:
+
+ Rotated
+    ↓
+ Scaled
+    ↓
+ Translated
+ Multiple transform functions can be written in the same transform declaration
+
+Transform Origin 
+ transform-origin specifies the point around which a transformation happens
+ By default, the transformation origin is generally the center of the element
+
+Example:
+ .box {
+     transform-origin: top left;
+     transform: rotate(45deg);
+ }
+
+Now the element rotates around its:
+ top-left corner
+
+Other examples:
+ transform-origin: center;
+ transform-origin: top;
+ transform-origin: bottom;
+ transform-origin: left;
+ transform-origin: right;
+
+ You can also use percentages or lengths
+
+Example:
+ transform-origin: 0 0;
+
+Why is transform Useful?
+ Transforms are useful for creating:
+
+ Rotating elements
+ Hover effects
+ Buttons
+ Cards
+ Animations
+ Interactive UI elements
+ Visual effects
+
+Example:
+ button:hover {
+     transform: scale(1.1);
+ }
+
+When the mouse moves over the button:
+ Normal button
+       ↓
+ Hover
+      ↓
+ Button becomes slightly larger
+
+Transform vs Position 
+ transform: translate() can visually move an element without changing the normal document flow in the same way as layout properties
+
+Example:
+ .box {
+     transform: translateX(50px);
+ }
+
+This visually moves the box
+
+Don't confuse:
+ translate() → Transformation
+ position     → Positioning/layout behavior
+
+Common Transform Functions 
+ Function	    Purpose
+ rotate()	    Rotates element
+ scale()	    Changes size
+ skew()	      Tilts/slants element
+ translate()	Moves element
+ translateX()	Moves horizontally
+ translateY()	Moves vertically
+ scaleX()	    Scales horizontally
+ scaleY()	    Scales vertically
+
+Example 
+ <div class="box">
+    Hello
+ </div>
+ .box {
+     width: 100px;
+     height: 100px;
+     background-color: lightblue;
+
+     transform: rotate(20deg) scale(1.2);
+ }
+
+The element is:
+ Rotate → 20deg
+ Scale  → 1.2 times
+
+Transition 
+ A CSS transition makes a change from one CSS state to another happen smoothly instead of instantly.
+
+Example:
+ .box {
+     background-color: blue;
+     transition: background-color 1s;
+ }
+
+ .box:hover {
+     background-color: red;
+ }
+
+Without transition:
+ Blue → Red
+ Instantly
+
+With transition:
+ Blue → gradually → Red
+
+Why Do we Need Transitions?
+ Suppose an element moves when we apply a class or :hover
+
+Without transition:
+ Position 1 ─────────→ Position 2
+           sudden
+
+With transition:
+ Position 1 ──→ ──→ ──→ Position 2
+               smooth
+
+ Transitions make interfaces feel smoother and more interactive
+
+Four Main Transition Properties
+ CSS transitions can be controlled using:
+
+ transition-property
+ transition-duration
+ transition-timing-function
+ transition-delay
+  Transition
+      ↓
+   ┌───────────────┬───────────────┐
+   ↓               ↓               ↓
+  Property      Duration        Timing Function
+                          +
+                        Delay
+
+transition-property 
+ transition-property specifies which CSS property should transition.
+
+Example:
+ .box {
+     transition-property: background-color;
+ }
+
+This means:
+ background-color
+       ↓
+ will change smoothly
+
+Example:
+ .box {
+     transition-property: transform;
+ }
+ Only the transform property is transitioned
+
+transition-duration 
+ transition-duration specifies how long the transition takes.
+
+Example:
+ .box {
+     transition-property: transform;
+     transition-duration: 2s;
+ }
+
+The transformation takes:
+ 2 seconds
+
+Example
+ transition-duration: 500ms;
+
+means:
+ 500 milliseconds
+
+transition-timinng-function 
+ transition-timing-function controls the speed pattern of the transition.
+
+Example:
+ .box {
+     transition-timing-function: ease-in-out;
+ }
+
+Common values:
+ linear
+ ease
+ ease-in
+ ease-out
+ ease-in-out
+
+linear
+ The transition progresses at a constant speed
+ transition-timing-function: linear;
+
+ease-in
+ Starts slowly and becomes faster
+ transition-timing-function: ease-in;
+
+ease-out
+ Starts faster and slows down
+ transition-timing-function: ease-out;
+
+ease-in-out
+ Starts slowly, becomes faster, then slows down again
+ transition-timing-function: ease-in-out;
+
+transition-delay 
+ transition-delay specifies how long to wait before the transition starts.
+
+Example:
+ .box {
+     transition-delay: 1s;
+ }
+
+Meaning:
+ State changes
+       ↓
+ Wait 1 second
+       ↓
+ Transition starts
+
+Commbining All Transition Properties 
+Example:
+ .box {
+     transition-property: transform;
+     transition-duration: 2s;
+     transition-timing-function: ease-in-out;
+     transition-delay: 1s;
+ }
+
+Meaning:
+ Property → transform
+ Duration → 2 seconds
+ Timing   → ease-in-out
+ Delay    → 1 second
+
+Transition on Multiple Properties 
+ You can transition multiple CSS properties.
+
+Example:
+ .box {
+     transition-property: background-color, transform;
+     transition-duration: 1s, 2s;
+ }
+
+Here:
+ background-color → 1 second
+ transform        → 2 seconds
+ Multiple properties can be specified using commas
+
+transition: all
+ You can transition all transitionable properties
+
+Example:
+ .box {
+     transition: all 1s;
+ }
+
+ Now multiple changes can transition smoothly
+ However, in real projects, it is often better to specify the properties you actually want to animate rather than blindly using all
+
+Timing Functions 
+ The timing function controls the speed curve of the transition.
+
+Example:
+ .box {
+     transition: transform 2s ease-in-out;
+ }
+
+Common timing functions:
+ linear
+ ease
+ ease-in
+ ease-out
+ ease-in-out
+
+cubic-bezier()
+ CSS also allows custom timing functions using cubic-bezier().
+
+Example:
+ .box {
+     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+ }
+ This allows more precise control over how the transition changes speed
+
+Transition Shorthand 
+ Instead of writing all properties separately, we can use the transition shorthand property.
+
+Example:
+ .box {
+     transition: transform 2s ease-in-out 1s;
+ }
+
+General form:
+ transition:
+ property
+ duration
+ timing-function
+ delay;
+
+So:
+ transition: transform 2s ease-in-out 1s;
+
+means:
+ transform
+    ↓
+ 2s duration
+    ↓
+ ease-in-out timing
+    ↓
+ 1s delay
+
+Multiple Transitions Usinng Shorthand 
+ Multiple transitions can also be written using commas
+
+Example:
+.box {
+    transition:
+        background-color 1s,
+        transform 2s;
+}
+
+Here:
+ background-color → 1s
+ transform        → 2s
+
+Transition with transform 
+ Transitions are commonly combined with the transform property.
+
+Example:
+ .box {
+     transition: transform 1s;
+ }
+
+ .box:hover {
+     transform: translateX(100px);
+ }
+
+When the mouse moves over the box:
+ Normal
+   ↓
+ Hover
+   ↓
+ translateX(100px)
+   ↓
+ Smooth movement
+
+This combines the concepts from Transform + Transition
+
+Transition vs Transform 
+ These two properties have different jobs.
+
+Transform
+ Changes the visual state:
+
+ transform: scale(1.2);
+
+Transition
+ Controls how smoothly the change happens:
+ transition: transform 1s;
+
+Together:
+ .box {
+     transition: transform 1s;
+ }
+
+ .box:hover {
+     transform: scale(1.2);
+ }
+
+Animation 
+ CSS Animation allows an element to change from one style to another over a period of time
+ Unlike a simple transition, an animation can have multiple stages/keyframes and can repeat automatically
+
+ Animation
+     ↓
+ Multiple style changes
+     ↓
+ Over time
+     ↓
+ Can repeat automatically
+
+@keyframes 
+ @keyframes defines what happens during an animation.
+
+Example:
+ @keyframes moveBox
+ {
+     from {
+         transform: translateX(0);
+     }
+
+     to {
+         transform: translateX(300px);
+     }
+ }
+
+Here:
+ from → Starting state
+ to   → Ending state
+
+Applying Animation to an Element 
+ After creating keyframes, use animation-name to apply them
+
+ .box {
+     animation-name: moveBox;
+ }
+
+Example:
+ .box {
+     animation-name: moveBox;
+     animation-duration: 3s;
+ }
+
+Meaning:
+ moveBox
+    ↓
+ Runs on .box
+    ↓
+ For 3 seconds
+
+animation-duration 
+ animation-duration specifies how long one complete animation cycle takes.
+
+Example:
+ .box {
+     animation-duration: 3s;
+ }
+
+Meaning:
+ One animation cycle = 3 seconds
+ You can also use milliseconds:
+ animation-duration: 500ms;
+
+animation-iteration-count 
+ This property specifies how many times the animation should repeat.
+
+Example:
+ .box {
+     animation-iteration-count: 3;
+ }
+
+ The animation runs:
+ 1 → 2 → 3
+
+For continuous animation:
+ animation-iteration-count: infinite;
+
+Remember
+ 3        → Run 3 times
+ infinite → Keep repeating
+
+animation-timing-function 
+ Controls how the animation changes speed over time.
+
+Common values:
+ linear
+ ease
+ ease-in
+ ease-out
+ ease-in-out
+
+Example:
+ .box {
+     animation-timing-function: ease-in-out;
+ }
+
+Meaning
+ linear      → Constant speed
+ ease-in     → Starts slowly
+ ease-out    → Ends slowly
+ ease-in-out → Slow → Fast → Slow
+
+animation-delay 
+ animation-delay specifies how long to wait before the animation starts.
+
+Example:
+ .box {
+     animation-delay: 2s;
+ }
+
+Meaning:
+ Page loads
+    ↓
+ Wait 2 seconds
+    ↓
+ Animation starts
+
+Difference
+ animation-duration → How long animation runs
+ animation-delay    → How long before animation starts
+
+animation-direction 
+ Controls the direction in which the animation plays.
+
+Common values:
+ normal
+ reverse
+ alternate
+ alternate-reverse
+ normal
+
+Animation plays normally:
+ Start → End
+ reverse
+
+Animation plays backwards:
+ End → Start
+ alternate
+
+Animation changes direction after each cycle:
+ Start → End
+ End → Start
+ Start → End
+ alternate-reverse
+
+ Starts in reverse and then alternates
+
+animation-play-state 
+ Controls whether an animation is running or paused.
+
+Example:
+ .box {
+     animation-play-state: paused;
+ }
+
+Common values:
+ running
+ paused
+
+Example:
+ .box:hover {
+     animation-play-state: paused;
+ }
+
+ The animation pauses when the mouse is over the element
+
+animation-fill-mode 
+ Controls the styles applied to an element before and/or after the animation.
+
+Common values:
+ none
+ forwards
+ backwards
+ both
+
+none
+ Default behavior
+ The element does not retain animation styles before/after the animation.
+
+forwards
+ The element keeps the styles from the final keyframe after the animation finishes.
+ animation-fill-mode: forwards;
+
+backwards
+ The element uses the styles from the first relevant keyframe during the delay.
+
+both
+ Combines the behavior of:
+ backwards + forwards
+ 
+Animation Using Percentages 
+ Instead of only using:
+ from
+ to
+ we can define multiple stages using percentages
+
+Example:
+ @keyframes moveBox
+ {
+     0% {
+         transform: translateX(0);
+     }
+
+     25% {
+         transform: translateX(100px);
+     }
+
+     50% {
+         transform: translateX(200px);
+     }
+ 
+     100% {
+         transform: translateX(300px);
+     }
+ }
+
+This allows us to create more complex animations
+
+ 0%
+  ↓
+ 25%
+  ↓
+ 50%
+  ↓
+ 100%
+
+Complete Animation Example 
+  @keyframes moveBox
+ {
+     from {
+         transform: translateX(0);
+     }
+ 
+     to {
+         transform: translateX(300px);
+     }
+ }
+
+ .box {
+     animation-name: moveBox;
+     animation-duration: 3s;
+     animation-iteration-count: infinite;
+ }
+
+Here:
+ @keyframes
+      ↓
+ Define animation
+
+ animation-name
+     ↓
+ Choose animation
+
+ animation-duration
+      ↓
+ Set duration
+
+ animation-iteration-count
+      ↓
+ Set repetitions
+
+Animation Shorthand 
+ Instead of writing every property separately, we can use the animation shorthand.
+
+Example:
+ .box {
+     animation: moveBox 3s ease-in-out 1s infinite;
+ }
+
+It can include:
+ name
+ duration
+ timing-function
+ delay
+ iteration-count
+ direction
+ fill-mode
+ play-state
+
+ don't need to memorize every shorthand order immediately. The individual properties are easier to understand first
+
+Multiple Animations 
+ More than one animation can be applied to the same element.
+
+Use commas:
+ .box {
+     animation:
+         moveBox 3s ease-in-out infinite,
+         changeColor 2s linear infinite;
+ }
+
+ Here two animations run on the same element:
+ moveBox
+    +
+ changeColor
+    ↓
+ Same element
+
+ Each animation can have its own properties
+
+Animation vs Transition 
+Transition
+ Best for a relatively simple change between states.
+
+Example:
+ .box {
+     transition: transform 1s;
+ }
+
+ .box:hover {
+    transform: scale(1.2);
+ }
+
+Animation
+Useful when you need:
+ Multiple stages
+ Automatic repetition
+ Delays
+ Direction control
+ Keyframes
+ More complex sequences
+
+Example:
+ @keyframes moveBox
+ {
+     0% {
+         transform: translateX(0);
+     }
+
+     50% {
+         transform: translateX(200px);
+     }
+
+     100% {
+         transform: translateX(0);
+     }
+ }
+
+Easy Difference
+ Transition
+     ↓
+ State A → State B
+
+ Animation
+     ↓
+ Keyframes
+     ↓
+ Multiple stages
+     ↓
+ Can repeat automatically
+
+Why do we need object-fit?
+ When an image or video is placed inside a fixed-size container, its original aspect ratio may not match the container
+ This can cause the image to look:
+ Stretched
+ Squashed
+ Cropped
+
+ object-fit controls how replaced elements like <img> and <video> fit inside their container
+
+Example:
+ img {
+     width: 300px;
+     height: 200px;
+     object-fit: cover;
+ }
+
+object-fit 
+ The object-fit property controls how an image or video fits inside its given width and height.
+
+Common values:
+ fill
+ contain
+ cover
+ none
+ scale-down
+
+object-fit: fill 
+ img {
+     object-fit: fill;
+ }
+
+ The image is resized to completely fill the container
+ It may become distorted if the container and image have different aspect ratios
+
+ Image
+   ↓
+ Forced to fit
+   ↓
+ May stretch/squash
+
+object-fit: contain 
+ img {
+     object-fit: contain;
+ }
+
+ The entire image is visible while maintaining its aspect ratio
+
+ Empty space may remain inside the container.
+
+ ┌─────────────────────┐
+ │                     │
+ │      ┌────────┐     │
+ │      │ Image  │     │
+ │      └────────┘     │
+ │                     │
+ └─────────────────────┘
+
+object-fit: cover 
+ img {
+     object-fit: cover;
+ }
+
+ The image fills the entire container while maintaining its aspect ratio
+ Some part of the image may be cropped
+
+ ┌─────────────────────┐
+ │█████████████████████│
+ │████   IMAGE   ██████│
+ │█████████████████████│
+ └─────────────────────┘
+
+object-fit: none 
+  img {
+     object-fit: none;
+ }
+
+ The replaced element keeps its original size rather than being resized to fit the container
+ Parts of the image may therefore be outside the container
+
+object-fit: scale-down 
+ img {
+     object-fit: scale-down;
+ }
+ The browser chooses whichever results in the smaller rendered object size, effectively behaving like none or contain, whichever is smaller 
+
+object-position 
+ object-position controls which part of the image is positioned inside the container
+ It is especially useful with:
+ object-fit: cover;
+
+Example:
+ img {
+     width: 300px;
+     height: 200px;
+
+     object-fit: cover;
+     object-position: center;
+ }
+
+Common object-position values 
+ object-position: center;
+ object-position: top;
+ object-position: bottom;
+ object-position: left;
+ object-position: right;
+
+Example:
+ img {
+     object-fit: cover;
+     object-position: top;
+ }
+ This keeps the top part of the image positioned in the container when cropping occurs
+
+Percentage / Length Values 
+ object-position can also use percentages or lengths.
+
+Example:
+ img {
+     object-position: 50% 50%;
+ }
+
+Here:
+ 50% → Horizontal position
+ 50% → Vertical position
+
+Another example:
+ object-position: 0% 0%;
+ means the object is positioned at the top-left
+
+Complete Example 
+ <img src="image.jpg" class="photo">
+ .photo {
+     width: 300px;
+     height: 200px;
+ 
+     object-fit: cover;
+     object-position: center;
+ }
+
+Meaning:
+ width + height
+       ↓
+ Fixed container
+       ↓
+ object-fit: cover
+       ↓
+ Image covers container
+       ↓
+ object-position: center
+       ↓
+ Center part is shown
+
+background-image 
+ CSS can also be used to set an image as the background of an element.
+
+Example:
+ .box {
+    background-image: url("image.jpg");
+ }
+
+ The image becomes the background of .box
+
+background-size 
+ background-size controls the size of a background image.
+
+cover
+ .box {
+     background-size: cover;
+ }
+
+ The background image covers the entire element
+
+ Some parts may be cropped
+
+contain
+ .box {
+     background-size: contain;
+ }
+
+ The complete background image is visible, but empty space may remain
+
+background-position 
+ Controls the position of the background image.
+
+Example:
+ .box {
+     background-position: center;
+ }
+
+Other values:
+ background-position: top;
+ background-position: bottom;
+ background-position: left;
+ background-position: right;
+
+background-repeat 
+ Controls whether the background image repeats.
+
+Example:
+ .box {
+     background-repeat: no-repeat;
+ }
+
+Common values:
+ repeat
+ no-repeat
+ repeat-x
+ repeat-y
+ Meaning
+ repeat
+ → Repeat in both directions
+
+no-repeat
+ → Do not repeat
+
+repeat-x
+ → Repeat horizontally
+
+repeat-y
+ → Repeat vertically
+
+Background Shorthand 
+ Multiple background properties can be written using the background shorthand
+
+Example:
+ .box {
+     background: url("image.jpg") center / cover no-repeat;
+ }
+ This combines background settings into one declaration
+
+object-fit vs background-size 
+ Both can be used to control how images fit into a container, but they are used differently
+
+ <img> / <video>
+
+Use:
+ object-fit: cover;
+ CSS background image
+
+Use:
+ background-size: cover;
+
+Filters
+ CSS filter is used to apply visual effects to an element, especially images
+
+Syntax:
+ img {
+     filter: filter-function(value);
+ }
+
+Example:
+ img {
+     filter: blur(5px);
+ }
+
+blur()
+ Makes an element look blurred
+
+ img {
+     filter: blur(5px);
+ }
+
+ The larger the value, the more blurred the image becomes
+
+ blur(0px) → No blur
+ blur(5px) → Slight blur
+ blur(10px) → More blur
+
+brightness()
+ Controls the brightness of an element
+
+ img {
+     filter: brightness(50%);
+ }
+
+Examples:
+ filter: brightness(50%);
+ filter: brightness(100%);
+ filter: brightness(150%);
+ < 100% → Darker
+ 100%   → Normal
+ > 100% → Brighter
+
+contrast() 
+ Controls the contrast of an element
+
+ img {
+     filter: contrast(150%);
+ }
+
+Examples:
+ filter: contrast(50%);
+ filter: contrast(100%);
+ filter: contrast(150%);
+ < 100% → Lower contrast
+ 100%   → Normal
+ > 100% → Higher contrast
+
+grayscale()
+ Converts an element into grayscale
+
+ img {
+     filter: grayscale(100%);
+ }
+
+Examples:
+ filter: grayscale(0%);
+ filter: grayscale(50%);
+ filter: grayscale(100%);
+ 0%   → Original colors
+ 50%  → Partially grayscale
+ 100% → Completely grayscale
+
+sepia()
+ Applies a sepia/brownish vintage effect
+
+ img {
+     filter: sepia(100%);
+ }
+
+Examples:
+ filter: sepia(50%);
+ filter: sepia(100%);
+
+ 100% gives the maximum sepia effect
+
+invert()
+ Inverts the colors of an element
+ img {
+     filter: invert(100%);
+ }
+
+Example:
+ Black → White
+ White → Black
+
+Common values:
+ filter: invert(0%);
+ filter: invert(100%);
+ 0%   → Normal colors
+ 100% → Fully inverted colors
+
+opacity() 
+ Controls the transparency of an element 
+ img {
+     filter: opacity(50%);
+ }
+
+Examples:
+ filter: opacity(100%);
+ filter: opacity(50%);
+ filter: opacity(0%);
+ 100% → Fully visible
+ 50%  → Half transparent
+ 0%   → Fully transparent
+
+Multiple Filters 
+ Multiple filter functions can be applied to the same element
+
+Example:
+ img {
+     filter: grayscale(100%) blur(2px);
+ }
+
+Another example:
+ img {
+     filter: brightness(120%) contrast(150%);
+ }
+
+ Filters are written one after another in the same filter property
+
+Example 
+ <img src="image.jpg" class="photo">
+ .photo {
+     width: 300px;
+     filter: grayscale(100%);
+ }
+
+ The image will appear completely grayscale
+
+Figma 
+ Figma is a collaborative design tool used to create designs and prototypes for websites, apps, and other digital products
+ It helps developers/designers visualize a website before writing HTML, CSS and JavaScript
+
+Why is Figma useful?
+ Plan the website design before coding
+ Create UI layouts visually
+ Share designs with others
+ Collaborate with team members
+ Get design assets for development
+ Reduce misunderstanding between designer, developer and client
+
+ Figma helps with the design part, while HTML/CSS/JavaScript are used to build the actual website
+
+Figma Community 
+ Figma has a Community section where users can find designs, templates, icons and UI resources created by other users
+ You can search for things related to your project
+
+Example:
+ Search → Blog UI
+ Search → Website UI
+ Search → Icons
+ Search → Dashboard
+ Community resources can help you get inspiration and ready-made UI resources
+
+Creatinng a Design File 
+ A new design can be created using:
+ Figma
+   ↓
+ New Design File
+
+Figma can be used through:
+ Web browser
+ Desktop application
+
+Figma Interface 
+ The Figma workspace provides tools for creating and editing designs
+
+Important things to understand:
+ Canvas
+ Frames
+ Shapes
+ Text
+ Layers
+ Design properties
+ You can create elements using drag and drop and modify their properties
+
+Frames 
+ A Frame acts as a container/work area for designing a screen or part of a UI.
+
+Examples:
+ Desktop Frame
+ Mobile Frame
+ Tablet Frame
+
+A frame can contain:
+ Text
+ Images
+ Shapes
+ Buttons
+ Other design elements
+
+For example:
+ ┌─────────────────────────┐
+ │        Header           │
+ │                         │
+ │   Welcome to Website    │
+ │                         │
+ │       [ Button ]        │
+ │                         │
+ └─────────────────────────┘
+           Frame
+
+Basic Design Tools 
+ Figma provides tools for creating and modifying UI elements
+
+Commonly used tools include:
+ Move
+ Scale
+ Frame
+ Shape
+ Text
+ These tools allow you to create layouts without writing code
+
+Collaboration
+ One of Figma's important features is collaboration
+ Multiple people can work with the same design and give feedback
+
+Comments
+ Comments can be added directly to a design
+
+Shortcut:
+ C
+
+Comments can be used for:
+ Suggestions
+ Feedback
+ Design changes
+ Discussions
+ After a comment is addressed, it can be marked as resolved
+
+Designing a website Prototype
+  Before coding, you can create a visual representation of the website
+
+For example:
+ ┌─────────────────────────────┐
+ │ Logo     Home  About  Login │
+ ├─────────────────────────────┤
+ │                             │
+ │       Main Heading          │
+ │                             │
+ │        [ Button ]           │
+ │                             │
+ └─────────────────────────────┘
+ This makes it easier to understand how the final website should look
+
+Community UI Toolkits 
+ Figma Community also contains UI kits and design resources
+
+These can provide:
+ Icons
+ UI components
+ Templates
+ Design inspiration
+ Ready-made layouts
+
+ Some resources may be free while others may be paid
+
+Exporting 
+ Figma allows design elements/assets to be exported for use outside Figma
+ The export feature is useful when you need assets for your actual website
+
+ Figma Design
+      ↓
+ Select Asset
+      ↓
+ Export
+      ↓
+ Use Asset in Project
+
+Multiple Pages
+ A Figma file can contain multiple pages
+ This helps organize different parts of a project
+
+For example:
+ Figma File
+    │
+    ├── Home Page
+    ├── About Page
+    ├── Login Page
+    └── Contact Page
+
+Using Figma for Real Projects 
+ Figma is especially useful when someone gives you a design and asks you to convert it into a website.
+
+Typical workflow:
+ Design in Figma
+       ↓
+ Understand layout
+       ↓
+ Check colors / fonts / assets
+       ↓
+ Write HTML
+       ↓
+ Write CSS
+       ↓
+ Add JavaScript if required
+       ↓
+ Final Website
+
+ A developer should therefore be comfortable reading and understanding a Figma design
+
+Why Developers Should Learn Figma 
+ Even if you are mainly a developer, knowing basic Figma is useful because:
+ Clients may provide Figma designs
+ Designers may work with developers using Figma
+ You can understand UI layouts more easily
+ You can inspect design assets before coding
+ You can create your own website designs before implementation
+
+JavaScript 
+ JavaScript is a programming language mainly used to make webpages interactive and dynamic
+
+HTML ans CSS alone mainly provide:
+ HTML -> Structure
+ CSS -> Styling 
+  
+JavaScript adds:
+ JavaScript → Behaviour / Interactivity
+
+Why Do We Need JavaScript?
+ HTML + CSS can create the design of a website, but JavaScript can make the website respond to user actions.
+
+Examples:
+ Button clicks
+ Form interactions
+ Changing webpage content
+ Changing styles dynamically
+ Showing messages/prompts
+ Creating interactive features
+
+JavaScript on the Frontend 
+ javaScript can run inside the web browser
+
+Example: 
+ <script>
+    console.log("Hello JavaScript");
+ </script>
+
+External JavaScript File 
+ JavaScript can also be written in a separate .js file
+
+Example:
+
+script.js
+ console.log("Hello JavaScript");
+
+console.log()
+ console.log() is used to print/display information in the browser's developer console
+
+Example:
+ console.log("Hello World");
+
+You can also print values:
+ console.log(10);
+ console.log("Hello");
+ The console can be opened using the browser's Developer Tools
+
+JavaScript in Browser vs Node.js 
+ JavaScript can run in different environments
+
+Browser
+ Used mainly for:
+ Frontend
+ ↓
+ Webpage interaction
+ ↓
+ DOM
+ ↓
+ Browser APIs
+
+Node.js
+ Allows JavaScript to run outside the browser, commonly for backend/server-side development.
+
+ JavaScript
+      ↓
+ Node.js
+     ↓
+ Runs outside browser
+      ↓
+ Backend / Server-side development
+
+Node.js 
+ Node.js is a JavaScript runtime environment that allows JavaScript code to run outside the browser.
+
+It is commonly used to build:
+ Backend applications
+ Web servers
+ APIs
+ Command-line tools
+
+JavaScript Variables 
+ A variable is a container used to store data
+
+Example:
+ let age = 20;
+
+Here:
+ let -> variable declaration
+ age -> variable name 
+ 20 -> value 
+
+Declaring Variables 
+ JavaScript provides three keywords for declaring variables:
+ var 
+ let 
+ const 
+
+let 
+ let is used to declare a variable whose value can be changed 
+ let age = 20;
+ age = 21;
+ This is allowed 
+ let is block-scoped 
+
+Example:
+ {
+    let x = 10;
+    console.log(x);
+ }
+ x is available only inside that block 
+
+const 
+ const is used when a variable should not be reassigned after initialization 
+ const pi = 3.14;
+ This is not allowed:
+ pi = 4;
+
+Important:
+ A const variable must be initialized when declared
+ const x = 10;
+
+var 
+ var is an older way of declaring variable in javaScript 
+ 
+Example:
+ var age = 20;
+ age = 21;
+
+ It is function-scoped, unlike let and const, which are block-scoped 
+ let -> value may change 
+ const -> value should not be reassigned 
+ Use var mainly when working with older javascript code 
+
+let vs const vs var 
+ Keyword       Reassign?        Scope
+
+ let            Yes              Block
+
+ const          No               Block
+
+ var            Yes              Function
+
+Rules for Naming Variables 
+ Variable names:
+ Can contain letters, digits, _ and $
+ Cannot start with a digit
+ Cannot contain spaces
+ Cannot use reserved JavaScript keywords
+ Are case-sensitive
+ 
+Primitive Data Types 
+ Javascript  has primitive data types that represent single/simple values 
+ Important primitive types:
+ number
+ String 
+ Boolean 
+ Null
+ Undefined 
+ BigInt 
+ Symbol 
+
+Number 
+ Used for numbers, including integers and floating-point values 
+ int age = 20;
+ let price = 99.5;
+
+String 
+ A string repressents text
+ It can be written using:
+ let name = "Abhishek";
+ let city = 'Bangalore';
+
+Example:
+ console.log("Hello world");
+
+Boolean 
+ A boolean has only two possible values:
+ true
+ false 
+
+Example:
+ let isLoggedIn = true;
+ let is Admin = false;
+ Useful for conditions and decision-making 
+
+Undefined 
+ A variable that has been declared but has not been assigned a value has the value undefined 
+
+Example:
+ let x;
+ console.log(x);
+
+Output:
+ undefined
+
+Null 
+ null represents an intentional absence of a value 
+Example:
+ let value = null;
+
+ It means that the variable intentionally contains no value 
+
+Important:
+ javascript has a historical behavior where:
+ typeof null
+returns:
+ "object"
+ This is a well-known javascript quirk
+
+BigInt 
+ BigInt is used for integers larger than the safe integer range of the normal javascript Number type 
+
+Example:
+ let bigNumber = 1234556789012345678901234567890n;
+ The n at the end indicates a BigInt literal 
+
+Symbol 
+ Symbol creates a unique value 
+Example:
+ let id = symbol("id");
+ Symbols are commonly used when unique property keys are required 
+
+typeof Operator 
+ typeof is used to determine the type of a value 
+
+Example:
+ typeof 10;
+ "number"
+
+ typeof "Hello";
+ "string"
+
+ typeof true;
+ "boolean"
+
+Example:
+ let age = 20;
+ console.log(typeof age);
+
+Output:
+ number 
+
+Objects 
+ An object stores data in key-value pairs 
+
+Example:
+ let student = {
+    name: "Abhishek",
+    age: 20,
+    course: "web Development"
+ };
+
+Here:
+ name -> "Abhishek"
+ age -> 20
+ course -> "web Development" 
+
+Accessing Object Properties 
+ Use the dot(.) operator 
+ console.log(student.name);
+ console.log(student.age);
+
+Output:
+ Abhishek
+ 20
+
+ we can also use bracket notation:
+ console.log(student["name"]);
+
+Changing Object Propertties 
+ Object properties can be changed 
+ student.age = 21;
+Now:
+ student.age = 21
+
+ New properties can also be added:
+ student.city = "Bangalore";
+
+Primitive vs Object 
+ Primitive
+    ↓
+ Stores a single value
+
+ Object
+    ↓
+ Stores multiple related values
+    ↓
+ Key → Value
+
+Conditionals 
+ Conditionals are used to execute different blocks of code depending on whether a condition is true or false 
+
+if Statement 
+ Executes code when a condition is true 
+ let age = 20;
+ if (age >= 18) {
+    console.log("You can vote");
+ }
+
+if else Statement 
+ Used when there are two posssible outcomes 
+ let age = 16;
+ if (age >= 18) {
+    console.log("Adult");
+ } else {
+    console.log("Minor");
+ }
+Output:
+ Minor 
+
+else if Ladder 
+ Used when multiple conditions need to be checked 
+ let marks = 75;
+ if (marks >= 90) {
+    console.log("Grade A");
+ } else if (marks >= 75) {
+    console.log("Grade B");
+ } else if (marks >= 50) {
+    console.log("Grade C");
+ }else {
+    console.log("Fail");
+ }
+Output:
+ Grade B 
+
+ Conditions are checked from top to bottom Once a consition is true, its block executes and the remaining branches are skipped 
+
+Comparison Operators 
+ Operator     Meaning 
+ ==           Eqqual value(allows type conversion)
+ ===          Equal value and type 
+ !=           Not equal value (allows type conveersion)
+ !==          Not equal value or type 
+ >            Greater than 
+ <            Less than 
+ >=           Greater than or equal to
+ <=           Less than or equal to 
+
+ prefer === and !== for equality comparisons in modern javaScript 
+
+Logical Operators 
+ Operator   Meaning
+ &&         AND — both conditions must be true
+ ``         OR — at least one condition must be true
+ !          NOT — reverses a Boolean value
+
+Example:
+ let age  = 20;
+ let hasID = true;
+
+ if (age >= 18 && hasID) {
+    console.log("Allowed");
+ }
+
+Nested if 
+ An if Statement inside another if statement is called a nested if 
+ let age =  20
+ let hasID = true;
+
+ if (age >= 18) {
+    if (hasID) {
+        console.log("Entry allowed");
+    }
+ }
+
+Loops
+ A loop is used to execute a block of code repeatedly until a condition is met
+
+Example: Printing numbers from 1 to 5
+ for (let i = 1; i <= 5; i++) {
+     console.log(i);
+ }
+
+Types of loops 
+ JavaScript provides these common loops:
+
+ for loop
+ while loop
+ do...while loop
+ for...in loop
+ for...of loop
+
+for Loop 
+ Used when you want to repeat code with initialization, a condition, and an update
+
+Syntax
+ for (initialization; condition; update) {
+     // code to repeat
+ }
+
+Example
+ for (let i = 1; i <= 5; i++) {
+     console.log(i);
+ }
+
+How it works:
+ let i = 1 — initializes the counter
+ i <= 5 — checks the condition
+ console.log(i) — executes the loop body
+ i++ — increases the counter by 1
+ Repeats until the condition becomes false
+
+while Loop 
+ Repeats code while the condition is true
+ let i = 1;
+ while (i <= 5) {
+     console.log(i);
+     i++;
+ }
+
+do...while Loop 
+ Executes the code block at least once, then checks the condition
+ let i = 1;
+ do {
+     console.log(i);
+     i++;
+ } while (i <= 5);
+
+ Even if the condition is initially false, the body executes once
+
+for...in Loop 
+ Used to iterate over the enumerable property keys of an object
+
+ let student = {
+     name: "Rohan",
+     age: 20
+ };
+
+ for (let key in student) {
+     console.log(key, student[key]);
+ }
+
+for...of Loop 
+ Used to iterate over values from an iterable, such as an array or string
+ let fruits = ["Apple", "Mango", "Banana"];
+ for (let fruit of fruits) {
+     console.log(fruit);
+ }
+
+break 
+ Stops the loop completely
+ for (let i = 1; i <= 5; i++) {
+    if (i === 3) {
+         break;
+     }
+     console.log(i);
+ }
+
+continue 
+ Skips the current iteration and proceeds to the next one
+ for (let i = 1; i <= 5; i++) {
+    if (i === 3) {
+         continue;
+     }
+
+     console.log(i);
+ }
+
+Function
+ A function is a reusable block of code that performs a specific task 
+ Functioon help us:
+ Reuse Code 
+ Avoid repetition 
+ Organize programs 
+ Make code easier to maintain
+
+Function Declaration 
+Syntax:
+ function funnctionName() {
+    // code to execute 
+ } 
+
+Example:
+ function greet() {
+     console.log("Hello Abhishek");
+ }
+ Defining a function does not execute it automatically 
+
+Function Calling 
+ A function runs when it is called.
+
+ function greet() {
+     console.log("Hello Rohan");
+ }
+
+ greet();
+ greet();
+
+Output:
+ Hello Rohan
+ Hello Rohan
+
+Parameters and Arguments 
+ Parameters are variables written in the function definition
+ Arguments are the actual values passed when calling the function
+
+Example:
+ function greet(name) {
+     console.log("Hello " + name);
+ }
+ greet("Rohan");
+
+Here:
+ name → Parameter
+ "Abhishek" → Argument
+
+Function with Multiple Parameters 
+ function add(a, b) {
+     console.log(a + b);
+ }
+ add(10, 20);
+ Here, a and b are parameters, while 10 and 20 are arguments
+
+Return Statement
+ The return statement sends a value back to the code that called the function
+ function add(a, b) {
+     return a + b;
+ }
+
+ let result = add(10, 20);
+ console.log(result);
+
+Function with Default Parameters 
+ A default parameter provides a value when an argument is omitted or is undefined
+ function greet(name = "Guest") {
+     console.log("Hello " + name);
+ }
+
+ greet();
+ greet("Rohan");
+
+Arrow Functions 
+ An arrow function is another way to write a function in JavaScript
+
+Example:
+ const greet = () => {
+     console.log("Hello World");
+ };
+
+ greet();
+
+Arrow Function with Parameters 
+ const add = (a, b) => {
+     return a + b;
+ };
+
+ console.log(add(10, 20));
+
+Short Arrow Function 
+ When the function contains a single expression, you can omit the braces and return.
+
+ const square = n => n * n;
+ console.log(square(5));
+
+Output:
+ 25 
+
+Function Declaration vs Arrow Function 
+ Function Declaration         Arrow Function
+ Uses function keyword        Uses =>
+ Can be called before its     A const-assigned arrow function cannot be 
+ declaration in many cases    used before initialization
+ Has its own this behavior    Inherits this from the surrounding scope
+
+String 
+ A string is a data type used to store text.
+
+Example:
+ let name = "Abhishek";
+ let city = 'Bangalore';
+ Strings can use single quotes (' '), double quotes (" "), or backticks (` `)
+
+String Length 
+ The length property returns the number of characters in a string
+ let name = "Abhishek";
+ console.log(name.length);
+Output:
+ 8
+
+Accessing Characters 
+ String indexing starts from 0.
+ let name = "Hello";
+ console.log(name[0]);
+ console.log(name[1]);
+ console.log(name[4]);
+
+ We can also use charAt():
+ console.log(name.charAt(0));
+
+Template Literals 
+ Template literals use backticks They allow variable and expressions to be inserted using ${}
+ let name = "Rohan";
+ let age = 20;
+ console.log(`My name is ${name} and I am ${age} years old.`);
+Output:
+ My name is Abhishek and I am 20 years old 
+
+Common String Methods 
+ Method                         Purpose
+ 
+ toUpperCase()                 Converts to uppercase
+
+ toLowerCase()                 Converts to lowercase
+
+ slice(start, end)             Extracts part of a string; end is excluded
+
+ includes(value)               Checks whether a string contains a value
+
+ startsWith(value)             Checks the beginning
+
+ endsWith(value)               Checks the ending
+
+ indexOf(value)                Returns the first matching index, or -1
+
+ replace(old, new)             Replaces the first matching occurrence
+
+ trim()                        Removes whitespace from both ends
+
+ concat()                      Joins strings
+
+Examples
+ let text = "Hello JavaScript";
+ console.log(text.toUpperCase());
+ console.log(text.toLowerCase());
+ console.log(text.slice(0, 5));
+ console.log(text.includes("Java"));
+ console.log(text.indexOf("J"));
+
+Output:
+ HELLO JAVASCRIPT
+ hello javascript
+ Hello
+ true
+ 6
+
+Strings are Immutable 
+ Strings are immutable, meaning their characters cannot be changed directly
+
+ let word = "Hello";
+ word[0] = "Y";
+ console.log(word);
+
+Output:
+ Hello
+
+To create a changed string, assign a new string:
+ word = "Yello";
+
+Property vs Method 
+ length is a property, so it has no parentheses
+ text.length
+
+String methods use parentheses:
+ text.toUpperCase()
+ text.slice(0, 5)
+
+Array 
+ An array is a data structure used to store multiple values in a single variable 
+
+Example:
+ let fruits = ["Apple", "Mango", "Banana"];
+ console.log(fruits);
+
+Accesssing Array Elements 
+ let fruits = ["Apple", "Mango", "Banana"];
+
+console.log(fruits);
+
+2. Accessing Array Elements
+ Array indexing starts from 0
+ let fruits = ["Apple", "Mango", "Banana"];
+ console.log(fruits[0]);
+ console.log(fruits[1]);
+ console.log(fruits[2]);
+
+Output:
+ Apple
+ Mango
+ Banana
+
+Finding Array Length 
+ The length property returns the number of elements in an array
+ let numbers = [10, 20, 30, 40];
+ console.log(numbers.length);
+
+Output:
+ 4
+
+Changing Array Elements 
+ You can modify an element using its index
+ let fruits = ["Apple", "Mango", "Banana"];
+ fruits[1] = "Orange";
+ console.log(fruits);
+
+Output:
+ ["Apple", "Orange", "Banana"]
+
+Converting an Array to s string 
+ The toString() method converts an array into a comma-separated string
+ let fruits = ["Apple", "Mango", "Banana"];
+ console.log(fruits.toString());
+
+Output:
+ Apple,Mango,Banana
+
+Important Array Methods 
+ 
+ Methods             Purpose 
+ push()              Adds an element to the end
+
+ pop()               Removes the last element
+
+ unshift()           Adds an element to the beginning
+
+ shift()             Removes the first element
+
+ join()              Joins elements into a string using a separator
+
+ concat()            Combines arrays into a new array
+
+ slice()             Returns a selected portion without changing the original array
+
+ splice()            Adds, removes, or replaces elements in the original array
+
+ indexOf()           Returns the first matching index, or -1
+
+ includes()          Checks whether an element exists
+
+ sort()              Sorts elements in place
+
+push() and pop()
+ let numbers = [10, 20, 30];
+
+ numbers.push(40);
+ console.log(numbers);
+
+ numbers.pop();
+ console.log(numbers);
+
+Output:
+ [10, 20, 30, 40]
+ [10, 20, 30]
+
+unshift() and shift()
+ let numbers = [20, 30];
+
+ numbers.unshift(10);
+ console.log(numbers);
+
+ numbers.shift();
+ console.log(numbers);
+
+Output:
+ [10, 20, 30]
+ [20, 30]
+
+join()
+ let fruits = ["Apple", "Mango", "Banana"];
+ console.log(fruits.join(" - "));
+
+Output:
+ Apple - Mango - Banana
+
+concat()
+ join()
+
+ let fruits = ["Apple", "Mango", "Banana"];
+ console.log(fruits.join(" - "));
+
+Output:
+ Apple - Mango - Banana
+
+concat()
+ let a = [1, 2];
+ let b = [3, 4];
+
+ let result = a.concat(b);
+ console.log(result);
+
+Output:
+ [1, 2, 3, 4]
+
+slice()
+ The ending index is excluded
+
+ let numbers = [10, 20, 30, 40, 50];
+ console.log(numbers.slice(1, 4));
+
+Output:
+ [20, 30, 40]
+
+splice()
+Syntax:
+ array.splice(start, deleteCount, item1, item2);
+
+Example — remove one element at index 1:
+ let numbers = [10, 20, 30, 40];
+ numbers.splice(1, 1);
+ console.log(numbers);
+
+Output:
+ [10, 30, 40]
+ splice() modifies the original array, whereas slice() does not
+
+indexof() and includes()
+ splice() modifies the original array, whereas slice() does not
+
+indexOf() and includes()
+ let numbers = [10, 20, 30];
+
+ console.log(numbers.indexOf(20));
+ console.log(numbers.includes(40));
+
+Output:
+ 1
+ false
+
+sort()
+ By default, sort() sorts elements as strings, not numerically
+ let numbers = [30, 5, 100, 20];
+
+ numbers.sort((a, b) => a - b);
+ console.log(numbers);
+
+Output:
+ [5, 20, 30, 100]
+
+Array and Loops 
+ Loops can be used to access every element in an array
+
+ let fruits = ["Apple", "Mango", "Banana"];
+ for (let i = 0; i < fruits.length; i++) {
+     console.log(fruits[i]);
+ }
+
+Output:
+ Apple
+ Mango
+ Banana
+
+DOM 
+ DOM (Document Object Model) is a programming interface that represents an HTML document as a tree of objects 
+ JavaScript can use the Dom to access and change webpage content, styles, and elements 
+ HTML Document
+      ↓
+     DOM
+      ↓
+ JavaScript
+      ↓
+Change HTML / CSS / Content
+
+DOM Tree 
+Example 
+ <html>
+  <body>
+    <h1>Hello</h1>
+    <p>Welcome</p>
+  </body>
+ </html>
+
+Simplified DOM tree:
+ document
+   └── html
+       └── body
+           ├── h1
+           └── p
+ Each HTML element becomes a node in the DOM tree 
+
+Selecting an Element by ID 
+ Use document.getElementById() to select an element by its ID
+
+ <h1 id="title">Hello World</h1>
+ <script>
+     let heading = document.getElementById("title");
+     console.log(heading);
+ </script>
+
+Changing HTML Content 
+ Use the textContent property to change an element's text
+
+ <h1 id="title">Hello World</h1>
+ <script>
+     document.getElementById("title").textContent = "Welcome!";
+ </script>
+
+ The heading now displays Welcome!
+
+Changing CSS Using JavaScript 
+ JavaScript can modify an element's inline styles
+
+ <h1 id="title">Hello World</h1>
+ <script>
+     let heading = document.getElementById("title");
+     heading.style.color = "red";
+     heading.style.backgroundColor = "yellow";
+ </script>
+
+ The heading becomes red with a yellow background
+
+Important DOM Methods 
+ Method                               Purpose
+ document.getElementById()            Selects an element by ID
+
+ document.querySelector()             Selects the first matching CSS selector
+
+ document.querySelectorAll()          Selects all matching elements
+
+ document.getElementsByClassName()    Selects elements by class name
+
+ document.getElementsByTagName()      Selects elements by tag name
+
+Example:
+ document.querySelector(".box");
+ document.querySelector("#title");
+ document.querySelectorAll("p");
+
+ .box selects by class
+ #title selects by ID
+ p selects paragraph elements
+
+textContent vs innerHTML 
+ textContent changes or reads text
+ heading.textContent = "Hello";
+ innerHTML reads or sets HTML markup
+ heading.innerHTML = "<span>Hello</span>";
+
+DOM Tree 
+ The DOM represents HTML elements in a tree structure
+Example:
+ <div id="parent">
+     <h1>Heading</h1>
+     <p>Paragraph</p>
+     <span>Text</span>
+ </div>
+
+DOM structure:
+          div (Parent)
+          /    |    \
+        h1     p    span
+         ↑     ↑      ↑
+           Children
+
+ Parent: The element containing another element
+ Child: An element directly inside another element
+ Sibling: Elements that share the same parent
+ Here, h1, p, and span are children of div and siblings of one another
+
+Selecting the Parent Element 
+ Use parentElement to access an element's parent element
+ let child = document.querySelector("p");
+ console.log(child.parentElement);
+ This returns the paragraph's parent element
+
+Accessing Children
+children
+ Returns the child elements of an element
+ let parent = document.getElementById("parent");
+ console.log(parent.children);
+ console.log(parent.children[0]);
+ parent.children[0] selects the first child element, which is the h1 in this example
+
+firstElementChild
+ Returns the first child element
+ console.log(parent.firstElementChild);
+
+lastElementChild
+ Returns the last child element
+ console.log(parent.lastElementChild);
+
+Accessinng Siblings 
+nextElementSibling
+ Returns the next sibling element
+ let heading = document.querySelector("h1");
+ console.log(heading.nextElementSibling);
+Output: the p element
+
+previousElementSibling
+ Returns the previous sibling element
+ let paragraph = document.querySelector("p");
+ console.log(paragraph.previousElementSibling);
+Output: the h1 element
+
+Element vs Nodes 
+ In the DOM, nodes include elements, text, comments, and other types of content
+ For example, whitespace and line breaks between HTML tags can create text nodes
+
+ Property                 Returns
+ children                 Child elements only
+
+ childNodes               All child nodes, including text nodes
+
+ firstElementChild        First child element
+
+ firstChild               First child node, possibly whitespace text
+
+ lastElementChild         Last child element
+
+ lastChild                Last child node, possibly whitespace text
+
+ parentElement            Parent element
+
+ nextElementSibling      Next sibling element
+
+ previousElementSibling  Previous sibling element
+
+DOM Selection 
+ DOM selection means selecting HTML elements using JavaScript so that we can read or modify their content and styles
+Example HTML:
+ <h1 id="title">Hello World</h1>
+ <p class="info">Welcome to JavaScript</p>
+ <p class="info">Learn DOM</p>
+
+getElementById()
+ Selects an element using its unique ID
+ let heading = document.getElementById("title");
+ console.log(heading);
+ Remember: Do not use # inside getElementById()
+ document.getElementById("title");
+
+getElementsByClassName()
+ Selects elements that have a particular class name
+ let items = document.getElementsByClassName("info");
+ console.log(items);
+ console.log(items[0]);
+ It returns a live HTMLCollection of matching elements
+
+getElementsByTagName()
+ Selects elements using their HTML tag name
+ let paragraphs = document.getElementsByTagName("p");
+ console.log(paragraphs); 
+ console.log(paragraphs[0]);
+ This also returns a live HTMLCollection
+
+querySelector()
+ Selects the first element matching a CSS selector
+ document.querySelector("#title");  // ID
+ document.querySelector(".info");   // Class
+ document.querySelector("p");       // Tag
+
+Use CSS selector syntax:
+ #title → ID
+ .info → Class
+ p → Tag
+
+querySelectorAll()
+ Selects all elements matching a CSS selector
+ let paragraphs = document.querySelectorAll(".info");
+ console.log(paragraphs);
+ console.log(paragraphs[0]);
+ console.log(paragraphs[1]);
+ It returns a static NodeList 
+
+Comparison of Selection Methods
+
+ Method                       Selects                    Return type
+
+ getElementById()            One element by ID           Element or null
+
+ getElementsByClassName()    Elements by class           Live HTMLCollection
+
+ getElementsByTagName()      Elements by tag             Live HTMLCollection
+
+ querySelector()            First CSS-selector match     Element or null
+
+ querySelectorAll()         All CSS-selector matches     Static NodeList
+
+Inserting and Removing 
+Creating an Element 
+ Use document.createElement() to create a new HTML element
+ let div = document.createElement("div");
+ This creates a new div element, but it does not automatically add it to the webpage
+
+Adding Content to an Element
+ Use textContent to add text 
+ let div = document.createElement("div");
+ div.textContent = "Hello world";
+
+Inserting an Element 
+append()
+ Adds content or elements at the end of a parent element
+ <div id="container">
+     <p>First paragraph</p>
+ </div>
+
+ let container = document.getElementById("container");
+ let newPara = document.createElement("p");
+ newPara.textContent = "Second paragraph";
+ container.append(newPara);
+
+prepend()
+ Adds content or elements at the beginning of a parent element.
+ container.prepend(newPara);
+Remember:
+ append() → End
+ prepend() → Beginning
+
+append() vs appendChild() 
+ Both can insert a node at the end of a parent element
+ container.append(newPara);
+ container.appendChild(newPara);
+
+Important differences:
+ append() can accept multiple nodes and text
+ appendChild() accepts a single node and returns the inserted node
+
+Inserting Before or After an Element 
+before()
+ Inserts content before an element
+ let heading = document.querySelector("h1");
+ let para = document.createElement("p");
+ para.textContent = "Before heading";
+ heading.before(para);
+
+after()
+ Inserts content after an element
+ heading.after(para);
+
+Removing an Element 
+ Inserts content after an element
+ heading.after(para);
+ The selected paragraph is removed from the webpage 
+
+Removing a child element 
+ Use removeChild() to remove a child from its parent
+ let parent = document.getElementById("container");
+ let child = parent.firstElementChild;
+ parent.removeChild(child);
+ Here, the first child element is removed from the parent
+
+Replacing an Element 
+ Use replaceWith() to replace an element with another element or content
+ let oldPara = document.querySelector("p");
+ let newPara = document.createElement("p");
+ newPara.textContent = "New paragraph";
+ oldPara.replaceWith(newPara);
+ The old paragraph is replaced by the new paragraph
+
+Events 
+ An event is an action or occurrence that JavaScript can respond to.
+
+Examples:
+ Clicking a button
+ Moving the mouse
+ Pressing a key
+ Submitting a form
+
+Example: Click Event 
+ <button id="btn">Click Me</button>
+ <script>
+     document.getElementById("btn").addEventListener("click", function () {
+             console.log("Button clicked!");
+     });
+ </script>
+ addEventListener() attaches an event handler to an element
+
+Event Bubbling 
+ Event bubbling means an event triggered on a child element can propagate upward through its parent elements
+
+Example:
+ <div id="parent">
+      <button id="child">Click Me</button>
+ </div>
+
+ <script>
+      document,getElementById("parent").addEventListener("click", function () {
+        console.log("parent clicked");
+      });
+
+      document.getElementById("child").addEventListener("click", function () {
+           console.log("child clicked");
+      });
+ </script>
+
+ When the button is clicked, the output is:
+ Child clicked
+ Parent clicked
+ The click event starts at the button and bubbles up to the parent
+
+event.stopPropagation()
+ Stops an event from propagation further through the DOM
+ document.getElementById("child").addEventListener("click", function (event) { 
+    event.stopPropagation();
+    console.log("child clicked");
+ });
+ Now the parent click handler will not run from that click
+
+setTimeout() 
+ setTimeout() executes a function once after a specified delay 
+
+Syntax:
+ setTimeout(function, delay);
+
+ The delay is measured in milliseconds
+ 1000 ms = 1 second 
+ 2000 ms = 2 seconds 
+
+Example 
+ setTimeout(function () {
+    console.log("Hello after 2 seconds");
+ }, 2000);
+ The message is printed after approximately 2 seconds 
+
+clearTimeout() 
+ Cancels a scheduled timeout if it has not executed yet 
+ let timer = setTimeout(function () {
+    console.log("Hello");
+ }, 3000);
+ clearTimeout(timer);
+ Here, the scheduled message is cancelled 
+
+setInterval() 
+ setInterval() executes a function repeatedly at a specified interval 
+
+Syntax:
+ setInterval(function, delay);
+
+Examle:
+ setInterval(function () {
+    console.log("Hello");
+ }, 2000);
+ The message is printed approximately every 2 seconds until the interval is stopped 
+ or the page/environment ends
+
+clearInterval()
+ Stops a repeating interval 
+  let timer = setInterval(function () {
+    console.log("Hello");
+  }, 1000);
+  clearInterval(timer);
+  The interval is cancelled
+
+ setTimeout()               vs            setInterval()
+ Executes once after a delay              Repeats at an interval
+ Cancel with clearTimeout()               Cancel with clearInterval()
+ Example: show a message after 3 seconds  Example: update a clock repeatedly
+
+Synchronous JavaScript 
+ Code executes one statement at a time, in order
+ console.log("First");
+ console.log("Second");
+ console.log("Third");
+
+Output:
+ First
+ Second
+ Third
+
+Asynchronous 
+ Some operations can finish later without blocking the rest of the program
+ console.log("First");
+
+ setTimeout(() => {
+     console.log("Second");
+ }, 2000);
+
+ console.log("Third");
+
+Output:
+ First
+ Third
+ Second
+
+Callback 
+ A callback is a function passed to another function as an argument, so it can be called by that function
+
+Example:
+ function greet(name, callback) {
+    console.log("Hello " + name);
+    callback();
+ }
+
+ function message() {
+     console.log("Welcome!");
+ }
+
+ greet("Rohan", message);
+
+Output:
+ Hello Abhishek
+ Welcome!
+ Here, message is passed as a callback
+ Callbacks can be used for both synchronous and asynchronous operations
+
+Callback with setTimeout()
+ setTimeout(function () {
+     console.log("Task completed");
+ }, 2000);
+ The function passed to setTimeout() is a callback. It executes after the delay
+
+Callback Hell 
+ Callback hell occurs when multiple asynchronous operations are nested inside one another, making code difficult to read and maintain
+ setTimeout(() => {
+     console.log("Task 1");
+
+     setTimeout(() => {
+         console.log("Task 2");
+
+         setTimeout(() => {
+             console.log("Task 3");
+         }, 1000);
+
+     }, 1000);
+
+ }, 1000);
+ Deep nesting can make code harder to understand. Promises and async/await can help manage asynchronous workflows more clearly
+
+Promise
+ A Promise is an object that represents the eventual success or failure of an asynchronous operation
+ A Promise has three states:
+ State            Meaning
+ pending         Operation has not settled yet
+ fulfilled       Operation completed successfully
+ rejected        Operation failed
+ A settled Promise is either fulfilled or rejected 
+
+Creating a Promise 
+ let promise = new Promise((resolve, reject) => {
+     let success = true;
+
+     if (success) {
+         resolve("Task successful");
+     } else {
+         reject("Task failed");
+    }
+ });
+
+ resolve() fulfills the Promise
+ reject() rejects the Promise
+
+Handling a Promise 
+.then()
+ Runs a handler  when the promise is fulfilled 
+
+.catch()
+ Handles rejection 
+
+.finally()
+ Runs after the Promise settles, whether fulfilled or rejected 
+
+promise 
+  .then(result => {
+        console.log(result);
+    })
+    .catch(error => {
+        console.log(error);
+    })
+    .finally(() => {
+        console.log("Promise finished");
+    });
+
+With success = true, the output is:
+ Task successful
+ Promise finished
+
+With success = false, the output is:
+ Task failed
+ Promise finished
+
+Promise with setTimeout()
+ function wait() {
+     return new Promise(resolve => {
+         setTimeout(() => {
+             resolve("Finished waiting");
+         }, 2000);
+     });
+ }
+
+ wait().then(message => {
+     console.log(message);
+ });
+ The Promise is fullfilled after approximately two seconds 
+
+async 
+ The async keyword is used to declare an asynchrnous function always returns a promise 
+ async function greet() {
+     return "Hello";
+ }
+ greet().then(message => console.log(message));
+
+Output:
+ Hello 
+
+await 
+ The await keyword pauses execution inside an async function until a Promise settles. If fulfilled, it evaluates to the fulfillment value; if rejected, it throws the rejection reason
+ async function example() {
+     let result = await Promise.resolve("Success");
+     console.log(result);
+ }
+ example();
+
+Output:
+ Success
+
+ Important: await is normally used inside an async function in beginner JavaScript code
+
+async/await with Error Handling 
+ Use try...catch to handle errors
+
+ async function getData() {
+     try {
+         let result = await Promise.resolve("Data received");
+         console.log(result);
+     } catch (error) {
+         console.log("Error:", error);
+     }
+ }
+ getData();
+ try -> contains code that may fail 
+ catch -> handles an error if one occurs 
+
+Fetch API 
+ The Fetch API is used to make HTTP requests and retrieve data from a server
+ It is commonly used to get data from APIs
+
+Syntax
+ fetch(url);
+ fetch() returns a Promise that resolves to a Response object when a response is received
+
+Fetch API Example 
+ fetch("https://jsonplaceholder.typicode.com/users/1")
+    .then(response => response.json())
+    .then(data => console.log(data))
+    .catch(error => console.log("Error:", error));
+
+Here:
+ fetch() sends a request to the API
+ response.json() reads and parses the JSON response body
+ data contains the parsed response
+ catch() handles request or parsing errors
+
+Fetch API Using async/await 
+ The same request can be written using async/await
+ async function getUser() {
+     try {
+         let response = await fetch(
+             "https://jsonplaceholder.typicode.com/users/1"
+         );
+
+         if (!response.ok) {
+             throw new Error("HTTP error: " + response.status);
+         }
+
+         let data = await response.json();
+
+         console.log(data);
+     } catch (error) {
+         console.log("Error:", error.message);
+     }
+ }
+
+ getUser();
+
+Important: fetch() does not automatically reject for HTTP errors such as 404 or 500. Check response.ok to detect unsuccessful HTTP responses
+
+JSON 
+ JSON (JavaScript Object Notation) is a text format used to exchange data between applications and servers.
+
+Example:
+ {
+     "name": "Rohan",
+     "age": 20
+ }
+
+Use:
+ response.json()
+ to read a response body and parse its JSON content
+
+ Promise           vs                 async/await 
+ Uses .then() and .catch()            Uses await and often try...catch
+
+ Can involve chained callbacks        Often reads like sequential code
+
+ Represents asynchronous results      Provides syntax for working with Promises
+
+ Both approaches work with Promises 
+
+Error Handling 
+ Error handling is the process of detecting and managing errors that occur while a program runs 
+ It helps prevent unexpected failures and allows us to display meaningful error messages 
+
+The try...catch Statement
+ try -> Contains code that might throw an error 
+ catch -> Handles the error if one is thrown 
+
+Example:
+ try {
+     console.log("Start");
+     throw new Error("Something went wrong");
+ } catch (error) {
+     console.log(error.message);
+ }
+
+ console.log("Program continues");
+
+Output:
+ Start
+ Something went wrong
+ Program continues
+ The error is handled by catch, so execution continues after the try...catch statement
+
+The Error Object 
+ Javascript provides an Error object to represent errors 
+ let error = new Error("Invalid input");
+ console.log(error.message);
+Output:
+ Invalid input
+
+Important properties:
+ error.message → Error description
+ error.name → Error type/name
+ error.stack → Stack trace, useful for debugging
+
+The throw Statement 
+ Use throw to generate an error manually
+
+ let age = 15;
+ try {
+     if (age < 18) {
+         throw new Error("You must be 18 or older");
+     }
+
+     console.log("Access allowed");
+ } catch (error) {
+     console.log(error.message);
+ }
+Output:
+ You must be 18 or older 
+
+The finally Block 
+ The finally block executes after try and catch, whether an error occurs or not.
+
+ try {
+     console.log("Trying code");
+     throw new Error("Example error");
+ } catch (error) {
+     console.log(error.message);
+ } finally {
+     console.log("This always runs");
+ }
+
+Output:
+ Trying code
+ Example error
+ This always runs
+ finally is useful for cleanup tasks, such as releasing resources
+
+try...catch...finally Syntax
+ try {
+     // Code that may throw an error
+ } catch (error) {
+     // Handle the error
+ } finally {
+     // Cleanup code
+ }
+ The catch and finally blocks are optional individually, but at least one of them must follow try
+
+Error Handling with async/await 
+ Use try...catch to handle errors from awaited Promises
+ async function getData() {
+     try {
+         let response = await fetch("https://invalid.example");
+         console.log(response.status);
+     } catch (error) {
+         console.log("Request failed:", error.message);
+     }
+ }
+ getData();
+ 
+ This catches network-level failures. For HTTP errors such as 404 or 500, check response.ok because fetch() does not automatically throw for those status codes
+
+Object
+ An object is a collection of properties and methods
+ Properties store data
+ Methods are functions associated with an object
+
+Example:
+ let student = {
+     name: "Rohan",
+     age: 20,
+
+     greet() {
+         console.log("Hello!");
+     }
+ };
+
+ console.log(student.name);
+ student.greet();
+
+Output:
+ Rohan
+ Hello!
+ Here, name and age are properties, while greet() is a method
+
+Class
+ A class is a blueprint used to create objects with similar properties and methods.
+
+ class Student {
+     name = "Rohan";
+     age = 20;
+ }
+
+Creating objects:
+ let s1 = new Student();
+ let s2 = new Student();
+
+ console.log(s1.name);
+ console.log(s2.age);
+
+Output:
+ Rohan 
+ 20
+ s1 and s2 are separate instances of the Student class
+
+Constructor 
+ A constructor is a special method that runs automatically when an object is created using new
+ It is commonly used to initialize an object's properties
+ class Student {
+     constructor(name, age) {
+         this.name = name;
+         this.age = age;
+     }
+ }
+
+ let s1 = new Student("Rohan", 20);
+ let s2 = new Student("Mohan", 21);
+
+ console.log(s1.name);
+ console.log(s2.name);
+
+Output:
+ Rohan 
+ Mohan 
+
+ this refers to the current instance in this constructor example
+ this.name = name;
+ this.name → Property of the object
+ name → Value received as a parameter
+
+Methods in a Class 
+ A class can contain methods that define the behavior of its objects
+ class Student {
+     constructor(name) {
+         this.name = name;
+     }
+
+     greet() {
+         console.log("Hello " + this.name);
+     }
+ }
+
+ let s1 = new Student("Rohan");
+ s1.greet();
+
+Output:
+ Hello Rohan 
+
+Updating Object Properties 
+ Properties can be changed after an object is created.
+
+ class Student {
+     constructor(name) {
+         this.name = name;
+     }
+ }
+
+ let s1 = new Student("Rohan");
+ s1.name = "Rahul";
+ console.log(s1.name);
+
+Output:
+ Rahul 
+
+Class                 vs              Object 
+ Blueprint for creating instances     An instance of a class
+ Defines properties and methods       Has its own instance data
+ Declared using class                 Commonly created using new
+ 
+Backend Development 
+ Backend development deals with the server-side part of a website or application 
+
+It handles:
+ Processsing user requests 
+ Business logic 
+ Communicating with databases
+ Sending responses to the fronted 
+
+ Frontend          vs     Backend 
+ Client-side              Server-side
+ What users see           What happens behind the scenes
+ HTML, CSS, JavaScript    Node.js, Express, databases
+ User interface           Data processing and server logic
+
+Basic Working 
+ User
+   ↓
+ Frontend (Browser)
+   ↓
+ Backend (Server)
+   ↓
+ Database
+   ↓
+ Backend sends response
+   ↓
+ Frontend displays result
+
+Node.js 
+ Node.js is an open-source JavaScript runtime environment that allows us to execute JavaScript outside the browser
+ It uses Google's V8 JavaScript engine
+
+Why do we use Node.js
+ To run JavaScript on the server
+ To build backend applications
+ To create servers and APIs
+ To work with files and folders
+ To communicate with databases
+
+Important Point 
+ Earlier, we mainly used JavaScript inside the browser
+ With Node.js, we can also execute JavaScript directly on our computer or server
+
+Example:
+ console.log("Hello World");
+ Save this code in server.js
+ Run it using:
+ node server.js
+
+Output:
+ Hello World
+
+npm 
+ npm stands for Node Package Manager
+ It is used to install and manage packages (libraries) required by a Node.js project
+
+Examples of packages:
+ Express — for building web servers
+ Slugify — for converting text into URL-friendly slugs
+ Date-and-time — for working with dates and times
+
+Package 
+ A package is reusable code that provides functionality we can use in our projects
+ Instead of writing everything ourselves, we can install existing packages
+
+Node.js Project 
+ A Node.js project can be initialized using npm
+
+ Open the terminal inside your project folder and run:
+ npm init
+
+ This command creates a package.json file after asking for project details
+ You can also use:
+ npm init -y
+
+ This initializes the project using default settings
+
+package.json 
+ package.json is a configuration file that stores important information about a Node.js project.
+
+It can contain:
+ Project name
+ Version
+ Description
+ Scripts
+ Dependencies
+
+Node modules 
+ node_modules is the folder where npm installs the packages and their dependencies.
+
+Example project structure:
+ my-project/
+ │
+ ├── node_modules/
+ │
+ ├── package.json
+ │
+ ├── package-lock.json
+ │
+ └── server.js
+
+ node_modules contains installed packages
+ package.json records project information and dependencies
+ package-lock.json records the exact dependency versions and installation details
+
+Important: If node_modules is deleted, you can recreate it by running:
+ npm install
+ npm installs the dependencies recorded in the project files
+
+Installing Packages Using npm 
+Syntax:
+ npm install package-name 
+
+Example:
+ npm install express 
+
+Express.js 
+ Express.js is a web framework for Node.js that makes it easier to build web servers and backend applications
+It helps us handle:
+ HTTP requests
+ HTTP responses
+ Routes
+ Middleware
+
+Install Express:
+ npm install express
+
+Module 
+ A module is a separate javaScript file that contains code which can be reused in another javascript file 
+
+Module help us:
+ Divide a large program into smaller files 
+ Reuse code 
+ Organize a project 
+ Maintain code more easily 
+
+Example:
+ my-project/
+ │
+ ├── math.js
+ └── main.js
+Here, math.js can contain functions, and main.js can immport and use them 
+
+Types of JavaScript Modules 
+ There are two important module systems:
+ CommonJS (CJS)
+ ECMAScript Modules (ESM)
+
+ JavaScript Modules
+        |
+    ┌───┴────┐
+    ↓         ↓
+ CommonJS    ES Modules
+    ↓         ↓
+ require()   import
+ module.exports export
+
+CommonJS Modules 
+ CommonJS is a module system traditionally used in Node.js 
+
+It uses:
+ require() to import code 
+ module.exports to export code 
+
+A.Exporting a Value 
+ Create a file named math.js:
+ let a = 10;
+ let b = 20;
+ module.exports = { a, b};
+ Here, module.exports makes the values available to other files 
+
+B.Importing a Value 
+ Create another file named main.js:
+ const values = require("./math.js");
+ console.log(values.a);
+ console.log(values.b);
+
+Output:
+ 10
+ 20
+
+Understanding the code 
+ module.exports = { a,b };
+ Exports an object containg a and b 
+
+ const values = require("./math.js");
+ Imports the exported object from math.js 
+
+ values.a 
+ values.b 
+ Accesses the imported values 
+
+Exporting a Single Value Using CommonJS 
+ We can also export a single value 
+
+in math.js:
+ let  a = 50;
+ module.exports = a;
+
+in main.js:
+ const value = require("./math.js");
+ console.log(value);
+
+Output:
+ 50
+
+ module.exports can be assigned a value, an object, a function, or another suitable value 
+
+ECMAScript Modules (ES Modules)
+ ECMAScript Modules (ESM) are the standardized javaScript module system 
+
+They use:
+ export to make code available 
+ import to use exported code 
+
+A.Named Export 
+in math.js:
+ export let a = 10;
+ export let b = 20;
+
+in main.js:
+ immport { a,b } from "./math.js";
+ console.log(a);
+ console.log(b);
+
+Output:
+ 10
+ 20
+ Here, { a, b } imports the named exports from math.js 
+
+Note:Named imports must use the exported names 
+
+Default Export 
+ A module can also provide one main/default export 
+
+in math.js:
+  let student = {
+     name: "Rahul",
+     age: 20
+ };
+ export default student;
+
+in main.js:
+ import student from "./math.js";
+ console.log(student);
+
+Output:
+ { name: 'Rahul', age: 20 }
+
+Important Points
+ A module can have one default export
+ A default import does not require curly braces
+ You can choose the name used for a default import
+
+Enabling ES Modules in Node.js 
+ To use ES Module syntax in a Node.js project, configure the project 
+ Open package.json and add:
+ {
+    "type": "module"
+ }
+ Now Node.js treats .js files in that pakage as ES modules 
+
+Using Modules in HTML 
+ ES Modules can also be used in browser javaScript 
+
+In an HTML file:
+ <script type="module" src="main.js"></script> 
+ The type="module" attribute tells the browser to treat the JavaScript file as a module 
+
+ CommonJS               vs                ES Modules 
+ Traditional Node.js module system        Standard JavaScript module system
+ Uses require()                           Uses import
+ Uses module.exports                      Uses export
+ Commonly used in older Node.js projects  Commonly used in modern JavaScript projects
+ Loads modules using require()            Uses static import declarations
+
+Node.js Module Wrapper 
+ Node.js wraps the code of each CommonJS module inside a function
+ This is why variables and functions such as these are available in CommonJS files:
+ exports
+ require
+ module
+ __filename
+ __dirname
+
+fs Module 
+ fs stands for File System 
+ It is a built-in Node.js module used to work with files and directories
+ Using the fs module, we can:
+ Create files 
+ Read files 
+ Write data into files 
+ Append data to files 
+ Delete files 
+
+Importing the fs Module 
+ Using ES Modules:
+ import fs from "fs";
+ No separate npm installation is required because fs is built into Node.js 
+
+Creating a File 
+ We can create a file and write content using writeFilesync() or writeFile()
+
+writeFilesync()
+ It writes data to a file synchronously 
+
+Example:
+ import fs from "fs";
+ console.log("Starting");
+ fs.writeFileSync("rohan.txt", "Hello Rohan");
+ console.log("Ending");
+
+Output:
+ Starting 
+ Ending 
+
+ The file rohan.txt is created with this content:
+ Hello Rohan 
+ Synchronous operations block further execution untile the operation is completed 
+
+writeFile()
+ It writes data to a file asynchronously
+
+Example:
+ import fs from "fs";
+ console.log("Starting");
+ fs.writeFile("rohan.txt", "Hello Rohan", () => {
+    console.log("File written successfully");
+ });
+ console.log("Ending");
+
+Possible output:
+ Starting 
+ Ending 
+ File written successfully 
+ The callback executes after the file-writing operation completes 
+
+ Synchronous                vs            Asynchronous Operations 
+ Blocks further execution while           Allows other code to continue while the
+ the operation completes                  operation is pending 
+ 
+ Executes in a blocking manner            Executes without blocking the main javaScript flow 
+ Uses methods like writeFileSync()        Uses methods like writeFile()
+ Simpler for small scripts                Useful for non-blockinng file operations 
+
+ Sync -> wait 
+ Async -> Dont block;continue other work 
+
+Reading a File 
+ The readFile() method is used to read the contents of a file
+
+Exampple:
+ import fs from "fs";
+ fs.readFile("rohan.txt", "utf8", (err, data) => {
+    if (err) {
+        console.log(err);
+        return;
+    }
+    console.log(data);
+ });
+
+Output:
+ Hello Rohan 
+
+ "rohan.txt" -> File to read 
+ "utf8" -> Encoding used to read the file as text 
+ err -> Contains an error if the operation fails 
+ data -> Contains the file content 
+
+Note: without specifying an encoding, readFile() returns a Buffer rather than a normal text string  
+
+Callback Hell 
+ Callback Hell occurs when multiple callbacks are nested inside one another, making code difficult to read and maintain
+Example:
+ fs.readFile(file1.txt", (err, data1) => {
+    fs.readFile("file2.txt", (err, data2) => {
+        fs.readFile("file3.txt", (err, data3) => {
+            console.log(data1, data2, data3);
+        });
+    });
+ });
+ As more asynchronous operations are added, the code can become deeply nested
+
+Disadvantages 
+ Difficult to read 
+ Difficult to maintain 
+ Makes debugging harder 
+ Creates deeply nested code 
+
+ Promises and async/await help us write cleaner asynchronous code 
+
+Appendinng Data to a file 
+ The appendFile() method is used to add new content at the end of an existing file without replacing its existing content
+
+Example:
+ import fs from "fs";
+ fs.appendFile("rohan.txt", "\nThis is new content", (err) => {
+    if (err) {
+        console.log(err);
+        return;
+    }
+    console.log("Data appended successfully");
+ });
+
+If the file previously contains:
+ Hello rohan 
+
+After appending:
+ Hello Rohan
+ This is new content 
+
+Using Promises with the fs Module 
+ Promises provide a cleaner way to handle asynchronous file operations 
+ Node.js provides the fs/promises module 
+
+Importing 
+ import fs from "fs/promises";
+
+Example: Writing a file 
+ import fs from "fs/promises";
+ const write = async () => {
+    await fs.writeFile("rohan.txt", "Hello from Promises");
+    console.log("File written successfully");
+ };
+ write();
+
+Example: Reading a File
+ import fs from "fs/promises";
+ const read = async () => {
+    const data = await fs.readFile("rohan.txt", "utf8");
+    console.log(data);
+ };
+ read();
+ 
+Example: Appending a File 
+ import fs from "fs/promises";
+ const append = async () => {
+    await fs.appendFile("rohan.txt", "\nNew content added");
+    console.log("Data append Successfully");
+ };
+ append();
+
+Handling Errors with try...catch 
+ import fs from "fs/promises";
+ const read = async () => {
+    try {
+        const data = await fs.readFile("rohan.txt", "utf8");
+        console.log(data);
+    }
+    catch (err) {
+        console.log(err);
+    }
+ };
+ read();
+
+ await waits for the Promise to settle inside the async function, making asynchronous code easier to read
+
+Path Module 
+ The path module is a built-in Node.js module used to work with file and directory paths
+It helps us:
+ Get file extensions
+ Get directory names
+ Get file names
+ Join different path segments
+ Create and normalize paths
+
+Importing the path Module
+ import path from "path";
+ No separate npm installation is required
+
+Methods of the path Module 
+Assume:
+ const myPath = "c:/Users/Abhi/rohan.txt";
+
+A path.extname()
+ Returns the extension of a file 
+ console.log(path.extname(myPath));
+Output:
+ .txt 
+
+B. path.dirname()
+ Returns the directory name of the path 
+ console.log(path.dirname(mypath));
+Output:
+ C:/Users/Abhi 
+
+C. path.basename()
+ Returns the ;ast part of a path, usually the file name 
+ console.log(path.basename(myPath));
+Output:
+ rohan.txt 
+
+D. path.join()
+ Joins multiple path  segments into one path 
+ console.log(path.join("folder1", :folder2", "file.txt));
+Output onWindows:
+ folder1\folder2\file.txt 
+ The exact separator depends on the operating system
+
+Important: path.join() handles path separators and normalizes the resulting path
+ 
+More Useful Path methods
+path.resolve()
+ Creates an absolute path from the given path segments
+ console.log(path.resolve("folder", "file.txt"));
+ The result depends on the current workinng directory 
+
+path.normalize()
+ Normalizes a path by resolving unnecessary . and .. segments and  adjusting separators 
+ console.log(path.normalize("folder/../file.txt"));
+Output:
+ file.txt 
+
+Complete Example:
+ import fs from "fs/promises";
+ import path from "path";
+
+ const main = async () => {
+    try {
+        // Create and write a file 
+        await fs.writeFile("rohan.txt", "Hello Rohan");
+
+        // Read the file 
+        const data = await fs.readFile("rohan.txt", "utf8");
+
+        console.log("File Content:", data);
+
+        // Append new content 
+        await fs.appendFile("rohan.txt", "\nLearning Node.js");
+
+        //Display new content 
+        const mypath = "C:/Users/Abhi/rohan.txt";
+
+        console.log("Extension:", path.extname(myPath));
+        console.log("Extension:", path.extname(myPath));
+        console.log("Extension:", path.extname(myPath));
+    }
+    catch (err) {
+        console.log(err);
+    }
+ };
+ 
+ main();
+
+Express.js 
+ Express.js is a web framework for Node.js used to build web applications and APIs easily 
+
+It simplifies the process of:
+ Creating web servers 
+ Handling HTTP requests and responses 
+ Creating routes 
+ Serving static files 
+ Managing different URLs
+
+Why Do We Need Express.js?
+ Using only Node.js's built-in HTTP module, we have to write more code to handle requests, routes and other server operations
+ Express.js makes these tasks easier and helps us build backend applications efficiently
+
+Nodemon
+ Nodemon is a development tool that automatically restarts the Node.js server whenever we make changes to our code
+ Without Nodemon, we have to stop and restart the server manually after every change
+
+Installing Nodemon 
+ npm install -g nodemon 
+ 
+Here:
+ npm install -> install a package 
+ -g -> installs it globally 
+ nodemon -> Package name 
+
+Running a Server with Nodemon
+ nodemon server.js
+
+ Now, whenever we save changes to server.js Nodemon automatically restarts the server 
+ Nodemon is mainly used during development 
+
+Install Express.js 
+ Open the terminal inside your Node.js project folder
+
+Run 
+ npm install express
+ This installs Express.js and adds it to the project's dependencies 
+
+Creating a Basic Express Server 
+ Create a file named server.js
+
+ import express from "express";
+
+ // Create an Express application
+ const app = express();
+
+ // Select port 
+ const port = 3000;
+
+ // Start the server 
+ app.listen(port, () => {
+    console.log('Server running on port ${port}');
+ });
+
+Run:
+ node server.js 
+  
+Output:
+ Server running on port 3000
+
+Open the browser:
+ http://localhost:3000 
+
+Note: This basic server starts listening, but it does not yet define a route to respond with a webpage
+
+Routing 
+ Routing means defining how a server responds to requests made to different URL paths 
+
+For example:
+ /          → Home page
+ /about     → About page
+ /contact   → Contact page
+ /blog      → Blog page
+
+In Express, we use methods such as:
+ app.get()
+ app.post()
+
+GET Request
+ A GET request is used to request or retrieve data from a server 
+
+Example:
+  app.get("/", (req, res) => {
+    res.send("Welcome to Home Page");
+  });
+
+Here:
+ app.get() → Handles a GET request
+ "/" → Route path
+ req → Request object
+ res → Response object
+ res.send() → Sends a response to the client
+
+Example:
+ import express from "express";
+
+ const app = express();
+ const port = 3000;
+
+ app.get("/". (req, res) => {
+    res.send("Welcome to Home Page");
+ });
+
+ app.listen(port, () => {
+    console.log('Server running on port ${port}');
+ });
+ 
+Open:
+ http://localhost:3000
+
+Output in browser:
+ Welcome to Home Page
+
+Creating Multiple Routes 
+ We can create different routes for different pages
+
+Example:
+ app.get("/", (req, res) => {
+    res.send("Home Page");
+ });
+
+ app.get("/about", (req, res) => {
+    res.send("About Page");
+ });
+
+ app.get("/contact", (req, res) => {
+    res.send("Contact Page");
+ });
+
+ app.get("/blog", (req, res) => {
+    res.send("Blog Page");
+ });
+
+Browser URLs
+ URL                       Response
+
+ localhost:3000/           Home Page
+
+ localhost:3000/about      About Page
+
+ localhost:3000/contact    Contact Page
+
+ localhost:3000/blog       Blog Page
+
+ If we request a route that has not been defined, Express returns a 404 Not Found response by default 
+
+Dynamic Route and URL Parameters 
+ Sometimes we need to handle many similar URLs without creating a separate route for every value 
+ For this, Express Provides route parameters  
+Example:
+ app.get("/blog/:slug", (req, res) => {
+    res.send('Blog: ${req.params.slug}');
+ });
+
+Here:
+ :slug -> Route parameter 
+
+Open:
+ http://localhost:3000/blog/intro-to-js
+
+Output:
+ Blog: intro-to-js 
+
+Another URL:
+ http://localhost:3000/blog/express-tutorial
+
+Output:
+ Blog: express-tutorial
+ The same route handles different values 
+
+Accessing URL Parameters 
+ req.params
+ It contains the parameters received through the route
+
+Example:
+ app.get("/user/:name", (req, res) => {
+    res.send('Hello ${req.params.name}');
+ });
+
+URL:
+ http://localhost:3000/user/rohan 
+
+Output:
+ Hello rohan 
+
+Query Parameters 
+ Query parameters are additional values passed through a URL after the question mark (?)
+
+Example:
+ http://localhost:3000/search?name=rohan&age=20
+
+Here:
+ name=rohan
+ age=20 
+ are query parameters 
+
+Accessing Query Parameters 
+Express provides:
+ req.query 
+
+Example:
+ app.get("/search", (req, res) => {
+    res.send(req.query);
+ });
+
+For the URL:
+ http://localhost:3000/search?name=rahul&age=20
+
+The query object contains:
+ {
+    name: "Rahul";
+    age: "20"
+ }
+
+Important: Query parameter values are generally received as strings
+
+URL Parameters vs Query Parameters 
+ URL Parameters                        Query Parameters 
+ Part of the route path                Added after ? in the URL
+
+ Accessed using req.params             Accessed using req.query
+
+ Example: /user/rahul                  Example: /user?name=rahul
+
+ Often identify a particular resource  Often provide filters or additional options
+
+Serving Static Files 
+ Static files are files that can be sent directly to the browser without generating their content dynamicaally for each request 
+
+Examples:
+ HTML files
+ CSS files 
+ JavaScript files 
+ Images 
+ Fonts 
+
+Express provides built-in middleware called:
+ express.static()
+
+Example:
+ Suppose our project contains:
+ my-project/
+ │
+ ├── public/
+ │   ├── index.html
+ │   ├── style.css
+ │   └── image.png
+ │
+ ├── server.js
+ └── package.json
+
+In server.js:
+ import express from "express";
+ const app = express();
+ app.use(express.static("public"));
+ app.listen(3000);
+
+ Now files inside the public folder can be accessed directly 
+
+For example:
+ http://localhost:3000/index.html
+ http://localhost:3000/style.css
+ http://localhost:3000/image.png
+
+Important Security Point 
+ Do not put sensitive backend files, passwords, configuration files or private data inside a publicly served folder
+ Only put files there that you intend to make accessible to users
+
+Express Server Example:
+ import express from "express";
+
+ const app = express();
+ const port = 3000;
+
+ // Home route 
+ app.get("/", (req, res) => {
+    res.send("Welcome to my website");
+ });
+
+ // About route 
+ app.get("/about", (req, res) => {
+    res.send("This is the About page");
+ });
+
+ // Contact route 
+ app.get("/contact", (req, res) => {
+    res.send("This is the Contact page");
+ });
+
+ // Dynamic route 
+ app.get("/blog/:slug", (req, res) => {
+    res.send('Blog: ${req.params.slug}');
+ });
+
+ //Query parameters 
+ app.get("/search", (req, res) => {
+    res.send(req.query);
+ });
+
+ // Start server 
+ app.listen(port, () => {
+    console.log('server running at http://localhost:${port}`);
+ });
+
+Run:
+ nodemon server.js 
+
+Try these URLs:
+ http://localhost:3000/
+ http://localhost:3000/about
+ http://localhost:3000/contact
+ http://localhost:3000/blog/intro-to-js
+ http://localhost:3000/search?name=rahul&age=20
+
+HTTP Requests 
+ An HTTP request is a message sent by a client (such as a browser or Postman) to a server to perform an operation
+
+Express supports different HTTP request methods:
+ GET
+ POST 
+ PUT
+ DELETE
+
+Types of HTTP Requests
+ Method      Purpose                Example 
+ GET         Retrieve data          Get user details
+
+ POST       Send or create data     Register a user
+
+ PUT        Update existing data    Update user details
+
+ DELETE     Delete data             Delete a user
+
+Get Request 
+ A GET request is used to retrieve data from a server
+
+Example:
+ app.get("/", (req, res) => {
+    res.send("Hello World GET");
+ });
+
+When a client visits:
+ http://localhost:3000/
+
+The server responds with:
+ Hello World GET 
+
+ -> Used to retrieve data
+ -> Parameters can be included in the URL
+ -> Data is visible in the URL when sent as query parameters
+ -> Not suitable for sending sensitive information
+
+POST Request 
+ A POST request is used to send data to the server, commonly to create a resource
+
+Example:
+  app.post("/", (req, res) => {
+    res.send("Hello World POST");
+  });
+  
+ GET                   VS                POST
+ Retrieves data                          Sends data to the server
+ Parameters often appear in URL          Data is commonly sent in the request body
+ Suitable for fetching information       Suitable for submitting information
+ URL length limits apply                 Can carry larger request bodies, subject to server limits
+
+Important: POST keeps submitted data out of the URL, but it does not automatically make data secure. Use HTTPS to protect data during transmission
+
+PUT Request 
+ A PUT request is used to update or replace an existing resource
+
+Example:
+ app.put("/", (req, res) => {
+    res.send("Hello World PUT");
+ });
+For example, updating a user's profile information
+
+DELETE Request 
+ A DELETE request is used todelete a resource from the server 
+
+Example;
+ app.delete("/", (req, res) => {
+    res.send("Hello World DELETE");
+ });
+For example, deleting a Particular user account 
+
+Complete Example of HTTP Methods 
+ import express from "express";
+ const app = express();
+
+ app.get("/", (req, res) => {
+    res.send("Hello World GET");
+ });
+
+ app.post("/", (req, res) => {
+    res.send("Hello World POST");
+ });
+
+ app.put("/", (req, res) => {
+    res.semd("Hello World PUT");
+ });
+
+ app.delete("/", (req, res) => {
+    res.send("Hello World DELETE");
+ });
+
+ app.listen(3000, () => {
+    console.log("Server running on port 3000");
+ });
+
+Important: The same URL can handle different HTTP methods. The response depends on the request method used by the client
+
+Chaining HTTP Methods 
+ Express allows us to handle multiple HTTP methods for the same route using app.route()
+ This makes the code cleaner and avoids repeating the route path
+
+Example:
+ app.route("/")
+      .get((req, res) => {
+        res.send("Hello World GET");
+      })
+      .post((req, res) => {
+        res.send("Hello World POST");
+      })
+      .put((req, res) => {
+        res.send("Hello World PUT");
+      })
+      .delete((req, res) => {
+        res.send("Hello World DELETE");
+      });
+
+Advantage 
+ Reduce code repetition 
+ Makes routes easier to read 
+ Groups different HTTP methods for the same URL 
+
+Request and Response Objects 
+ Express provides two important objects:
+
+Request Object(req)
+ The request object contains information about the incoming client request 
+Example:
+ app.get("/", (req, res) =? {
+    console.log(req.method);
+    console.log(req.url);
+
+    res.send("Request received");
+ });
+
+Important Properties:
+ req.method -> HTTP method used 
+ req.url -> Requested URL 
+ req.params -> Route parameters 
+ req.query -> Query parameters 
+ req.body -> Data sent in the request body, when the appropiate body-parsing middleware is configured 
+
+Response Object(res)
+ The response object is used to send information back to the client
+
+Common Methods:
+ Method           Purpose
+ res.send()       Sends a response
+
+ res.json()       Sends a JSON response
+
+ res.sendFile()   Sends a file
+
+ res.sendStatus() Sends an HTTP status code and its standard message
+
+ res.download()   Sends a file as a download
+
+
+Sending HTML Files Using Express 
+ We can send an HTML file as a response using res.sendFile() 
+
+Example project structure
+ my-project/
+ │
+ ├── templates/
+ │   └── index.html
+ │
+ ├── server.js
+ └── package.json
+
+In server.js:
+ import express from "express";
+ import path from "path";
+
+ const app = express();
+
+ app.get("/", (req, res) => {
+    res.sendFile(path.resolve("templates/index.html"));
+ });
+
+ app.listen(3000, () => {
+    console.log("Server running on port 3000");
+ }); 
+ 
+Here:
+ res.sendFile() -> Sends the HTML file
+ path.resolve() → Creates an absolute file path
+
+Important: res.sendFile() needs an absolute path unless a root option is provided
+
+Sendinng JSON Data 
+ JSON stands for JavaScript Object Notation
+ It is a commonly used format for exchanging data between clients and servers
+ Express provides res.json() to send JSON responses
+
+Example:
+ app.get("/api", (req, res) => {
+    res.json({
+        name: "Rohan",
+        age: 20,
+        course: "Web Developement"
+    });
+ });
+
+Response:
+ {
+    "name": "Rohan",
+    "age": 20,
+    "course": "Web Development"
+ }
+
+Why Use JSON?
+ Easy to read
+ Lightweight data format
+ Commonly used in APIs
+ Supported by many programming languages
+
+API 
+ API stands for Application Programming Interface
+ An API allows different applications or software systems to communicate with each other
+
+Example: 
+ Frontend
+   |
+   | HTTP Request
+   ↓
+ Backend API
+   |
+   | Response (JSON)
+   ↓
+ Frontend displays data
+
+Example  API route:
+ app.get("/api/users", (req, res) => {
+    res.json([
+        { name: "Rohan", age: 20 },
+        { name: "Aman", age: 21 }
+    ]);
+ });
+
+Postman 
+ Postman is a tool used to test APIs and HTTP requests
+ We can use it to send different types of requests without creating a complete frontend page
+ Using Postman, we can:
+ Send GET requests
+ Send POST requests
+ Send PUT requests
+ Send DELETE requests
+ View server responses
+ Organize requests into collections
+
+How to Test an API Using Postman 
+ Open Postman
+ Create a new request
+ Enter the server URL
+ http://localhost:3000/
+ Select the HTTP method (GET, POST, PUT or DELETE)
+ Click Send
+ Check the response
+
+collection
+ A collection is a group of saved API requests 
+Example:
+ My Express API
+    |
+    ├── GET Home
+    ├── POST Home
+    ├── PUT Home
+    └── DELETE Home
+ Collections help organize and reuse API requests
+
+Express Router 
+ Express Router is a built-in Express feature used to organize routes into separate files
+ It helps keep a project clean and manageable
+ Instead of writing every route inside server.js, we can create separate route files
+
+Without Router 
+ project/
+ │
+ └── server.js
+     ├── Home routes
+     ├── Blog routes
+     ├── Shop routes
+     └── About routes 
+
+ As the application grows, server.js can become very large
+ 
+With Router 
+ project/
+ │
+ ├── server.js
+ │
+ └── routes/
+     ├── blog.js
+     ├── shop.js
+     └── about.js
+ Each files handles a separate group of routes 
+
+Creating Routes Using Express Router
+Step 1: Create routes/blog.js
+ import express from "express";
+
+ const router = express.Router();
+
+ router.get("/", (req, res) => {
+     res.send("Blog Home Page");
+ });
+
+ router.get("/about", (req, res) => {
+     res.send("About Blog");
+ });
+
+ export default router;
+
+Here:
+ express.Router() → Creates a router object
+ router.get() → Defines a GET route
+ export default router → Exports the router
+
+Step 2: Import Router in server.js
+ import express from "express";
+ import blog from "./routes/blog.js";
+
+ const app = express();
+
+ app.use("/blog", blog);
+
+ app.listen(3000, () => {
+    console.log("Server running on port 3000");
+ });
+
+Here:
+ app.use("/blog", blog);
+ Mounts the blog router at the /blog path
+
+Step 3: Test in Browser
+Open:
+ http://localhost:3000/blog/
+
+Response:
+ Blog Home Page
+
+Open:
+ http://localhost:3000/blog/about
+
+Response:
+ About Blog
+
+Important: The /blog prefix comes from app.use(), while the remaining route paths come from blog.js.
+
+Advantages of Express Router 
+ Organizes routes into separate files
+ Makes code easier to understand
+ Reduces the size of the main server file
+ Improves code reusability
+ Makes large applications easier to maintain
+
+Middleware 
+ Middleware is a dunction that executes during the request-response cycle of an Express application 
+
+It can:
+ Execute code
+ Read or modify the request object 
+ Read or modify the response object 
+ Pass control to the text middleware using next()
+
+ Middleware works like a checkpoint between the client request and the server response 
+
+Middleware Flow 
+  Client Request
+       ↓
+   Middleware 1
+       ↓
+   Middleware 2
+      ↓
+   Middleware 3
+       ↓
+   Route Handler
+       ↓
+  Server Response
+
+Middleware Function 
+ A middleware function generally receives three arguments:
+ (req, res, next)
+
+Here:
+ req -> Request object 
+ res -> Response object 
+ next -> Function that passes control to the next middleware 
+
+Syntax:
+ function myMiddleware(req, res, next) {
+    // Middleware code
+
+    next();
+ }
+
+Example:
+ function myMiddleware(req, res, next) {
+    console.log("Middleware executed");
+
+    next();
+ }
+
+Here, next() allows the request to continue to the next middleware or route handler 
+
+Important: If middleware neither sends a response nor calls next(), the request may remain pending
+
+Using Middleware with app.use()
+ Express provides app.use() to register middleware
+
+Example:
+ import express from "express";
+
+ const app = express();
+ app.use((req, res, next) => {
+    console.log("Middleware running");
+
+    next();
+ });
+
+ app.get("/", (req, res) => {
+    res.send("Home Page");
+ });
+
+ app.listen(3000);
+
+Order of Middleware 
+ The order in which middleware is registered is important.
+ Express executes middleware in the order in which it is registered, when it matches the request
+
+Example:
+ app.use((req, res, next) => {
+    console.log("First Middleware");
+    next();
+ });
+
+ app.use((req, res, next) => {
+    console.log("Second Middleware");
+    next();
+ });
+
+ app.get("/", (req, res) => {
+    res.send("Home Page");
+ });
+
+Terminal output:
+ First Middleware
+ Second Middleware
+
+Browser output:
+ Home Page
+
+Middleware Can Modify the Request 
+ Middleware can add new properties to the request object
+
+Example:
+ app.use((req, res, next) => {
+    req.username = "Rohan";
+
+    next();
+});
+
+app.get("/", (req, res) => {
+    res.send(`Hello ${req.username}`);
+});
+
+Output:
+ Hello Rohan 
+
+ adds a custom property to the request object
+ The next middleware or route handler can access it
+
+Types of Middleware 
+ Express middleware can be classified into different types:
+ Application-level middleware
+ Router-level middleware
+ Built-in middleware
+ Third-party middleware
+ Error-handling middleware
+
+A.Application-Level Middleware 
+ Middleware registered using the Express application object
+ 
+Example:
+ app.use((req, res, next) => {
+    console.log("Application Middleware");
+    next();
+ });
+ It can be applied to all matchoing requests or to a specific path 
+
+B.Router-Level Middleware 
+ Middleware associated with an Express Router instance
+
+Example:
+ const router = express.Router();
+
+router.use((req, res, next) => {
+    console.log("Router Middleware");
+    next();
+ });
+ It is useful when we want middleware to apply only to a particular group of routes
+
+C.Built-in Middleware 
+ Express provides built-in middleware for common tasks
+
+Example:
+ app.use(express.json());
+ app.use(express.urlencoded({ extended: true }));
+ app.use(express.static("public"));
+
+ express.json() → Parses incoming JSON request bodies
+ express.urlencoded() → Parses URL-encoded form data
+ express.static() → Serves static files
+
+D.Third-Party Middleware 
+ Third-party middleware is created by external developers and installed using npm.
+
+Examples include:
+ Morgan → HTTP request logging
+ CORS → Controls cross-origin access
+ Cookie-parser → Parses cookies
+
+Example of installing Morgan:
+ npm install morgan
+
+Using it:
+ import morgan from "morgan";
+ app.use(morgan("dev"));
+
+E. Error-Handling Middleware 
+ Error-handling middleware handles errors that occur during request processing.
+
+ It uses four parameters:
+ (err, req, res, next)
+
+Example:
+ app.use((err, req, res, next) => {
+    console.error(err.message);
+
+    res.status(500).send("Something went wrong");
+ });
+
+Route-Specific Middleware 
+ Middleware can also be applied to a particular route instead of the entire application
+
+Example:
+ const checkUser = (req, res, next) => {
+    console.log("Checking user");
+
+    next();
+ };
+
+ app.get("/profile", checkUser, (req, res) => {
+    res.send("Profile Page");
+ });
+
+ Here, checkUser  runs only when the profile route is requested 
+
+Using Multiple Middleware Functions 
+ We can apply multiple middleware functions to a single route.
+
+Example:
+ const first = (req, res, next) => {
+    console.log("First Middleware");
+    next();
+ };
+
+ const second = (req, res, next) => {
+    console.log("Second Middleware");
+    next();
+ };
+
+ app.get("/", first, second, (req, res) => {
+    res.send("Home Page");
+ });
+
+Terminal Output:
+ First Middleware
+ Second Middleware 
+
+Middleware with a Specific Path 
+ We can also apply middleware to all requests beginning with a particular path
+
+Example:
+ app.use("/admin", (req, res, next) => {
+    console.log("Admin middleware");
+
+    next();
+ });
+
+Complete Middleware Example 
+ import express from "express";
+
+ const app = express();
+
+ // Application-level middleware
+ app.use((req, res, next) => {
+    console.log("Request received");
+
+    req.username = "Abhishek";
+
+    next();
+ });
+
+ // Home route
+ app.get("/", (req, res) => {
+    res.send(`Welcome ${req.username}`);
+ });
+
+ // About route
+ app.get("/about", (req, res) => {
+    res.send("About Page");
+ });
+
+ app.listen(3000, () => {
+    console.log("Server running on port 3000");
+ });
+
+Template Engine 
+ A template engine is a tool that allows us to generate dynamic HTML pages by combining HTML with data from the server
+ For example, instead of writing a separate HTML page for every user, we can create one template and pass different user information to it
+
+Example:
+ Backend Data
+      ↓
+ Template Engine
+      ↓
+ HTML Page
+      ↓
+ Browser
+
+Why do We Need a Template Enginne?
+ To create dynamic webpages 
+ To display data received from the backend 
+ To reuse HTML templates
+ To reduce repeated HTML code 
+ To combine javascript logic with HTML 
+
+EJS 
+ EJS stands for Embedded JavaScript 
+ It is a template engine that allows us to  write jaavaScript inside HTML templates 
+ EJS is commonly used with Express.js to generate dynamic HTML pages 
+
+Installing EJS
+ Run this command inside your project folder:
+ npm install ejs
+
+Setting Up EJS in Express 
+ To use EJS, we need to tell Express that EJS is our template engine
+
+Example:
+ import express from "express";
+ const app = express();
+
+ // Set  EJS as the template engine
+ app.set("view engine", "ejs");
+
+ app.listen(3000, () => {
+    console.log("Server running on port 3000");
+ });
+
+Here:
+ app.set("view engine", "ejs");
+
+Creating the views Folder 
+ EXpress uses a folder named views by default to find template files 
+
+Our project structure:
+  my-project/
+ │
+ ├── views/
+ │   └── index.ejs
+ │
+ ├── server.js
+ └── package.json
+ The .ejs extension identifies an EJS template file 
+
+Rendering an EJS File 
+ Express provides res.render() to render an EJS template and send the generated HTML to the browse
+
+Step 1: Create views/index.ejs 
+ <!DOCTYPE html>
+ <html>
+ <head>
+     <title>My Website</title>
+ </head>
+ <body>
+     <h1>Welcome to EJS</h1>
+     <p>This is my first EJS page.</p>
+ </body>
+ </html>
+
+Step 2: Render the template in server.js 
+ import express from "express";
+
+ const app = express();
+
+ app.set("view engine", "ejs");
+
+ app.get("/", (req, res) => {
+     res.render("index");
+ });
+
+ app.listen(3000);
+
+Passing Data from Express to EJS 
+We can pass variables from the Express server to an EJS template.
+
+In server.js
+ app.get("/", (req, res) => {
+     res.render("index", {
+         title: "Home Page",
+         name: "Abhishek"
+     });
+ });
+
+In views/index.ejs 
+ <!DOCTYPE html>
+ <html>
+ <body>
+
+    <h1><%= title %></h1>
+
+    <h2>Welcome <%= name %></h2>
+
+ </body>
+ </html>
+
+EJS Tags 
+ EJS provides special tags to write JavaScript and display data inside HTML
+
+A. <%= %> — Output Tag
+ Used to display a value in HTML  
+Example:
+ <h1><%= name %></h1>
+  It outputs the value of name and escapes HTML Characters
+
+B. <% %>= name %></h1>
+ Used to execute JavaScript code without directly displaying its result
+Example:
+ <%
+    let age = 20;
+ %>
+ <p>My age is <%= age %></p>
+
+Output:
+ My age is 20
+
+C. <%- %> — Unescaped Output Tag
+ Used to output content without HTML escaping
+Example:
+ <%- htmlContent %>
+ Important: Use this carefully. Untrusted HTML can introduce cross-site scripting (XSS) security risks
+
+ EJS Tag            Purpose
+
+ <%= value %>       Outputs escaped HTML
+ <% code %>         Executes JavaScript without output
+ <%- value %>       Outputs unescaped HTML
+
+Using  JavaScript Conditions in EJS 
+ we can use JavaScript conditions inside EJS templates 
+Eample:
+ <%
+    let age = 20;
+ %>
+
+ <% if (age >= 18) { %>
+    <h2>You are an adult</h2>
+
+ <% } else { %>
+     <h2>You are a minor</h2>
+ <% } %>
+
+Output:
+ You are an Adult
+
+Using Loops in EJS 
+ We can use loops to display multiple values dynamically.
+
+Example:
+
+In server.ejs
+ app.get("/", (req, res) => {
+    const subjects = ["HTML", "CSS", "JavaScript", "Node.js"];
+    res.render("index", { subjects });
+ });
+
+In views/index.ejs
+ <h1>My Subjects</h1>
+ <ul>
+     <% subjects.forEach((subject) => { %>
+         <li><%= subject %></li>
+     <% }) %>
+ </ul>
+
+Output:
+ HTML
+ CSS
+ JavaScript
+ Node.js
+ Important: The loop runs inside <% %>, and <%= %> displays each subject
