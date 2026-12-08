@@ -1,5 +1,6 @@
 body {
     background-color: #acd3c5;
+    
 }
 
 .container {
@@ -19,6 +20,9 @@ body {
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
+    background-color: #ffffff;
+    color: #1e1b4b;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
 }
 
 .border-bottom {
@@ -38,30 +42,45 @@ body {
 .boxtext {
     font-size: 30px;
     font-weight: bold;
+    line-height: 1;
 }
 
-.fixed {
-    background-color: #d7dae1;
+.box.fixed {
+    font-weight: 700;
+    color: #0f172a;
+    background-color: #e2e8f0;
+}
+.box.fixed .boxtext {
+    color: #0f172a;
 }
 
-.fixed .boxtext {
-    color: #20020b;
+.box.selected .boxtext {
+    color: #1e3a8a;
 }
 
-.selected {
-    background-color: #cce5ff;
+.box.selected {
+    background-color: #dbeafe;
+    box-shadow: inset 0 0 0 3px #2563eb;
+    z-index: 2;
 }
 
 .box.invalid {
-    background-color: #b08282;
+    background-color: #fee2e2;
+    box-shadow: inset 0 0 0 2px #ef4444;
 }
 
-.box:not(.fixed) .boxtext {
-    color: #18099a;
+.box.selected.invalid {
+    background-color: #fecaca;
+    box-shadow: inset 0 0 0 3px #dc2626;
 }
+
 
 .box.invalid .boxtext {
-    color: #5a0404;
+    color: #b91c1c;
+}
+
+.box.selected.invalid .boxtext {
+    color:#991b1b;
 }
 
 #reset-btn {
