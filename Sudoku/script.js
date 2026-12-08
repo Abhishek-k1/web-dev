@@ -1,4 +1,5 @@
 let container = document.querySelector(".container");
+const statusMsg = document.querySelector("#status-msg");
 let selectedBox = null;
 
 const initialBoard = [
@@ -66,18 +67,18 @@ document.addEventListener("keydown", (e) => {
   if (selectedBox.classList.contains("fixed")) return;
 
   if (
-  e.key === "ArrowUp" ||
-  e.key === "ArrowDown" ||
-  e.key === "ArrowLeft" ||
-  e.key === "ArrowRight"
-) {
-  e.preventDefault();
-  if (e.key === "ArrowUp") moveSelection(-1, 0);
-  if (e.key === "ArrowDown") moveSelection(1, 0);
-  if (e.key === "ArrowLeft") moveSelection(0, -1);
-  if (e.key === "ArrowRight") moveSelection(0, 1);
-  return;
-}
+    e.key === "ArrowUp" ||
+    e.key === "ArrowDown" ||
+    e.key === "ArrowLeft" ||
+    e.key === "ArrowRight"
+  ) {
+    e.preventDefault();
+    if (e.key === "ArrowUp") moveSelection(-1, 0);
+    if (e.key === "ArrowDown") moveSelection(1, 0);
+    if (e.key === "ArrowLeft") moveSelection(0, -1);
+    if (e.key === "ArrowRight") moveSelection(0, 1);
+    return;
+  }
   const textspan = selectedBox.querySelector(".boxtext");
   if (!textspan) return;
 
@@ -93,102 +94,105 @@ document.addEventListener("keydown", (e) => {
   } else if (e.key === "Backspace" || e.key === "Delete") {
     textspan.textContent = "";
     selectedBox.classList.remove("invalid");
+  } else {
+    return;
   }
-
-
-  function hasRowConflict(row, col, val) {
-    for (let cIndex = 0; cIndex < 9; cIndex++) {
-      if (cIndex === col) continue;
-
-      const cell = container.querySelector(`.box[data-row="${row}"][data-col="${cIndex}"]`);
-      const existingVal = cell.querySelector(".boxtext").textContent.trim();
-
-      if (existingVal === val) {
-        return true;
-      }
-    }
-    return false;
-  }
-
-  function hasColConflict(row, col, val) {
-    for (let cIndex = 0; cIndex < 9; cIndex++) {
-      if (cIndex === row) continue;
-
-      const cell = container.querySelector(`.box[data-col="${col}"][data-row="${cIndex}"]`);
-      const existingVal = cell.querySelector(".boxtext").textContent.trim();
-
-      if (existingVal === val) {
-        return true;
-      }
-    }
-    return false;
-  }
-
-
-
-  function hasBoxConflict(row, col, val) {
-    const startRow = Math.floor(row / 3) * 3;
-    const startCol = Math.floor(col / 3) * 3;
-
-    for (let r = startRow; r < startRow + 3; r++) {
-      for (let c = startCol; c < startCol + 3; c++) {
-        if (r === row && c === col) continue;
-
-        const cell = container.querySelector(`.box[data-row="${r}"][data-col="${c}"]`)
-        const existingVal = cell.querySelector(".boxtext").textContent.trim();
-
-        if (existingVal === val) {
-          return true;
-        }
-      }
-    }
-    return false;
-  }
-
   validateBoard();
-  function validateBoard() {
-    const boxes = container.querySelectorAll(".box");
+  checkWin();
+});
 
-    boxes.forEach((box) => {
-      const textSpan = box.querySelector(".boxtext");
-      const val = textSpan ? textSpan.textContent.trim() : "";
+function hasRowConflict(row, col, val) {
+  for (let cIndex = 0; cIndex < 9; cIndex++) {
+    if (cIndex === col) continue;
 
-      if (val === "") {
-        box.classList.remove("invalid");
-        return;
-      }
+    const cell = container.querySelector(`.box[data-row="${row}"][data-col="${cIndex}"]`);
+    const existingVal = cell.querySelector(".boxtext").textContent.trim();
 
-      const row = Number(box.dataset.row);
-      const col = Number(box.dataset.col);
-      const conflict =
-        hasRowConflict(row, col, val) ||
-        hasColConflict(row, col, val) ||
-        hasBoxConflict(row, col, val);
-
-      box.classList.toggle("invalid", conflict);
-    });
+    if (existingVal === val) {
+      return true;
+    }
   }
+  return false;
+}
 
-  function checkWin() {
-    const boxes = container.querySelectorAll(".box");
+function hasColConflict(row, col, val) {
+  for (let cIndex = 0; cIndex < 9; cIndex++) {
+    if (cIndex === row) continue;
 
-    for (const box of boxes) {
-      const textSpan = box.querySelector(".boxtext");
-      const val = textSpan ? textSpan.textContent.trim() : "";
+    const cell = container.querySelector(`.box[data-col="${col}"][data-row="${cIndex}"]`);
+    const existingVal = cell.querySelector(".boxtext").textContent.trim();
 
-      if (val === "" || box.classList.contains("invalid")) {
-        return false;
+    if (existingVal === val) {
+      return true;
+    }
+  }
+  return false;
+}
+
+
+
+function hasBoxConflict(row, col, val) {
+  const startRow = Math.floor(row / 3) * 3;
+  const startCol = Math.floor(col / 3) * 3;
+
+  for (let r = startRow; r < startRow + 3; r++) {
+    for (let c = startCol; c < startCol + 3; c++) {
+      if (r === row && c === col) continue;
+
+      const cell = container.querySelector(`.box[data-row="${r}"][data-col="${c}"]`)
+      const existingVal = cell.querySelector(".boxtext").textContent.trim();
+
+      if (existingVal === val) {
+        return true;
       }
     }
-    return true;
-
   }
-  if (checkWin()) {
-    alert("Congratulation! You solved the Sudoku!");
+  return false;
+}
+
+
+function validateBoard() {
+  const boxes = container.querySelectorAll(".box");
+
+  boxes.forEach((box) => {
+    const textSpan = box.querySelector(".boxtext");
+    const val = textSpan ? textSpan.textContent.trim() : "";
+
+    if (val === "") {
+      box.classList.remove("invalid");
+      return;
+    }
+
+    const row = Number(box.dataset.row);
+    const col = Number(box.dataset.col);
+    const conflict =
+      hasRowConflict(row, col, val) ||
+      hasColConflict(row, col, val) ||
+      hasBoxConflict(row, col, val);
+
+    box.classList.toggle("invalid", conflict);
+  });
+}
+
+
+function checkWin() {
+  const boxes = container.querySelectorAll(".box");
+
+
+  for (const box of boxes) {
+    const textSpan = box.querySelector(".boxtext");
+    const val = textSpan ? textSpan.textContent.trim() : "";
+
+    if (val === "" || box.classList.contains("invalid")) {
+      return false;
+    }
   }
+  if (statusMsg) {
+    statusMsg.textContent = "You solved the sudoku!";
+  }
+  return true;
 
-
-});
+}
 
 const resetBtn = document.querySelector("#reset-btn");
 if (resetBtn) {
@@ -198,8 +202,10 @@ if (resetBtn) {
 function resetBoard() {
   const boxes = container.querySelectorAll(".box");
 
+  statusMsg.textContent = "";
   boxes.forEach((box) => {
     box.classList.remove("invalid", "selected");
+
 
     if (!box.classList.contains("fixed")) {
       const textSpan = box.querySelector(".boxtext");
@@ -219,7 +225,7 @@ function moveSelection(dRow, dCol) {
   let row = Number(selectedBox.dataset.row) + dRow;
   let col = Number(selectedBox.dataset.col) + dCol;
 
-  while(row >= 0 && row < 9 && col >= 0 && col < 9) {
+  while (row >= 0 && row < 9 && col >= 0 && col < 9) {
     const nextBox = container.querySelector(`.box[data-row="${row}"][data-col="${col}"]`);
 
     if (nextBox && !nextBox.classList.contains("fixed")) {

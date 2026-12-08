@@ -1,6 +1,6 @@
 body {
     background-color: #acd3c5;
-    
+
 }
 
 .container {
@@ -50,6 +50,7 @@ body {
     color: #0f172a;
     background-color: #e2e8f0;
 }
+
 .box.fixed .boxtext {
     color: #0f172a;
 }
@@ -80,7 +81,7 @@ body {
 }
 
 .box.selected.invalid .boxtext {
-    color:#991b1b;
+    color: #991b1b;
 }
 
 #reset-btn {
@@ -107,4 +108,12 @@ body {
 #reset-btn:focus-visible {
     outline: 3px solid #93c5fd;
     outline-offset: 2px;
+}
+
+#status-msg {
+    margin-top: 10px;
+    min-height: 24px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #064e3b;
 }
